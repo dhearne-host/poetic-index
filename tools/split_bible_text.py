@@ -6,7 +6,7 @@ split_bible_text.py — split the big Bible text files into one small file per b
 
 Reads  bible-kjv.js, bible-bsb.js, bible-jps.js, bible-lxx.js  (made by the other tools/build_*.py scripts)
 Writes bible/<source>/<Book>.js   one file per book; each adds that book's verses to window.BIBLE_VERSIONS.<source>
-       bible/lxx/_common.js        the Hebrew->LXX verse map (window.LXX_MAP); loaded together with any LXX book
+       bible/lxx/common.js        the Hebrew->LXX verse map (window.LXX_MAP); loaded together with any LXX book
        bible/manifest.js           window.BIBLE_BOOK_FILES / BIBLE_BOOK_BYTES: which file holds which book
 
 When bible/manifest.js is present the pop-out loads only the book being read (a few hundred KB instead of ~4 MB).
@@ -59,7 +59,7 @@ def main():
             files[ver][book] = rel; sizes[ver][book] = len(body.encode('utf-8')); total += sizes[ver][book]
         if ver == 'lxx':
             m, _ = read_object(text, 'window.LXX_MAP =')
-            rel = 'bible/lxx/_common.js'
+            rel = 'bible/lxx/common.js'
             body = f'window.LXX_MAP={dump(m)};\n'
             open(os.path.join(root, rel), 'w', encoding='utf-8').write(body)
             files[ver]['_common'] = rel; sizes[ver]['_common'] = len(body.encode('utf-8')); total += sizes[ver]['_common']

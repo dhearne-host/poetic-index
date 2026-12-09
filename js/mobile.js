@@ -386,16 +386,23 @@
       const urls = picked.flatMap(g => g.urls).filter(u => !have.has(new URL(u, location.href).pathname));
       if (!urls.length) { $("dlMsg").textContent = "Nothing new to download."; return; }
       const bar = $("dlBar"); bar.hidden = false; bar.max = urls.length; bar.value = 0;
-      const cache = await caches.open(TEXT_CACHE); let done = 0, failed = 0, next = 0;
+      const cache = await caches.open(TEXT_CACHE); let done = 0, next = 0; const failedUrls = [];
       $("dlGo").disabled = true;
-      await Promise.all(Array.from({ length: 4 }, async () => {
+      const sleep = ms => new Promise(r => setTimeout(r, ms));
+      await Promise.all(Array.from({ length: 3 }, async () => {
         while (next < urls.length) {
-          const u = urls[next++];
-          try { const res = await fetch(u); if (!res.ok) throw 0; await cache.put(u, res); } catch (_) { failed++; }
+          const u = urls[next++]; let ok = false;
+          for (let attempt = 0; attempt < 3 && !ok; attempt++) {     // a flaky mobile connection often succeeds on a second try
+            try { const res = await fetch(u, { cache: "no-cache" }); if (!res.ok) throw new Error(res.status); await cache.put(u, res); ok = true; }
+            catch (_) { if (attempt < 2) await sleep(500 * (attempt + 1)); }
+          }
+          if (!ok) failedUrls.push(u);
           bar.value = ++done; $("dlMsg").textContent = `${done} of ${urls.length}…`;
         }
       }));
-      refreshOffline(failed ? `${failed} file(s) failed — check the connection and try again.` : "Saved. These translations now work offline.");
+      const failed = failedUrls.length;
+      if (failed) console.warn("Offline download failed for:", failedUrls);
+      refreshOffline(failed ? `${failed} file(s) failed (${failedUrls.map(u => u.split("/").slice(-2).join("/")).join(", ")}) — check the connection and try again.` : "Saved. These translations now work offline.");
     };
     if (!isStandalone && /iphone|ipad|ipod/i.test(navigator.userAgent)) st.textContent += " On iPhone/iPad: Share → Add to Home Screen to install.";
     if (msg) $("dlMsg").textContent = msg;

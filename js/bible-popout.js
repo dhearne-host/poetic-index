@@ -117,7 +117,7 @@ function bibleHasData(ver) {
 
 /* ---- Per-book files (bible/manifest.js, made by tools/split_bible_text.py) ----
    When the manifest lists a source, only the book being read is fetched: its file, plus the source's shared
-   _common file if it has one (the LXX verse map). Without the manifest, the whole bible-*.js file loads as before. */
+   common file if it has one (the LXX verse map). Without the manifest, the whole bible-*.js file loads as before. */
 const bibleFailedUrl = {};
 function perBookCapable(ver) { return Boolean(window.BIBLE_BOOK_FILES && window.BIBLE_BOOK_FILES[ver]); }
 function perBookUnits(ver, book) {

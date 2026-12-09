@@ -30,3 +30,8 @@ for uncached books offline, desktop LXX render over every chapter of 38 books (n
 - Bump `APP_VERSION` (js/core.js) and `VERSION` (sw.js) together on every release.
 - Re-run `tools/split_bible_text.py` after rebuilding any `bible-*.js`.
 - The desktop and phone pages share `js/bible-popout.js`; mobile.js overrides `jumpToPassageKey`.
+
+## v1.13.1 (hosting fixes)
+* GitHub Pages ignores files whose names start with an underscore, so `bible/lxx/_common.js` was never served. Renamed to `bible/lxx/common.js` (manifest.js and tools/split_bible_text.py updated). Added an empty `.nojekyll` file as a safeguard.
+* Offline download: 3 parallel fetches, up to 3 tries per file, and the failure message now names the files that failed.
+* Do not name any file or folder with a leading underscore or dot if it must be served from GitHub Pages.

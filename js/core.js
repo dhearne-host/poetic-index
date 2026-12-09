@@ -1,5 +1,5 @@
 /* core.js — version, saved preferences, theme, text/HTML helpers. */
-const APP_VERSION = "1.13.0";
+const APP_VERSION = "1.13.1";
 /* Storage keys carry no version number so preferences survive upgrades.
    Legacy versioned keys are read once as a fallback. */
 const THEME_STORAGE_KEY = "upi_dark_mode";
