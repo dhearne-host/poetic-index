@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Poetic Index</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#1f3a5f">
+<meta name="color-scheme" content="light dark">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icons/icon-192.png">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Poetic Index">
+<link rel="stylesheet" href="mobile.css">
+</head>
+<body>
+<div id="diag" class="diag" hidden></div>
+
+<header id="mbar">
+  <input id="q" type="search" placeholder="Search…" autocomplete="off" enterkeyhint="search" aria-label="Search the index">
+  <button id="filterBtn" type="button" aria-haspopup="dialog">Filter<span id="filterBadge" class="badge" hidden></span></button>
+  <button id="menuBtn" type="button" aria-label="Menu" aria-haspopup="dialog">☰</button>
+</header>
+<div id="countBar" aria-live="polite"></div>
+<main id="list"></main>
+
+<!-- Passage view -->
+<section class="layer" id="pv" aria-label="Passage" aria-hidden="true">
+  <div class="hd">
+    <button id="pvBack" type="button" aria-label="Back to the list">←</button>
+    <div class="ttl"><h1 id="pvTitle"></h1><div id="pvKey"></div></div>
+    <button id="pvStar" type="button" aria-label="Bookmark" aria-pressed="false">☆</button>
+    <button id="pvShare" type="button" aria-label="Share link">⤴</button>
+  </div>
+  <nav id="tabs" role="tablist" aria-label="Sections"></nav>
+  <div id="pvBody" tabindex="-1"></div>
+  <div class="ft">
+    <button id="pvPrev" type="button" aria-label="Previous passage">‹ Prev</button>
+    <button id="pvRead" type="button" class="primary">Read verse</button>
+    <button id="pvNext" type="button" aria-label="Next passage">Next ›</button>
+  </div>
+</section>
+
+<!-- Filter sheet -->
+<div class="sheet" id="filterSheet" role="dialog" aria-label="Filters" aria-hidden="true">
+  <div class="panel">
+    <div class="sh"><b>Filter</b><button id="filterReset" type="button">Reset</button></div>
+    <h3>Corpus</h3>
+    <div class="chips" id="corpusChips"></div>
+    <h3>Poetic devices <small>(passage must have all selected)</small></h3>
+    <div id="tagChips"></div>
+    <button id="filterDone" type="button" class="primary wide"></button>
+  </div>
+</div>
+
+<!-- Menu sheet -->
+<div class="sheet" id="menuSheet" role="dialog" aria-label="Settings" aria-hidden="true">
+  <div class="panel">
+    <div class="sh"><b>Settings</b><button id="menuClose" type="button">Done</button></div>
+    <h3>Text size</h3>
+    <div class="chips seg" id="sizeChips"></div>
+    <h3>Appearance</h3>
+    <div class="chips seg" id="themeChips"></div>
+    <h3>Show</h3>
+    <div class="chips"><button type="button" id="bmOnly" class="chip" aria-pressed="false">★ Bookmarks only</button></div>
+    <h3>Install &amp; offline</h3>
+    <p id="offlineStatus" class="note"></p>
+    <button id="installBtn" type="button" hidden>Install app</button>
+    <div id="offlineBox"></div>
+    <p class="note"><a href="unified-poetic-index-v1_13_0.html">Open the desktop version</a></p>
+    <p class="note" id="aboutLine"></p>
+  </div>
+</div>
+
+<div id="vpBackdrop"></div>
+<!-- Verse reader: the engine's own pop-out, shown as a bottom sheet -->
+<aside class="verse-popout-card" id="versePopoutCard" role="dialog" aria-label="Verse reader" aria-live="polite">
+  <div class="verse-popout-header" id="versePopoutHeader">
+    <h4 class="verse-popout-title" id="versePopoutTitle">Verse Reader</h4>
+    <button class="ctrl-btn" id="closeVersePopoutBtn" type="button" aria-label="Close verse reader">✕</button>
+  </div>
+  <div class="verse-popout-toolbar">
+    <div class="version-switch-group" role="group" aria-label="Bible translation">
+      <button type="button" class="version-btn active" data-bible-ver="kjv" id="verBtnKjv">KJV</button>
+      <button type="button" class="version-btn" data-bible-ver="bsb" id="verBtnBsb">BSB</button>
+      <button type="button" class="version-btn" data-bible-ver="jps" id="verBtnJps">JPS</button>
+      <button type="button" class="version-btn" data-bible-ver="lxx" id="verBtnLxx">LXX</button>
+    </div>
+    <span class="subtitle" id="verseLoadedStatus"></span>
+  </div>
+  <div class="verse-popout-body" id="versePopoutBody"></div>
+  <div class="verse-popout-footer" id="versePopoutFooter"></div>
+</aside>
+
+<script src="bible/manifest.js"></script>
+<script src="js/registry.js"></script>
+<script src="data/categories.js" onerror="window.recordTrancheLoadError('data/categories.js','missing')"></script>
+<script src="data/tags.js" onerror="window.recordTrancheLoadError('data/tags.js','missing')"></script>
+<script src="data/01-torah-history.js" onerror="window.recordTrancheLoadError('data/01-torah-history.js','missing')"></script>
+<script src="data/02-psalms.js" onerror="window.recordTrancheLoadError('data/02-psalms.js','missing')"></script>
+<script src="data/03-wisdom-lamentations.js" onerror="window.recordTrancheLoadError('data/03-wisdom-lamentations.js','missing')"></script>
+<script src="data/04-prophets.js" onerror="window.recordTrancheLoadError('data/04-prophets.js','missing')"></script>
+<script src="data/05-deuterocanon.js" onerror="window.recordTrancheLoadError('data/05-deuterocanon.js','missing')"></script>
+<script src="data/06-new-testament.js" onerror="window.recordTrancheLoadError('data/06-new-testament.js','missing')"></script>
+<script src="data/07-book-of-mormon.js" onerror="window.recordTrancheLoadError('data/07-book-of-mormon.js','missing')"></script>
+<script src="data/08-pseudepigrapha-apocrypha.js" onerror="window.recordTrancheLoadError('data/08-pseudepigrapha-apocrypha.js','missing')"></script>
+<script src="js/core.js"></script>
+<script src="js/books.js"></script>
+<script src="js/scripture.js"></script>
+<script src="js/bible-popout.js"></script>
+<script src="js/search.js"></script>
+<script src="js/render.js"></script>
+<script src="js/modal.js"></script>
+<script src="js/mobile.js"></script>
+</body>
+</html>

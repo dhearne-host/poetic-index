@@ -1,0 +1,73 @@
+/* Tag vocabulary for the poetics "tags" arrays.
+
+   kind:  "device"  literary / poetic technique
+          "form"    genre or poem type
+          "topic"   theme or motif
+          "source"  corpus or collection
+   desc:  optional tooltip text
+
+   A tag used in a passage but missing here still works (it appears under
+   "Other") and the page shows a data notice so it can be added. */
+window.registerPoeticTags({
+  antithesis: { label: "Antithesis", kind: "device", desc: "Opposing ideas placed in parallel or contrast." },
+  metaphor: { label: "Metaphor", kind: "device", desc: "An implicit comparison: one thing is described as another." },
+  chiasm: { label: "Chiasm", kind: "device", desc: "A mirror-image (A–B–B′–A′) arrangement of words or ideas." },
+  parallelism: { label: "Parallelism", kind: "device", desc: "Successive lines that echo, extend, or contrast one another." },
+  anaphora: { label: "Anaphora", kind: "device", desc: "Repetition of the same word or phrase at the start of successive lines." },
+  "sound-device": { label: "Sound device", kind: "device", desc: "Patterned sound (assonance, consonance, echo) that reinforces meaning." },
+  inclusio: { label: "Inclusio", kind: "device", desc: "Opening and closing a unit with the same word or phrase." },
+  paronomasia: { label: "Paronomasia", kind: "device", desc: "Wordplay on similar-sounding words; a pun." },
+  irony: { label: "Irony", kind: "device", desc: "Meaning that runs counter to the surface sense." },
+  refrain: { label: "Refrain", kind: "device", desc: "A line or phrase that recurs at intervals." },
+  "liturgical-refrain": { label: "Liturgical refrain", kind: "device", desc: "A recurring line designed for communal or responsive recitation." },
+  alliteration: { label: "Alliteration", kind: "device", desc: "Repeated initial consonant sounds." },
+  repetition: { label: "Repetition", kind: "device", desc: "Deliberate recurrence of words, phrases, or motifs." },
+  paradox: { label: "Paradox", kind: "device", desc: "An apparently contradictory statement that carries a deeper truth." },
+  personification: { label: "Personification", kind: "device", desc: "Treating non-human things as persons." },
+  merism: { label: "Merism", kind: "device", desc: "Naming two extremes to express a whole." },
+  "rhetorical-question": { label: "Rhetorical question", kind: "device", desc: "A question asked for effect rather than for information." },
+  antiphony: { label: "Antiphony", kind: "device", desc: "Responsive alternation between voices or groups." },
+  acrostic: { label: "Acrostic", kind: "device", desc: "Lines or stanzas that begin with successive letters of the alphabet." },
+  "tripled-acrostic": { label: "Tripled acrostic", kind: "device", desc: "An acrostic in which each letter begins three successive lines." },
+  "acrostic-echo": { label: "Acrostic echo", kind: "device", desc: "An echo of alphabetic (acrostic) structure." },
+  wordplay: { label: "Wordplay", kind: "device", desc: "Playing on the sound or sense of words." },
+  "staircase-expansion": { label: "Staircase expansion", kind: "device", desc: "Each step repeats and adds to the one before it (climactic parallelism)." },
+  concatenation: { label: "Concatenation", kind: "device", desc: "Linking successive units by shared catchwords." },
+  polysyndeton: { label: "Polysyndeton", kind: "device", desc: "Linking clauses with repeated conjunctions (\"and … and … and\")." },
+  inversion: { label: "Inversion", kind: "device", desc: "Reversing the expected order of elements or roles." },
+  reversal: { label: "Reversal", kind: "device", desc: "A turn that overturns an earlier condition or expectation." },
+  contrast: { label: "Contrast", kind: "device", desc: "Setting two things against each other to sharpen both." },
+  alternation: { label: "Alternation", kind: "device", desc: "Switching back and forth between two themes or speakers." },
+  triad: { label: "Triad", kind: "device", desc: "Grouping in threes." },
+  symbolism: { label: "Symbolism", kind: "device", desc: "Concrete images that stand for larger realities." },
+  "turning-point": { label: "Turning point", kind: "device", desc: "A pivotal shift in the movement of the poem." },
+  lament: { label: "Lament", kind: "form", desc: "A poem of grief, complaint, or petition." },
+  qinah: { label: "Qinah", kind: "form", desc: "The Hebrew funeral-dirge form (qinah)." },
+  hymn: { label: "Hymn", kind: "form", desc: "A song of praise." },
+  hallel: { label: "Hallel", kind: "form", desc: "A psalm of praise belonging to the Hallel collection." },
+  "christ-hymn": { label: "Christ hymn", kind: "form", desc: "An early Christian hymn or hymn-like text about Christ." },
+  "servant-song": { label: "Servant song", kind: "form", desc: "One of the Servant Songs of Isaiah." },
+  "prophetic-oracle": { label: "Prophetic oracle", kind: "form", desc: "A prophetic speech delivered as the word of God." },
+  "apocalyptic-poem": { label: "Apocalyptic poem", kind: "form", desc: "Poetry in an apocalyptic or visionary setting." },
+  chesed: { label: "Chesed", kind: "topic" },
+  exaltation: { label: "Exaltation", kind: "topic" },
+  theophany: { label: "Theophany", kind: "topic" },
+  judgment: { label: "Judgment", kind: "topic" },
+  repentance: { label: "Repentance", kind: "topic" },
+  wisdom: { label: "Wisdom", kind: "topic" },
+  shepherd: { label: "Shepherd", kind: "topic" },
+  kingship: { label: "Kingship", kind: "topic" },
+  creation: { label: "Creation", kind: "topic" },
+  chastening: { label: "Chastening", kind: "topic" },
+  water: { label: "Water", kind: "topic" },
+  paradise: { label: "Paradise", kind: "topic" },
+  sheol: { label: "Sheol", kind: "topic" },
+  deuterocanon: { label: "Deuterocanon", kind: "source" },
+  "psalms-of-solomon": { label: "Psalms of Solomon", kind: "source" },
+  "odes-of-solomon": { label: "Odes of Solomon", kind: "source" },
+  "1-enoch": { label: "1 Enoch", kind: "source" },
+  "parables-of-enoch": { label: "Parables of Enoch", kind: "source" },
+  "2-baruch": { label: "2 Baruch", kind: "source" },
+  "acts-of-john": { label: "Acts of John", kind: "source" },
+  "nt-apocrypha": { label: "NT Apocrypha", kind: "source" }
+});
