@@ -43,7 +43,7 @@ function corpusMeta(corpus) {
   if (corpus === "dc") return { label: "DC", cls: "c-dc" };
   if (corpus === "pse") return { label: "PSE", cls: "c-pse" };
   if (corpus === "nta") return { label: "NTA", cls: "c-nta" };
-  if (corpus === "bom") return { label: "BoM", cls: "c-bom" };
+  if (corpus === "bom") return { label: "LDS", cls: "c-bom" };
   return { label: "NT", cls: "c-nt" };
 }
 

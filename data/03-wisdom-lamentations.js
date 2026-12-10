@@ -543,3 +543,93 @@ window.registerPoeticPassages("cat-wisdom-lamentations", [
     studyNote: "Intensifies lament into a tripled alphabetic acrostic (three lines per letter) spoken by the afflicted 'gever', pivoting at its theological heart (vv. 21–39) toward YHWH's unceasing 'chesed' and fresh morning mercies."
   }
 ]);
+
+/* Added v1.14 from the Word-document expansion (tools/import record). */
+window.registerPoeticPassages("cat-wisdom-lamentations", [
+ {
+  "key": "Job 28:1-28",
+  "title": "Poem on the Hiddenness of Wisdom & Fear of the Lord",
+  "corpus": "hb",
+  "verseNotes": {
+   "script": "וְהַחָכְמָה מֵאַיִן תָּבוֹא וְאֵיזֶה מְקוֹם בִּינָה · הֵן יִרְאַת אֲדֹנָי הִיא חָכְמָה וְסוּר מֵרַע בִּינָה",
+   "dir": "rtl",
+   "translit": "V'ha-khokhmah me'ayin tavo' v'eizeh m'qom binah · hen yir'at 'Adonai hi khokhmah v'sur mera' binah",
+   "meter": "Self-contained sapiential poem structured around two recurring refrain questions ('v'ha-khokhmah me'ayin tavo', 'where does wisdom come from?' and 'v'eizeh m'qom binah', 'where is the place of understanding?')."
+  },
+  "poetics": {
+   "title": "Poem on the Hiddenness of Wisdom & Fear of the Lord — Job 28:1-28",
+   "tags": [
+    "wisdom",
+    "liturgical-refrain",
+    "rhetorical-question",
+    "metaphor"
+   ],
+   "devices": [
+    "<strong>Subterranean Mining &amp; Human Ingenuity (vv. 1–11):</strong> Depicts shafts sunk far from habitation, miners swinging far from people, turning up fire beneath the earth, and bringing hidden things to light.",
+    "<strong>Refrain Structure (vv. 12, 20):</strong> Repeats the twin questions on where wisdom comes from and where understanding resides as structural markers.",
+    "<strong>Wisdom's Definition (v. 28):</strong> Concludes that God alone understands wisdom's way and defines wisdom as 'yir'at 'Adonai' ('fear of the Lord') and turning from evil ('sur mera'')."
+   ],
+   "translationLoss": "The contrast between human miners uncovering every precious gem ('ta'alumah', hidden thing, v. 11) and wisdom remaining 'hidden' ('ne'elmah', v. 21) from all living eyes relies on the same Hebrew root ('-l-m')."
+  },
+  "parallels": [
+   {
+    "ref": "Proverbs 8:1–36",
+    "note": "Personified wisdom, pre-creation ordering, and superior value over gold and silver."
+   },
+   {
+    "ref": "Job 38:1–41",
+    "note": "God's sovereign mastery over cosmic wind, waters, and lightning."
+   }
+  ],
+  "allusions": [
+   {
+    "ref": "Proverbs 1:7 & 9:10",
+    "note": "Fear of the Lord as the beginning and foundation of wisdom."
+   }
+  ],
+  "studyNote": "Overview &amp; Literary Form — Adds a distinctive refrain-driven wisdom poem in data/03-wisdom-lamentations.js contrasting human earth-digging with divine wisdom. Key Terms &amp; Motifs — Centers on 'khokhmah' (wisdom), 'binah' (understanding), 'yir'at 'Adonai' (fear of the Lord), and 'sur mera'' (turning from evil). Prose &amp; Canonical Context — Serves as a sapiential interlude between the dialogue cycles and Job's final oath of innocence."
+ },
+ {
+  "key": "Lamentations 5:1-22",
+  "title": "Communal Prayer (Tefillah) & Closing Plea for Restoration",
+  "corpus": "hb",
+  "verseNotes": {
+   "script": "זְכֹר יְהוָה מֶה־הָיָה לָנוּ הַבִּיטָה וּרְאֵה אֶת־חֶרְפָּתֵנוּ · הֲשִׁיבֵנוּ יְהוָה אֵלֶיךָ וְנָשׁוּבָה חַדֵּשׁ יָמֵינוּ כְּקֶדֶם",
+   "dir": "rtl",
+   "translit": "Z'khor yhvh meh-hayah lanu habbitah ur'eh 'et-kherpatenu · hashivenu yhvh 'eleikha v'nashuvah khaddesh yameinu k'qedem",
+   "meter": "Communal prayer ('tefillah') of 22 verses that abandons the alphabetic acrostic of chapters 1–4 while retaining the 22-verse count, moving from a plea to 'remember' through communal reversal to a closing question of restoration."
+  },
+  "poetics": {
+   "title": "Communal Prayer (Tefillah) & Closing Plea for Restoration — Lamentations 5:1-22",
+   "tags": [
+    "lament",
+    "acrostic-echo",
+    "antithesis",
+    "rhetorical-question"
+   ],
+   "devices": [
+    "<strong>Imperative Plea ('Z'khor', 'Habbitah', 'R'eh', v. 1):</strong> Opens directly with 'Remember, YHWH, what has befallen us; look and see our reproach' ('kherpatenu').",
+    "<strong>Social &amp; Civic Inversion (vv. 2–16):</strong> Laments inheritance turned over to strangers, orphanhood/widowhood, bread bought in peril, and joy/dancing ceasing ('shavat m'sos libbenu').",
+    "<strong>Unresolved Closing Tension (vv. 21–22):</strong> Pairs 'Restore us to you, YHWH, and let us return; renew our days as of old' with the stark question 'Unless you have utterly rejected us and are exceedingly angry with us?'"
+   ],
+   "translationLoss": "Retaining 22 verses without the A-to-T alphabetic order of Lamentations 1–4 visually embodies a shattered community whose alphabet has unraveled."
+  },
+  "parallels": [
+   {
+    "ref": "Lamentations 1:1–22 & 3:1–66",
+    "note": "Companion poems of the Lamentations scroll mourning fallen Jerusalem."
+   },
+   {
+    "ref": "Psalm 90:1–17",
+    "note": "Prayer over afflicted days and enduring divine sovereignty across generations."
+   }
+  ],
+  "allusions": [
+   {
+    "ref": "Jeremiah 31:18 & 52:1–30",
+    "note": "Returning/turning ('hashivenu... v'nashuvah') and the fall of Jerusalem."
+   }
+  ],
+  "studyNote": "Overview &amp; Literary Form — Completes the Lamentations arc in data/03-wisdom-lamentations.js by adding the scroll's closing communal prayer. Key Terms &amp; Motifs — Highlights 'Z'khor' (Remember), 'kherpatenu' (our reproach), and 'hashivenu... v'nashuvah' (restore us... and let us return). Prose &amp; Canonical Context — Concludes the Book of Lamentations with an open-ended liturgical plea for renewal."
+ }
+]);

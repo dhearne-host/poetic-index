@@ -12,7 +12,7 @@
   const SIZES = [["A", 15], ["A", 17], ["A", 19], ["A", 22], ["A", 26]];
   const SIZE_LABELS = ["Small", "Normal", "Large", "Larger", "Largest"];
   const CORPORA = [["all", "All"], ["hb", "Hebrew Bible"], ["dc", "Deuterocanon"], ["pse", "Pseudepigrapha"],
-    ["nta", "NT Apocrypha"], ["nt", "New Testament"], ["bom", "Book of Mormon"], ["chiasm", "Chiasms"]];
+    ["nta", "NT Apocrypha"], ["nt", "New Testament"], ["bom", "LDS Scripture"], ["chiasm", "Chiasms"]];
 
   const store = {
     get(k, d) { try { const v = localStorage.getItem(k); return v === null ? d : JSON.parse(v); } catch (_) { return d; } },

@@ -432,3 +432,265 @@ window.registerPoeticPassages("cat-deuterocanon", [
     studyNote: "Concludes Ben Sira's wisdom collection with an autobiographical quest for Sophia (originally a Hebrew alphabetic acrostic), inviting the untaught into the house of instruction ('oikos paideias') to take on her light yoke."
   }
 ]);
+
+/* Added v1.14 from the Word-document expansion (tools/import record). */
+window.registerPoeticPassages("cat-deuterocanon", [
+ {
+  "key": "Prayer of Azariah 1:3-22",
+  "title": "Prayer of Azariah in the Fiery Furnace (Daniel 3:26-45 LXX)",
+  "corpus": "dc",
+  "verseNotes": {
+   "script": "Εὐλογητὸς εἶ, κύριε ὁ θεὸς τῶν πατέρων ἡμῶν · καὶ νῦν ἐξακολουθοῦμεν ἐν πάσῃ καρδίᾳ",
+   "dir": "ltr",
+   "translit": "Eulogetos ei, kyrie ho theos ton pateron hemon · kai nyn exakolouthoumen en pase kardia",
+   "meter": "Liturgical penitential prayer ('proseuche') spoken in the midst of the furnace, combining righteous confession of God's judgments with communal acknowledgment of guilt and shame-relief."
+  },
+  "poetics": {
+   "title": "Prayer of Azariah in the Fiery Furnace — Daniel 3:26-45 (LXX)",
+   "tags": [
+    "lament",
+    "repentance",
+    "antithesis",
+    "repetition"
+   ],
+   "devices": [
+    "<strong>Doxological Opening &amp; Righteousness Confession (vv. 26–28):</strong> Opens by blessing the Lord as righteous and true ('dikaios ei, kyrie, kai panta ta erga sou alethina') even while the nation faces exile and humiliation.",
+    "<strong>Absence of Prophet, Leader &amp; Offering (v. 38):</strong> Laments having at that time no prince, prophet, leader, burnt offering, sacrifice, oblation, or incense ('ouk estin en to kairo touto archon kai prophetes kai hegemon') to make atonement.",
+    "<strong>Contrite Spirit &amp; Wholehearted Pursuit (vv. 39–41):</strong> Offers a contrite spirit and humble soul ('en pneumati syntetrimmeni kai psyche tetapeinomeni') and asks that servants who trust in God not be put to shame."
+   ],
+   "translationLoss": "The liturgical contrast between lacking physical temple offerings ('holokautoma kai thysia') and presenting 'a contrite soul and humbled spirit' transforms exilic deprivation into interior sacrifice."
+  },
+  "parallels": [
+   {
+    "ref": "Prayer of Manasseh 1–15",
+    "note": "Penitential prayer confessing sin and appealing to covenant mercy."
+   },
+   {
+    "ref": "Baruch 3:1–8",
+    "note": "Exilic confession of unrighteousness preceding the wisdom poem."
+   }
+  ],
+  "allusions": [
+   {
+    "ref": "Psalm 51:16–17 & Daniel 9:4–19",
+    "note": "Contrite spirit/broken heart where sacrifices are absent, alongside exilic confession."
+   }
+  ],
+  "studyNote": "Overview &amp; Literary Form — Adds a classic penitential prayer to data/05-deuterocanon.js that sets up the celebratory creation hymn that immediately follows in the Greek Daniel tradition. Key Terms &amp; Motifs — Centers on 'Eulogetos ei' (Blessed are you), 'pneumati syntetrimmeni' (contrite spirit), and 'en pase kardia' (with whole heart). Prose &amp; Canonical Context — Bridges narrative trial and liturgical praise inside the Greek additions to Daniel 3."
+ },
+ {
+  "key": "Prayer of Azariah 1:29-68",
+  "title": "Benedicite Creation Hymn (Daniel 3:52-90 LXX)",
+  "corpus": "dc",
+  "verseNotes": {
+   "script": "Εὐλογητὸς εἶ ἐπὶ ναοῦ ἁγίας δόξης σου · εὐλογεῖτε, πάντα τὰ ἔργα κυρίου, τὸν κύριον",
+   "dir": "ltr",
+   "translit": "Eulogetos ei epi naou hagias doxes sou · eulogete, panta ta erga kyriou, ton kyrion",
+   "meter": "Liturgical creation canticle ('Benedicite') structured around repetitive choral calls to bless and exalt the Lord ('Eulogete, panta ta erga kyriou, ton kyrion' and 'hymneite kai hyperhypsoute auton eis tous aionas')."
+  },
+  "poetics": {
+   "title": "Song of the Three Young Men — Benedicite Creation Hymn — Daniel 3:52-90 (LXX)",
+   "tags": [
+    "hymn",
+    "liturgical-refrain",
+    "anaphora",
+    "creation"
+   ],
+   "devices": [
+    "<strong>Anaphoric Benediction &amp; Exaltation Refrains (vv. 57–68):</strong> Repeats 'Bless the Lord' and 'sing praise to and highly exalt him forever' ('hymneite kai hyperhypsoute') across cosmic, meteorological, terrestrial, botanical, aquatic, avian, and human ranks.",
+    "<strong>Fiery Furnace Inversion (vv. 59, 66):</strong> Places a hymn of cosmic and elemental praise inside a blazing furnace ('en kaminou pyros') where fire, heat, cold, dew, and ice are summoned to praise God.",
+    "<strong>Closing Doxological Trio (v. 88):</strong> Culminates with Ananias, Azarias, and Mishael blessing the Lord and confessing that he rescued them from Hades ('ek cheiros hadou')."
+   ],
+   "translationLoss": "The compound verb 'hyperhypsoute' ('super-exalt / highly exalt') gives the antiphonal refrain an ecstatic liturgical lift lost when flattened to simple 'exalt.'"
+  },
+  "parallels": [
+   {
+    "ref": "Psalm 148:1–14",
+    "note": "Cosmic and terrestrial creation summons praising YHWH across heavens and earth."
+   },
+   {
+    "ref": "Tobit 13:1–18",
+    "note": "Doxological praise rising out of trial and exile."
+   }
+  ],
+  "allusions": [
+   {
+    "ref": "Daniel 3:19–25 & 91–95",
+    "note": "The narrative setting of the sevenfold-heated furnace and miraculous preservation."
+   }
+  ],
+  "studyNote": "Overview &amp; Literary Form — Enriches data/05-deuterocanon.js with a sweeping liturgical creation hymn that parallels Psalm 148 in a dramatic furnace setting. Key Terms &amp; Motifs — Features 'eulogete' (bless), 'hymneite kai hyperhypsoute' (sing praise and highly exalt), and 'panta ta erga kyriou' (all works of the Lord). Prose &amp; Canonical Context — One of the most widely chanted canticles in Christian liturgy ('Benedicite, omnia opera Domini')."
+ },
+ {
+  "key": "Sirach 50:1-21",
+  "title": "Hymn in Praise of Simon the High Priest & Temple Service",
+  "corpus": "dc",
+  "verseNotes": {
+   "script": "Σίμων Ὀνίου υἱὸς ἱερεὺς ὁ μέγας · ὡς ἀστὴρ ἑωθινὸς ἐν μέσῳ νεφελῶν",
+   "dir": "ltr",
+   "translit": "Simon Oniou hyios hiereus ho megas · hos aster heothinos en meso nephelon",
+   "meter": "Encomiastic praise poem ('epainos') celebrating Simon son of Onias, high priest, through radiant celestial, botanical, and liturgical imagery culminating in congregational prostration and priestly blessing."
+  },
+  "poetics": {
+   "title": "Hymn in Praise of Simon the High Priest & Temple Service — Sirach 50:1-21",
+   "tags": [
+    "hymn",
+    "metaphor",
+    "creation",
+    "theophany"
+   ],
+   "devices": [
+    "<strong>Celestial &amp; Botanical Similes (vv. 6–10):</strong> Compares Simon to a morning star among clouds ('aster heothinos'), full moon at festival days, sun shining on the temple of the Most High, rainbow in clouds, and cypress/cedar/olive/palm trees.",
+    "<strong>Temple Vestments &amp; Offering Spectacle (vv. 11–15):</strong> Depicts glistening sanctuary service, golden vessels, pure white garments, incense rising in smoke, and trumpet blasts before the Most High.",
+    "<strong>Prostration &amp; Priestly Blessing (vv. 17–21):</strong> Pictures the congregation falling facedown ('epesan epi prosopon') to receive the blessing of the Most High from uplifted hands."
+   ],
+   "translationLoss": "Ben Sira intentionally transfers the exact botanical and temple imagery used earlier for Lady Wisdom (Sirach 24:13–17) onto the high priest Simon at the altar."
+  },
+  "parallels": [
+   {
+    "ref": "Sirach 24:1–22",
+    "note": "Temple/tabernacle imagery, cedar/cypress/palm/olive trees, and liturgical worship."
+   },
+   {
+    "ref": "Sirach 51:13–30",
+    "note": "Closing poetic movement and alphabetic wisdom acrostic of Ben Sira."
+   }
+  ],
+  "allusions": [
+   {
+    "ref": "Numbers 6:22–27 & Leviticus 9:22–23",
+    "note": "Priestly blessing with uplifted hands over the assembled people."
+   }
+  ],
+  "studyNote": "Overview &amp; Literary Form — Completes Ben Sira's major poetic showcase in data/05-deuterocanon.js by pairing Wisdom's self-praise with a vivid hymn of high-priestly and temple splendor. Key Terms &amp; Motifs — Highlights 'aster heothinos' (morning star), 'stolen doxes' (robe of glory), and 'eulogian Hypsistou' (blessing of the Most High). Prose &amp; Canonical Context — Climaxes the Praise of the Ancestors (Sirach 44–50) with an eyewitness-like portrait of Second Temple liturgy."
+ },
+ {
+  "key": "Baruch 4:5-5:9",
+  "title": "Consolation Poem to Jerusalem & Joyful Return",
+  "corpus": "dc",
+  "verseNotes": {
+   "script": "Θαρσεῖτε, λαός μου, μνημόσυνον τοῦ Ισραηλ · ἔκδυσαι τὴν στολὴν τοῦ πένθους καὶ τῆς κακώσεως σου, Ιερουσαλημ",
+   "dir": "ltr",
+   "translit": "Tharseite, laos mou, mnemosynon tou Israel · ekdysai ten stolen tou penthous kai tes kakoseos sou, Ierousalem",
+   "meter": "Poetic consolation address and return canticle shifting from encouragement to the people and Jerusalem's mourning over exiled children to a radiant vision of children returning in glory."
+  },
+  "poetics": {
+   "title": "Consolation Poem to Jerusalem & Joyful Return — Baruch 4:5-5:9",
+   "tags": [
+    "lament",
+    "antithesis",
+    "reversal",
+    "turning-point"
+   ],
+   "devices": [
+    "<strong>Garment-of-Mourning to Robe-of-Glory Shift (5:1–2):</strong> Urges Jerusalem to take off the garment of mourning and affliction ('stolen tou penthous') and put on the enduring beauty/glory from God ('ten doxan tou para tou theou kallous').",
+    "<strong>Maternal Grief &amp; Hope of Return (4:9b–23):</strong> Portrays Jerusalem as a grieving mother seeing children led away into captivity yet trusting the Everlasting ('ho aionios') to bring them back with joy.",
+    "<strong>Topographic Leveling &amp; God's Light (5:7–9):</strong> Envisions high mountains and everlasting hills brought low and valleys filled so Israel walks safely in the glory of God with mercy and righteousness."
+   ],
+   "translationLoss": "The repeated divine title 'ho aionios' ('the Everlasting One') anchors the entire consolation poem, contrasting timeless divine fidelity with temporary exilic widowhood."
+  },
+  "parallels": [
+   {
+    "ref": "Baruch 3:9–4:4",
+    "note": "Wisdom and covenant law immediately preceding this consolation poem."
+   },
+   {
+    "ref": "Tobit 13:1–18",
+    "note": "Exile, chastening, and radiant restoration of Jerusalem."
+   }
+  ],
+  "allusions": [
+   {
+    "ref": "Isaiah 40:3–5 & 49:13–23",
+    "note": "Leveling mountains/hills and comforting Zion over returning children."
+   }
+  ],
+  "studyNote": "Overview &amp; Literary Form — Builds on Baruch 3:9–4:4 in data/05-deuterocanon.js by capturing the book's lyrical shift from wisdom's law to Jerusalem's consolation and restoration. Key Terms &amp; Motifs — Centers on 'Tharseite' (Take courage), 'stolen tou penthous' (garment of mourning), and 'ho aionios' (the Everlasting). Prose &amp; Canonical Context — Unites Lamentations-style maternal grief with Second-Isaiah restoration imagery."
+ },
+ {
+  "key": "Prayer of Manasseh 1:1-15",
+  "title": "Penitential Prayer of Repentance & Mercy",
+  "corpus": "dc",
+  "verseNotes": {
+   "script": "Κύριε παντοκράτωρ, ὁ θεὸς τῶν πατέρων ἡμῶν · καὶ νῦν κλίνω γόνυ καρδίας δεόμενος τῆς παρὰ σοῦ χρηστότητος",
+   "dir": "ltr",
+   "translit": "Kyrie pantokrator, ho theos ton pateron hemon · kai nyn klino gony kardias deomenos tes para sou chrestotetos",
+   "meter": "Self-contained penitential prayer ('proseuche Manasse') moving from cosmic praise of the Creator's covenant oath and awesome majesty to confession of unnumbered sins, bent knees of heart, and plea for pardon."
+  },
+  "poetics": {
+   "title": "Penitential Prayer of Repentance & Mercy — Prayer of Manasseh 1-15",
+   "tags": [
+    "lament",
+    "repentance",
+    "antithesis",
+    "creation"
+   ],
+   "devices": [
+    "<strong>Cosmic Majesty &amp; Boundless Mercy Contrast (vv. 2–7):</strong> Pairs the God whose word binds the sea and whose threat makes the abyss tremble with compassion ('oiktirmos') and patience ('makrothymia') beyond human measure.",
+    "<strong>Sand &amp; Star Hyperbole for Sin (v. 9):</strong> Confesses sins more numerous than the sand of the sea ('pleio tes ammou tes thalasses'), multiplied beyond counting.",
+    "<strong>Bending the Knee of the Heart ('Klino Gony Kardias', v. 11):</strong> Uses vivid inward posture—bending the knee of the heart and begging kindness/grace ('chrestotes')—to express sincere repentance."
+   ],
+   "translationLoss": "The vivid metaphor 'klino gony kardias' ('I bend the knee of my heart') physicalizes inward contrition when the supplicant is bound in iron fetters."
+  },
+  "parallels": [
+   {
+    "ref": "Daniel 3:26–45 (LXX)",
+    "note": "Penitential confession of sin and appeal to covenant mercy."
+   },
+   {
+    "ref": "Psalm 51:1–19",
+    "note": "Contrition, pleading for grace, and liturgical praise."
+   }
+  ],
+  "allusions": [
+   {
+    "ref": "2 Chronicles 33:11–19 & Exodus 34:6–7",
+    "note": "Manasseh's captivity/repentance and God's abounding mercy and compassion."
+   }
+  ],
+  "studyNote": "Overview &amp; Literary Form — Provides a concise, focused penitential prayer entry in data/05-deuterocanon.js that pairs well with the Prayer of Azariah. Key Terms &amp; Motifs — Highlights 'pantokrator' (Almighty), 'klino gony kardias' (bend the knee of the heart), and 'chrestotes' (kindness/grace). Prose &amp; Canonical Context — Expands the brief notice of Manasseh's prayer in 2 Chronicles 33 into a jewel of Second Temple penitential poetry."
+ },
+ {
+  "key": "1 Maccabees 2:49-68",
+  "title": "Mattathias's Farewell Ode & Exemplars of Faithfulness",
+  "corpus": "dc",
+  "verseNotes": {
+   "script": "Νῦν, ὦ τέκνα, ζηλώσατε τῷ νόμῳ καὶ δότε τὰς ψυχὰς ὑμῶν ὑπὲρ διαθήκης πατέρων ἡμῶν",
+   "dir": "ltr",
+   "translit": "Nyn, o tekna, zelosate to nomo kai dote tas psychas hymon hyper diathekes pateron hemon",
+   "meter": "Elevated testamentary exhortation and exemplar poem ('paraklesis' / farewell charge) cataloging ancestral figures who stood firm in zeal and covenant fidelity before urging courage and brotherhood."
+  },
+  "poetics": {
+   "title": "Mattathias's Farewell Ode & Exemplars of Faithfulness — 1 Maccabees 2:49-68",
+   "tags": [
+    "anaphora",
+    "repetition",
+    "wisdom",
+    "judgment"
+   ],
+   "devices": [
+    "<strong>Anaphoric Exemplar Catalog ('En to...', vv. 52–60):</strong> Recites a rhythmic litany of ancestral models—Abraham tested, Joseph keeping commandment, Phinehas zealous, Joshua, Caleb, David, Elijah, Hananiah/Azariah/Mishael, and Daniel.",
+    "<strong>Zeal &amp; Covenant-Life Call (v. 50):</strong> Urges sons to be zealous for the law ('zelosate to nomo') and give their lives for the covenant of their fathers ('hyper diathekes pateron').",
+    "<strong>Brotherly Counsel &amp; Warning Against Sinners (vv. 62–66):</strong> Balances elevating Simon as counsel and Judas as mighty warrior with a closing admonition not to fear the words of a sinner ('hamartolos') whose glory ends in worms/dust."
+   ],
+   "translationLoss": "The recurring temporal preposition 'en to...' ('in the [time/act] of...') creates a litany-like cadence across the ten historical exemplars that varied English conjunctions can mask."
+  },
+  "parallels": [
+   {
+    "ref": "Sirach 44:1–50:21",
+    "note": "Praise of ancestors/famous men in Ben Sira."
+   },
+   {
+    "ref": "Deuteronomy 31:1–8",
+    "note": "Farewell commissioning and charge to be strong and courageous."
+   }
+  ],
+  "allusions": [
+   {
+    "ref": "Genesis 22 & 39; Numbers 25; Daniel 3 & 6",
+    "note": "The scriptural episodes recalled across the exemplar catalog."
+   }
+  ],
+  "studyNote": "Overview &amp; Literary Form — Adds a testamentary exemplar poem to data/05-deuterocanon.js that brings heroic and covenantal memory into the poetic index. Key Terms &amp; Motifs — Centers on 'zelosate to nomo' (be zealous for the law), 'diathekes pateron' (covenant of ancestors), and 'isxyete' (be strong). Prose &amp; Canonical Context — Models an ancestral faith catalog (comparable to Hebrews 11) inside Hasmonean historical narrative."
+ }
+]);

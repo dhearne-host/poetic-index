@@ -9,8 +9,8 @@ const BIBLE_SOURCES = {
   bsb: { label: "BSB", name: "Berean Standard Bible (BSB)", file: "bible-bsb.js", gateway: "BSB", preference: true },
   jps: { label: "JPS", name: "The Holy Scriptures — Jewish Publication Society (1917)", file: "bible-jps.js", gateway: null, preference: true, testament: "ot" },
   lxx: {
-    label: "LXX", name: "The Septuagint — Brenton\u2019s English translation (eBible.org edition, 2012), public domain",
-    file: "bible-lxx.js", gateway: null, preference: true, testament: "ot", except: ["Nehemiah"], mapped: true,
+    label: "LXX", name: "The Septuagint — Brenton\u2019s English translation (eBible.org edition, 2012; Nehemiah from eBible.org\u2019s Brenton edition), public domain",
+    file: "bible-lxx.js", gateway: null, preference: true, testament: "ot", mapped: true,
     note: "Each LXX verse is shown under the Hebrew (KJV/JPS) verse number it translates; where the LXX numbers it differently its own number (as numbered in this edition) is shown in grey. In Psalms 113\u2013115 this edition divides the psalms as the Hebrew does, so its numbers there differ from the traditional Septuagint numbering. A greyed line means the LXX has no counterpart. \u2303 marks a plural \u201cyou\u201d.",
     link: { url: "https://ebible.org", label: "eBible.org" }
   },
@@ -39,8 +39,7 @@ function verseLabel(v, multiChapter) {
   return (multiChapter ? v.chapter + ":" : "") + v.verse;
 }
 
-/* Why a source cannot be used for a book (null when it can). JPS and the LXX cover the Hebrew Bible only,
-   and the eBible LXX file has no Nehemiah. */
+/* Why a source cannot be used for a book (null when it can). JPS and the LXX cover the Hebrew Bible only. */
 function sourceUnavailableReason(src, bookObj) {
   if (src.testament && !(bookObj && bookObj.t === src.testament)) return `${src.label} covers the Hebrew Bible only`;
   if (src.except && bookObj && src.except.includes(bookObj.n)) return `${src.label} text for ${bookObj.n} is not in the source file`;

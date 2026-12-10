@@ -842,3 +842,233 @@ window.registerPoeticPassages("cat-prophets", [
     studyNote: "Shifts from an urgent shofar alarm and locust/theophanic Day-of-YHWH army into a liturgical call to rend hearts rather than garments, grounded in YHWH's Exodus 34:6 character ('gracious and compassionate')."
   }
 ]);
+
+/* Added v1.14 from the Word-document expansion (tools/import record). */
+window.registerPoeticPassages("cat-prophets", [
+ {
+  "key": "Isaiah 42:1-4",
+  "title": "First Servant Song — Justice, Gentle Breath & Bruised Reed",
+  "corpus": "hb",
+  "verseNotes": {
+   "script": "הֵן עַבְדִּי אֶתְמָךְ־בּוֹ בְּחִירִי רָצְתָה נַפְשִׁי · לֹא יִצְעַק וְלֹא יִשָּׂא וְלֹא־יַשְׁמִיעַ בַּחוּץ קוֹלוֹ",
+   "dir": "rtl",
+   "translit": "Hen 'avdi 'etmokh-bo b'khiri ratztah nafshi · lo yitz'aq v'lo yissa v'lo-yashmi'a ba-khutz qolo",
+   "meter": "Servant song / prophetic commissioning poem in balanced poetic lines; shifts from divine presentation ('Hen 'avdi', 'Behold my servant') and Spirit-endowment to quiet, persistent justice ('mishpat') and coastland/law ('torah') expectation."
+  },
+  "poetics": {
+   "title": "First Servant Song — Justice, Gentle Breath & Bruised Reed — Isaiah 42:1-4",
+   "tags": [
+    "chiasm",
+    "metaphor",
+    "antithesis",
+    "repetition"
+   ],
+   "devices": [
+    "<strong>Gentle Restraint &amp; Fragile Imagery (vv. 2–3):</strong> Contrasts non-strident speech in the streets with not breaking a bruised reed ('qaneh ratzutz') and not quenching a dimly burning wick ('pishtah khehah').",
+    "<strong>Justice to the Nations ('Mishpat' &amp; 'Torah', vv. 1, 3–4):</strong> Links bringing forth justice ('mishpat') to the nations with coastlands ('iyyim') waiting for his instruction ('torato').",
+    "<strong>No Flickering or Crushing Wordplay (v. 4):</strong> Pairs steady persistence ('lo yikheh v'lo yarutz', 'he will not grow dim or be crushed')—echoing the 'khehah' wick and 'ratzutz' reed of v. 3."
+   ],
+   "translationLoss": "English misses the deliberate root echo between v. 3 and v. 4: the servant neither breaks a 'bruised' ('ratzutz') reed nor snuffs a 'dim' ('khehah') wick, and he himself will neither 'grow dim' ('yikheh') nor 'be bruised/crushed' ('yarutz')."
+  },
+  "chiasm": {
+   "title": "Chiastic Servant Commissioning — Gentle Justice (Isaiah 42:1–4)",
+   "pivot": "<strong>Center &amp; Pivot:</strong> Tender preservation of fragile life—neither breaking a bruised reed nor extinguishing a dimly burning wick (v. 3a–b)—anchors the Servant's method.",
+   "symmetry": "<strong>Structural Symmetry &amp; Echoes:</strong> A/A' frames bringing justice ('mishpat') to the nations and distant coastlands (vv. 1, 4); B/B' pairs non-strident restraint in the street (v. 2) with bringing forth justice in faithfulness (v. 3c).",
+   "lines": [
+    "<strong>A (v. 1):</strong> Presentation of the chosen servant upheld by YHWH, Spirit-endowed to bring forth justice ('mishpat') to the nations.",
+    "<strong>B (v. 2):</strong> Negative characterization of method—neither crying out, lifting up the voice, nor making it heard in the street.",
+    "<strong>C (Pivot, v. 3a–b):</strong> Tender preservation of fragile life—a bruised reed is not broken and a dimly burning wick is not extinguished.",
+    "<strong>B' (v. 3c):</strong> Steadfastness in truth—he brings forth justice in faithfulness ('le'emet yotzi mishpat').",
+    "<strong>A' (v. 4):</strong> Unbroken endurance until justice is set in the earth while distant coastlands wait for his torah."
+   ]
+  },
+  "parallels": [
+   {
+    "ref": "Isaiah 49:1–6 & 50:4–9",
+    "note": "Second and third servant songs extending light to the nations and steadfast endurance."
+   },
+   {
+    "ref": "Isaiah 52:13–53:12",
+    "note": "Fourth servant song of silent endurance and vicarious vindication."
+   }
+  ],
+  "allusions": [
+   {
+    "ref": "Matthew 12:18–21",
+    "note": "Quoting Isaiah 42:1–4 regarding gentle healing and hope for the nations."
+   }
+  ],
+  "studyNote": "Overview &amp; Literary Form — Anchors the Servant Song sequence in data/04-prophets.js by pairing cosmic justice for the nations with delicate care for what is bruised or nearly extinguished. Key Terms &amp; Motifs — Centers on 'mishpat' (justice), 'qaneh ratzutz' (bruised reed), 'pishtah khehah' (dim wick), and 'torah' (instruction). Prose &amp; Canonical Context — Inaugurates the four Servant Songs in Deutero-Isaiah."
+ },
+ {
+  "key": "Isaiah 50:4-9",
+  "title": "Third Servant Song — Disciple's Tongue, Morning Ear & Flint Face",
+  "corpus": "hb",
+  "verseNotes": {
+   "script": "אֲדֹנָי יְהוִה נָתַן לִי לְשׁוֹן לִמּוּדִים · שַׂמְתִּי פָנַי כַּחַלָּמִישׁ",
+   "dir": "rtl",
+   "translit": "'Adonai yhvh natan li l'shon limmudim · samti fanai ka-khallamish",
+   "meter": "First-person servant/disciple poem combining sapiential instruction imagery ('lashon limmudim', 'tongue of those taught') with courtroom/adversary vindication ('matzdiqi', 'the one who vindicates me')."
+  },
+  "poetics": {
+   "title": "Third Servant Song — Disciple's Tongue, Morning Ear & Flint Face — Isaiah 50:4-9",
+   "tags": [
+    "metaphor",
+    "antithesis",
+    "rhetorical-question",
+    "repetition"
+   ],
+   "devices": [
+    "<strong>Morning Awakening &amp; Taught Tongue (v. 4):</strong> Connects 'lashon limmudim' ('a tongue of learners/taught ones') with waking morning by morning ('ba-boqer ba-boqer') to listen like a disciple.",
+    "<strong>Physical Abuse &amp; Flint Resolve (vv. 6–7):</strong> Records giving the back to strikers, cheeks to pluckers, and face to spitting/shame, met by setting the face like flint ('khallamish').",
+    "<strong>Forensic Vindication Questions (vv. 8–9):</strong> Shifts from human opposition to courtroom challenge—'Who will contend with me?... My vindicator is near ('qarov matzdiqi'); accusers wear out like a garment.'"
+   ],
+   "translationLoss": "The repetition of 'limmudim' ('disciples/taught ones') twice in v. 4 links speaking ('tongue of disciples') directly to listening ('hears as disciples'), framing prophecy as attentive discipleship."
+  },
+  "parallels": [
+   {
+    "ref": "Isaiah 42:1–4 & 49:1–6",
+    "note": "Earlier servant poems of Spirit-endowment and mission to the nations."
+   },
+   {
+    "ref": "Isaiah 52:13–53:12",
+    "note": "Fourth servant song of silent endurance, physical suffering, and divine vindication."
+   }
+  ],
+  "allusions": [
+   {
+    "ref": "Matthew 26:67 & 27:30",
+    "note": "Spitting and blows in passion narratives echoing servant humiliation."
+   }
+  ],
+  "studyNote": "Overview &amp; Literary Form — Bridges the Servant Songs toward Isaiah 52:13–53:12 in data/04-prophets.js by voicing first-person morning attentiveness and steadfast trust. Key Terms &amp; Motifs — Highlights 'l'shon limmudim' (tongue of disciples), 'khallamish' (flint), and 'matzdiqi' (my vindicator). Prose &amp; Canonical Context — Introduces the theme of physical mistreatment and judicial vindication ahead of Isaiah 53."
+ },
+ {
+  "key": "Isaiah 12:1-6",
+  "title": "Song of Thanksgiving & Wells of Salvation",
+  "corpus": "hb",
+  "verseNotes": {
+   "script": "אוֹדְךָ יְהוָה כִּי אָנַפְתָּ בִּי יָשֹׁב אַפְּךָ וּתְנַחֲמֵנִי · וּשְׁאַבְתֶּם־מַיִם בְּשָׂשׂוֹן מִמַּעַיְנֵי הַיְשׁוּעָה",
+   "dir": "rtl",
+   "translit": "'Odekha yhvh ki 'anafta bi yashov 'app'kha ut'nakhameni · ush'avtem-mayim b'sasson mima'aynei ha-y'shu'ah",
+   "meter": "Liturgical hymn / song of thanksgiving ('odekha YHWH', 'I will thank you, YHWH') structured in two short praise movements marked by 'And you will say in that day' ('va'amarta ba-yom ha-hu')."
+  },
+  "poetics": {
+   "title": "Song of Thanksgiving & Wells of Salvation — Isaiah 12:1-6",
+   "tags": [
+    "hymn",
+    "metaphor",
+    "repetition",
+    "reversal"
+   ],
+   "devices": [
+    "<strong>Turned Anger &amp; Consolation (v. 1):</strong> Pairs 'your anger has turned away' ('yashov 'app'kha') with 'and you comfort me' ('ut'nakhameni') in personal thanksgiving.",
+    "<strong>Wells of Salvation ('Ma'aynei Ha-Y'shu'ah', v. 3):</strong> Images joyful water-drawing from springs of salvation—a vivid water-life metaphor in an arid landscape.",
+    "<strong>Zion Acclamation ('Qadosh Yisra'el', v. 6):</strong> Closes by calling 'inhabitant of Zion' ('yoshevet Tziyyon') to sing and shout because the Holy One of Israel is great in your midst."
+   ],
+   "translationLoss": "Verse 2 quotes Exodus 15:2 ('Yah YHWH is my strength and my song, and he has become my salvation'), turning the Red Sea deliverance song into a second-Exodus hymn."
+  },
+  "parallels": [
+   {
+    "ref": "Exodus 15:1–18",
+    "note": "Song of deliverance and praise after the Red Sea crossing."
+   },
+   {
+    "ref": "Isaiah 40:1–11",
+    "note": "Comfort ('nakhamu') and herald song opening the book of consolation."
+   }
+  ],
+  "allusions": [
+   {
+    "ref": "John 7:37–38",
+    "note": "Living-water motifs echoing thirst, joyful drawing, and festival celebration."
+   }
+  ],
+  "studyNote": "Overview &amp; Literary Form — Provides a compact, celebratory hymn of praise and water-drawing imagery within data/04-prophets.js that balances judgment oracles. Key Terms &amp; Motifs — Centers on 'ut'nakhameni' (comfort me), 'ma'aynei ha-y'shu'ah' (wells of salvation), and 'Qadosh Yisra'el' (Holy One of Israel). Prose &amp; Canonical Context — Seals the Book of Immanuel (Isaiah 1–12) with a liturgical doxology."
+ },
+ {
+  "key": "Jeremiah 20:7-18",
+  "title": "Jeremiah's Lament, Enticement Wordplay & Curse of Birth",
+  "corpus": "hb",
+  "verseNotes": {
+   "script": "פִּתִּיתַנִי יְהוָה וָאֶפָּת חֲזַקְתַּנִי וַתּוּכָל · וְהָיָה בְלִבִּי כְּאֵשׁ בֹּעֶרֶת עָצֻר בְּעַצְמֹתָי",
+   "dir": "rtl",
+   "translit": "Pittitani yhvh va'eppat chazaqtani vattukhal · v'hayah v'libbi k'esh bo'eret 'atzur b'atzmotai",
+   "meter": "Prophetic lament ('confession') moving from complaint over divine persuasion and mockery to an inner fire metaphor, praise for deliverance, and an impassioned curse on the day of birth."
+  },
+  "poetics": {
+   "title": "Jeremiah's Lament, Enticement Wordplay & Curse of Birth — Jeremiah 20:7-18",
+   "tags": [
+    "lament",
+    "wordplay",
+    "metaphor",
+    "reversal"
+   ],
+   "devices": [
+    "<strong>Persuasion / Enticement Wordplay ('Pittitani', v. 7):</strong> Plays on 'pittitani' ('you enticed/persuaded me') and 'va'eppat' ('and I was enticed/overpowered') alongside 'chazaqtani' ('you prevailed over me').",
+    "<strong>Shut-Up Fire in the Bones (v. 9):</strong> Compares the prophetic word to a burning fire ('k'esh bo'eret') shut up in his bones ('atzur b'atzmotai'), making silence impossible despite derision.",
+    "<strong>Birth-Day Curse &amp; Lament (vv. 14–18):</strong> Concludes by cursing the day he was born ('arur ha-yom 'asher yulladti bo') and asking why he came forth from the womb to see toil and sorrow."
+   ],
+   "translationLoss": "The verb 'patah' ('pittitani', v. 7) carries connotations of seduction, persuasion, and overpowering—dramatizing prophetic vocation as an irresistible inner compulsion."
+  },
+  "parallels": [
+   {
+    "ref": "Job 3:1–26",
+    "note": "Cursing the day/night of birth and longing against sorrow."
+   },
+   {
+    "ref": "Jeremiah 31:15–22",
+    "note": "Deep lament and emotional tension in Jeremiah's scroll."
+   }
+  ],
+  "allusions": [
+   {
+    "ref": "Jeremiah 1:4–10",
+    "note": "Prophetic call and commissioning that now feels like overpowering constraint."
+   }
+  ],
+  "studyNote": "Overview &amp; Literary Form — Captures the raw emotional whiplash of prophetic lament in data/04-prophets.js, linking wordplay on persuasion and burning inward fire with a birth-day curse. Key Terms &amp; Motifs — Highlights 'pittitani' (enticed/persuaded), 'k'esh bo'eret' (burning fire), 'magor missaviv' (terror on every side), and 'arur ha-yom' (cursed be the day). Prose &amp; Canonical Context — Climaxes Jeremiah's 'Confessions' (Jeremiah 11–20) immediately following his imprisonment in the stocks."
+ },
+ {
+  "key": "Ezekiel 19:1-14",
+  "title": "Qinah Dirge Over Judah's Lioness, Cubs & Uprooted Vine",
+  "corpus": "hb",
+  "verseNotes": {
+   "script": "וְאַתָּה שָׂא קִינָה אֶל־נְשִׂיאֵי יִשְׂרָאֵל · אִמֵּךְ כַּגֶּפֶן בְּדָמֵךְ עַל־מַיִם שְׁתוּלָה",
+   "dir": "rtl",
+   "translit": "V'attah sa' qinah 'el-n'si'ei yisra'el · 'immekh ka-gefen b'damekh 'al-mayim sh'tulah",
+   "meter": "Explicit 'qinah' ('lamentation', v. 1 and v. 14) in two poetic stanzas: a lioness-and-cubs dirge (vv. 1–9) followed by an uprooted-vine lament over royal power and fire."
+  },
+  "poetics": {
+   "title": "Qinah Dirge Over Judah's Lioness, Cubs & Uprooted Vine — Ezekiel 19:1-14",
+   "tags": [
+    "lament",
+    "metaphor",
+    "reversal"
+   ],
+   "devices": [
+    "<strong>Explicit 'Qinah' Framing (vv. 1, 14):</strong> Opens and closes with the 'qinah' dirge designation ('sa' qinah', 'lift up a lamentation') over the princes/leaders of Israel.",
+    "<strong>Lioness &amp; Cubs Capture (vv. 2–9):</strong> Traces two young lions ('k'firim') raised among lions—one snared to Egypt and the other brought in hooks to Babylon.",
+    "<strong>Vine Planted by Water &amp; Consuming Fire (vv. 10–14):</strong> Shifts to a mother-vine ('gefen') planted by waters ('al-mayim sh'tulah'), fruitful with branches until fire from a branch consumes its fruit."
+   ],
+   "translationLoss": "Ezekiel uses the classic 3+2 limping 'qinah' funeral rhythm—mourning living royal captives as though already dead."
+  },
+  "parallels": [
+   {
+    "ref": "Isaiah 5:1–7",
+    "note": "Vineyard imagery of lush cultivation and fiery ruin."
+   },
+   {
+    "ref": "Lamentations 1:1–22 & 4:1–22",
+    "note": "Qinah dirges mourning fallen leadership and ruined splendor."
+   }
+  ],
+  "allusions": [
+   {
+    "ref": "2 Kings 23:31–34 & 24:12–15",
+    "note": "Historical background of Jehoahaz taken to Egypt and Jehoiachin to Babylon."
+   }
+  ],
+  "studyNote": "Overview &amp; Literary Form — Adds an explicit prophetic 'qinah' to data/04-prophets.js that pairs animal-predator imagery with vine-and-fire royal tragedy. Key Terms &amp; Motifs — Centers on 'qinah' (funeral dirge), 'k'firim' (young lions), and 'gefen 'al-mayim sh'tulah' (vine planted by water). Prose &amp; Canonical Context — Illustrates how Hebrew prophets adapted funeral lament meter to mourn the collapse of the Davidic monarchy."
+ }
+]);

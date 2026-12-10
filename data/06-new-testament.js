@@ -759,3 +759,229 @@ window.registerPoeticPassages("cat-new-testament", [
     studyNote: "Traces an inverted Christological arc from divine status and self-emptying ('kenosis') down to crucifixion ('thanatou de staurou'), answered by God's hyper-exaltation and universal acclamation of Jesus as 'Kyrios'."
   }
 ]);
+
+/* Added v1.14 from the Word-document expansion (tools/import record). */
+window.registerPoeticPassages("cat-new-testament", [
+ {
+  "key": "John 17:1-26",
+  "title": "Jesus's Farewell / High Priestly Prayer",
+  "corpus": "nt",
+  "verseNotes": {
+   "script": "Πάτερ, ἐλήλυθεν ἡ ὥρα· δόξασόν σου τὸν υἱόν, ἵνα ὁ υἱὸς δοξάσῃ σέ · ἵνα πάντες ἓν ὦσιν",
+   "dir": "ltr",
+   "translit": "Pater, elelythen he hora; doxason sou ton hyion, hina ho hyios doxase se · hina pantes hen osin",
+   "meter": "Sustained Johannine farewell prayer moving in concentric thematic circles across mutual glorification of Father and Son, keeping/sanctifying the disciples in truth, and future believers unified in divine love."
+  },
+  "poetics": {
+   "title": "Jesus's Farewell / High Priestly Prayer — John 17:1-26",
+   "tags": [
+    "chiasm",
+    "repetition",
+    "antithesis",
+    "inclusio"
+   ],
+   "devices": [
+    "<strong>Reciprocal Glorification ('Doxazo', vv. 1, 4–5, 22, 24):</strong> Interlocks Father and Son through reciprocal verbs—glorifying the Son so the Son glorifies the Father with the glory shared before the world existed ('pro tou ton kosmon einai para soi').",
+    "<strong>In-the-World / Not-of-the-World Antithesis (vv. 11, 14–16):</strong> Balances 'en to kosmo' ('in the world') with 'ouk eisin ek tou kosmou' ('not of the world') while asking not for removal from the world but protection from the evil one and sanctification in truth.",
+    "<strong>Unified Indwelling ('Kathos... Kai', vv. 11, 21–23):</strong> Repeats comparative 'just as... so also' clauses ('kathos sy, pater, en emoi kago en soi') to bind Father, Son, and believers into shared glory and love."
+   ],
+   "translationLoss": "English variations between 'glory/glorify' and 'consecrate/sanctify' ('hagiazo', vv. 17, 19) can obscure how Jesus's self-consecration mirrors the disciples' sanctification in truth."
+  },
+  "chiasm": {
+   "title": "Concentric Farewell Prayer — Unity &amp; Sanctification (John 17:1–26)",
+   "pivot": "<strong>Center &amp; Pivot:</strong> Holy Father, keep them in your name that they may be one, and sanctify them in the truth as Jesus consecrates himself (vv. 11b–19).",
+   "symmetry": "<strong>Structural Symmetry &amp; Echoes:</strong> A/A' frames pre-cosmic glory shared between Father and Son before the foundation of the world (vv. 1–5, 24–26); B/B' pairs manifesting the Father's name to the first disciples (vv. 6–11a) with future believers coming to faith and unity through their word (vv. 20–23).",
+   "lines": [
+    "<strong>A (vv. 1–5):</strong> Prayer for mutual glorification as the hour arrives, eternal life in knowing God and Christ, and pre-cosmic glory.",
+    "<strong>B (vv. 6–11a):</strong> Manifesting the Father's name to those given out of the world, keeping the word, and handing over petition at departure.",
+    "<strong>C (Pivot, vv. 11b–19):</strong> Holy Father, keep them in your name so they may be one; sanctify them in truth ('en te aletheia') as Jesus consecrates himself.",
+    "<strong>B' (vv. 20–23):</strong> Expansion to all who believe through their word—that all may be one in Father and Son so the world may believe.",
+    "<strong>A' (vv. 24–26):</strong> Final desire that believers behold the glory given before the foundation of the world, sealed with indwelling love."
+   ]
+  },
+  "parallels": [
+   {
+    "ref": "John 1:1–18",
+    "note": "Johannine prologue themes of pre-existent glory, truth, and making the Father known."
+   },
+   {
+    "ref": "Matthew 6:9–13",
+    "note": "Reverent address to 'Father' and hallowing/keeping the divine name."
+   }
+  ],
+  "allusions": [
+   {
+    "ref": "Exodus 33:18–23 & Numbers 6:24–26",
+    "note": "Divine name, glory, and priestly keeping/guarding of the covenant community."
+   }
+  ],
+  "studyNote": "Overview &amp; Literary Form — Adds the New Testament's longest sustained prayer to data/06-new-testament.js, balancing shorter infancy canticles with Johannine concentric repetition. Key Terms &amp; Motifs — Centers on 'hora' (hour), 'doxazo' (glorify), 'en te aletheia' (in the truth), and 'hina pantes hen osin' (that all may be one). Prose &amp; Canonical Context — Culminates the Farewell Discourse (John 13–17) in data/06-new-testament.js before the passion narrative begins."
+ },
+ {
+  "key": "Matthew 6:9-13",
+  "title": "The Lord's Prayer (Pater Noster)",
+  "corpus": "nt",
+  "verseNotes": {
+   "script": "Πάτερ ἡμῶν ὁ ἐν τοῖς οὐρανοῖς· ἁγιασθήτω τὸ ὄνομά σου, ἐλθέτω ἡ βασιλεία σου, γενηθήτω τὸ θέλημά σου",
+   "dir": "ltr",
+   "translit": "Pater hemon ho en tois ouranois; hagiastheto to onoma sou, eltheto he basileia sou, genetheto to thelema sou",
+   "meter": "Concise liturgical petition prayer structured in two balanced triads—three second-person 'Your' ('sou') petitions oriented toward God's name, kingdom, and will, followed by three first-person plural 'us/our' ('hemin / hemon') petitions."
+  },
+  "poetics": {
+   "title": "The Lord's Prayer (Pater Noster) — Matthew 6:9-13",
+   "tags": [
+    "parallelism",
+    "antithesis",
+    "repetition"
+   ],
+   "devices": [
+    "<strong>Imperative Aorist Passive Triad ('-theto', vv. 9b–10):</strong> Chains three third-person passive imperatives—'hagiastheto' ('be hallowed'), 'eltheto' ('come'), 'genetheto' ('be done')—anchored by 'sou' ('Your') and rounded by 'hos en ourano kai epi ges' ('as in heaven, so on earth').",
+    "<strong>Bread, Debts &amp; Deliverance Triad (vv. 11–13):</strong> Shifts to immediate communal dependence: daily/coming bread ('ton arton hemon ton epiousion'), reciprocal forgiveness of debts ('ta opheilemata hemon'), and rescue from trial/evil.",
+    "<strong>Heaven-and-Earth Polarity (vv. 9a, 10b):</strong> Links 'ho en tois ouranois' ('who are in heaven') with 'hos en ourano kai epi ges' ('as in heaven, also on earth'), echoing the Gloria's heaven-earth symmetry."
+   ],
+   "translationLoss": "The rare adjective 'epiousion' (v. 11) carries both 'daily/necessary for existence' and 'for the coming day,' while 'opheilemata' (v. 12) literally means 'debts' rather than generic 'trespasses.'"
+  },
+  "parallels": [
+   {
+    "ref": "Luke 11:2–4",
+    "note": "Lukan form of the prayer with concise petitions and 'sins' ('hamartias') paired with 'everyone indebted'."
+   },
+   {
+    "ref": "Matthew 5:3–12",
+    "note": "Sermon on the Mount kingdom framework and beatitude orientation."
+   }
+  ],
+  "allusions": [
+   {
+    "ref": "Ezekiel 36:23 & Proverbs 30:8",
+    "note": "God sanctifying his great name and providing allotted daily bread."
+   }
+  ],
+  "studyNote": "Overview &amp; Literary Form — Provides the foundational Gospel prayer form in data/06-new-testament.js, showcasing crisp imperative rhythm and balanced 'Your' vs. 'our' strophes. Key Terms &amp; Motifs — Highlights 'hagiastheto' (be hallowed), 'basileia' (kingdom), 'epiousion' (daily/coming bread), and 'opheilemata' (debts). Prose &amp; Canonical Context — Anchors Jesus's teaching on authentic prayer at the center of the Sermon on the Mount (Matthew 6)."
+ },
+ {
+  "key": "Revelation 15:3-4",
+  "title": "Song of Moses and the Lamb",
+  "corpus": "nt",
+  "verseNotes": {
+   "script": "Μεγάλα καὶ θαυμαστὰ τὰ ἔργα σου, κύριε ὁ θεὸς ὁ παντοκράτωρ· δίκαιαι καὶ ἀληθιναὶ αἱ ὁδοί σου, ὁ βασιλεὺς τῶν ἐθνῶν",
+   "dir": "ltr",
+   "translit": "Megala kai thaumasta ta erga sou, kyrie ho theos ho pantokrator; dikaiai kai alethinai hai hodoi sou, ho basileus ton ethnon",
+   "meter": "Apocalyptic victory canticle ('ten oden Mouseos tou doulou tou theou kai ten oden tou arniou') sung beside the sea of glass mingled with fire, weaving Septuagintal psalm and prophetic phrases into universal worship."
+  },
+  "poetics": {
+   "title": "Song of Moses and the Lamb — Revelation 15:3-4",
+   "tags": [
+    "hymn",
+    "rhetorical-question",
+    "parallelism",
+    "theophany"
+   ],
+   "devices": [
+    "<strong>Paired Adjectival Acclamations (v. 3b–c):</strong> Balances 'Megala kai thaumasta ta erga sou' ('Great and wondrous are your works') with 'dikaiai kai alethinai hai hodoi sou' ('righteous and true are your ways').",
+    "<strong>Rhetorical Questions &amp; Universal Worship (v. 4):</strong> Asks 'tis ou me phobethe... kai doxasei to onoma sou;' ('Who will not fear and glorify your name?'), grounded by 'hoti monos hosios' ('for you alone are holy') and all nations coming to worship.",
+    "<strong>Sea-of-Glass Exodus Typology (v. 2):</strong> Sets conquerors holding harps of God beside a sea of glass mingled with fire ('epi ten thalassan ten hyalinen') singing the Song of Moses and the Lamb."
+   ],
+   "translationLoss": "Calling the canticle simultaneously 'the song of Moses the servant of God and the song of the Lamb' links Red Sea deliverance (Exodus 15) directly to apocalyptic redemption."
+  },
+  "parallels": [
+   {
+    "ref": "Revelation 4:8, 11 & 5:9–10, 12–13",
+    "note": "Throne-room hymns of holiness, worthiness, and universal praise."
+   },
+   {
+    "ref": "Exodus 15:1–18",
+    "note": "Song of Moses at the Red Sea celebrating divine victory and majesty."
+   }
+  ],
+  "allusions": [
+   {
+    "ref": "Psalm 86:9, Psalm 145:17 & Jeremiah 10:7",
+    "note": "All nations coming to worship, righteous ways, and 'Who would not fear you, O King of the nations?'"
+   }
+  ],
+  "studyNote": "Overview &amp; Literary Form — Rounds out the Revelation hymn sequence in data/06-new-testament.js by explicitly uniting the Song of Moses with the Song of the Lamb. Key Terms &amp; Motifs — Centers on 'pantokrator' (Almighty), 'basileus ton ethnon' (King of the nations), and 'monos hosios' (alone holy). Prose &amp; Canonical Context — Bridges Old Testament Exodus typology with the eschatological worship of the Apocalypse."
+ },
+ {
+  "key": "1 Peter 2:22-25",
+  "title": "Suffering Servant Christological Stanza",
+  "corpus": "nt",
+  "verseNotes": {
+   "script": "ὃς ἁμαρτίαν οὐκ ἐποίησεν οὐδὲ εὑρέθη δόλος ἐν τῷ στόματι αὐτοῦ · οὗ τῷ μώλωπι ἰάθητε",
+   "dir": "ltr",
+   "translit": "Hos hamartian ouk epoiesen oude heurethe dolos en to stomati autou · hou to molopi iathete",
+   "meter": "Relative-pronoun Christological confession ('hos hamartian ouk epoiesen...') built on rhythmic relative clauses ('hos... hos... hou...') that adapt Isaiah 53 into an early Christian passion poem."
+  },
+  "poetics": {
+   "title": "Suffering Servant Christological Stanza — 1 Peter 2:22-25",
+   "tags": [
+    "hymn",
+    "anaphora",
+    "antithesis",
+    "shepherd"
+   ],
+   "devices": [
+    "<strong>Relative-Pronoun Anaphora ('Hos... Hos... Hou', vv. 22–24):</strong> Links three consecutive Christological lines with relative pronouns ('who committed no sin... who when reviled... by whose wound'), matching early hymnic style (cf. Col 1:15; Phil 2:6; 1 Tim 3:16).",
+    "<strong>Non-Retaliatory Antithesis (v. 23):</strong> Contrasts 'loidoroumenos ouk anteloidorei' ('when reviled, he did not revile in return') and 'paschon ouk epeilei' ('when suffering, he did not threaten') with entrusting himself to the one who judges justly.",
+    "<strong>Wound-to-Healing &amp; Shepherd Return (vv. 24–25):</strong> Pairs 'by his wound/bruise you were healed' ('to molopi iathete') with straying sheep returning to the Shepherd and Overseer ('poimena kai episkopon') of souls."
+   ],
+   "translationLoss": "The singular Greek noun 'molopi' ('wound/welt/bruise') intensifies the paradox of healing through Christ's bodily suffering, while 'episkopon' ('overseer/guardian') pairs pastoral care with protective watchfulness."
+  },
+  "parallels": [
+   {
+    "ref": "Philippians 2:6–11 & 1 Timothy 3:16",
+    "note": "Relative-clause Christological hymns tracing humiliation and redemptive efficacy."
+   }
+  ],
+  "allusions": [
+   {
+    "ref": "Isaiah 53:4–9, 12",
+    "note": "Direct verbal echoes of no deceit in mouth, silent endurance, bearing sins, healing by stripes/wounds, and straying sheep."
+   }
+  ],
+  "studyNote": "Overview &amp; Literary Form — Creates a direct New Testament poetic bridge to the Fourth Servant Song (Isaiah 52:13–53:12) in your Prophets module. Key Terms &amp; Motifs — Highlights 'dolos' (deceit), 'to molopi iathete' (by whose wound you were healed), and 'poimena kai episkopon' (Shepherd and Overseer). Prose &amp; Canonical Context — Embeds an early Christian passion hymn inside household ethical instruction in data/06-new-testament.js."
+ },
+ {
+  "key": "Romans 11:33-36",
+  "title": "Doxology on the Depth of God's Wisdom & Knowledge",
+  "corpus": "nt",
+  "verseNotes": {
+   "script": "Ὦ βάθος πλούτου καὶ σοφίας καὶ γνώσεως θεοῦ · ὅτι ἐξ αὐτοῦ καὶ δι᾽ αὐτοῦ καὶ εἰς αὐτὸν τὰ πάντα· αὐτῷ ἡ δόξα εἰς τοὺς αἰῶνας, ἀμήν",
+   "dir": "ltr",
+   "translit": "O bathos ploutou kai sophias kai gnoseos theou · hoti ex autou kai di' autou kai eis auton ta panta; auto he doxa eis tous aionas, amen",
+   "meter": "Climactic epistolary doxology opening with an exclamation ('O bathos ploutou kai sophias kai gnoseos theou'), moving through three scriptural rhetorical questions, and closing in a prepositional triad and 'Amen'."
+  },
+  "poetics": {
+   "title": "Doxology on the Depth of God's Wisdom & Knowledge — Romans 11:33-36",
+   "tags": [
+    "hymn",
+    "rhetorical-question",
+    "wisdom",
+    "repetition"
+   ],
+   "devices": [
+    "<strong>Exclamatory Triad &amp; Alpha-Privative Adjectives (v. 33):</strong> Opens with 'O depth of riches and wisdom and knowledge of God!' and pairs two sweeping alpha-privative adjectives—'anexerauneta' ('unsearchable') judgments and 'anexichniastoi' ('inscrutable/untraceable') ways.",
+    "<strong>Rhetorical Questions from Isaiah &amp; Job (vv. 34–35):</strong> Chains three 'Tis...' ('Who...?') questions echoing Isaiah 40:13 and Job 41:11 to underscore divine self-sufficiency.",
+    "<strong>Prepositional Triad ('Ex / Di' / Eis', v. 36):</strong> Concentrates cosmic origin, agency, and goal into three prepositions—'from him and through him and to him are all things' ('ex autou kai di' autou kai eis auton ta panta')."
+   ],
+   "translationLoss": "The paired alpha-privative adjectives 'anexerauneta' (beyond judicial investigation) and 'anexichniastoi' (leaving no footprint to track) create a resonant Greek acoustic cadence."
+  },
+  "parallels": [
+   {
+    "ref": "Colossians 1:15–20",
+    "note": "Prepositional cascade 'en / di' / eis' binding all things in Christ."
+   },
+   {
+    "ref": "Wisdom of Solomon 7:22–8:1",
+    "note": "Alpha-privative praise of divine wisdom's depth and ordering."
+   }
+  ],
+  "allusions": [
+   {
+    "ref": "Isaiah 40:13 & Job 41:11",
+    "note": "Septuagintal phrasing on knowing the mind of the Lord, counseling him, and giving to him first."
+   }
+  ],
+  "studyNote": "Overview &amp; Literary Form — Adds a concise, rhetorically dense Pauline doxology to data/06-new-testament.js that ties together wisdom, mystery, and cosmic sovereignty. Key Terms &amp; Motifs — Centers on 'bathos' (depth), 'anexerauneta' (unsearchable), 'anexichniastoi' (untraceable), and 'ex autou kai di' autou kai eis auton'. Prose &amp; Canonical Context — Seals Paul's three-chapter reflection on Israel and Gentile mercy (Romans 9–11) before turning to ethical exhortation."
+ }
+]);

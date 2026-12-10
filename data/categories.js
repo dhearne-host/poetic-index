@@ -43,6 +43,18 @@ window.registerPoeticCategories([
     desc: "Hebraic parallelism, poetic laments, allegories, and concentric chiastic structures."
   },
   {
+    id: "cat-doctrine-covenants",
+    label: "Doctrine & Covenants",
+    title: "Doctrine and Covenants Prayers & Hymns",
+    desc: "Lament, vision and temple-dedication passages."
+  },
+  {
+    id: "cat-pearl",
+    label: "Pearl of Great Price",
+    title: "Pearl of Great Price Visions & Laments",
+    desc: "Poetic passages from Moses and Abraham."
+  },
+  {
     id: "cat-pseudepigrapha-apocrypha",
     label: "Pseudepigrapha & Apocrypha",
     title: "Old & New Testament Pseudepigrapha and Apocryphal Poetry",

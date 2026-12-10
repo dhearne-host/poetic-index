@@ -10,7 +10,7 @@ data/
   01-torah-history.js … 08-…js     one file per category, one record per passage
 bible-kjv.js, bible-bsb.js         verse text for the "Read Verse" pop-out
 bible-jps.js                       Jewish Publication Society Tanakh (1917), Hebrew Bible books only
-bible-lxx.js                       Septuagint (Brenton, eBible.org 2012), Hebrew Bible books, plus the Hebrew-to-LXX verse map
+bible-lxx.js                       Septuagint (Brenton, eBible.org 2012; Nehemiah from eBible.org eng-Brenton), Hebrew Bible books, plus the Hebrew-to-LXX verse map
 bible-ocp.js                       English text of 1 Enoch, 2 Baruch, 4 Baruch, Psalms of Solomon, Psalm 151
 bible-bom.js, bible-pgp.js, bible-dc.js   Book of Mormon, Pearl of Great Price, Doctrine and Covenants
 bible-odes.js                      The Odes of Solomon (Nuhra Version, 2021)
@@ -104,7 +104,7 @@ between; other sources are chosen automatically from the book:
 |---|---|---|
 | KJV / BSB | `bible-kjv.js`, `bible-bsb.js` | the Bible (KJV also has the Apocrypha) |
 | JPS | `bible-jps.js` | the 39 Hebrew Bible books (same chapter/verse numbering as the KJV) |
-| LXX | `bible-lxx.js` | the Hebrew Bible books except Nehemiah (not in the eBible file); shown under the Hebrew verse numbers |
+| LXX | `bible-lxx.js` | all 39 Hebrew Bible books (Nehemiah comes from the separate eBible eng-Brenton file); shown under the Hebrew verse numbers |
 | OCP | `bible-ocp.js` | 1 Enoch, 2 Baruch, 4 Baruch, Psalms of Solomon, Psalm 151 |
 | BoM | `bible-bom.js` | 1 Nephi … Moroni |
 | PGP | `bible-pgp.js` | Moses, Abraham, Joseph Smith—Matthew, Joseph Smith—History, Articles of Faith |
@@ -182,10 +182,16 @@ translates each Hebrew (KJV/JPS) verse, so a verse lines up with the same verse 
 
 The map lives in `tools/source/lxx-hebrew-map.json` and is plain data: `counts` (verses per Hebrew chapter), `map`
 (only the verses whose LXX number differs; `[]` = none), `extra`, `bridge`. Fix a verse by editing it, then run
-`python3 tools/build_lxx_text.py eng-lxx2012_usfx.xml bible-lxx.js` (the script refuses to write if the map points at an
+`python3 tools/build_lxx_text.py eng-lxx2012_usfx.xml bible-lxx.js --nehemiah eng-Brenton_usfx.xml` (the script refuses to write if the map points at an
 LXX verse that does not exist). `tools/source/lxx-map-review.csv` lists the entries worth a second look.
 Psalms are mapped by rule (Hebrew n = eBible n-1 from Psalm 10, with Psalms 9/10 and 147 joined/split and Psalms 11 and
 149 set by hand); every other book was aligned by comparing the English of the KJV and the LXX, then checked.
+Nehemiah: the eng-lxx2012 file stops at Ezra 10 (Greek Ezra-Nehemiah is one book, 2 Esdras, and chapters 11-23 are
+missing from it). `--nehemiah` takes Esdras B chapters 11-23 from eBible's eng-Brenton USFX (same 1851 translation,
+Brenton's original names) and stores them as Nehemiah 1-13. The map for it was set by hand from the known versification
+shifts and checked against the text: Hebrew 4:1-5 = LXX 3:33-37, Hebrew 4:7-23 = LXX 4:1-17, Hebrew 9:38 = LXX 10:1 and
+Hebrew 10:n = LXX 10:n+1; Hebrew 3:6-7 share one LXX verse; 17 Hebrew verses have no Greek counterpart (4:6, 7:68, parts of
+11 and 12).
 Note that eBible divides Psalms 113-115 as the Hebrew does, so its numbers there differ from the traditional LXX.
 
 

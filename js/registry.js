@@ -149,5 +149,13 @@ window.registerPoeticTranche = function(tranche) {
       if (Array.isArray(rec.allusions) && rec.allusions.length) R.allusions[rec.key] = rec.allusions.slice();
       if (rec.studyNote !== undefined && rec.studyNote !== "") R.studyNotes[rec.key] = rec.studyNote;
     });
+
+    /* Keep the Psalms in Psalter order, however they were added. */
+    if (categoryId === "cat-psalms") {
+      const num = p => parseInt(p.key.replace(/^Psalm\s+/, ""), 10) || 0;
+      const sorted = R.passages.filter(p => p.categoryId === categoryId).sort((a, b) => num(a) - num(b));
+      let i = 0;
+      R.passages.forEach((p, n) => { if (p.categoryId === categoryId) R.passages[n] = sorted[i++]; });
+    }
   };
 })();

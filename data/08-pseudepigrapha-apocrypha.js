@@ -563,3 +563,293 @@ window.registerPoeticPassages("cat-pseudepigrapha-apocrypha", [
     studyNote: "Embeds a rhythmic round-dance hymn inside the apocryphal narrative, pairing antithetical/paradoxical couplets with communal 'Amen' responses to enact liturgical unity."
   }
 ]);
+
+/* Added v1.14 from the Word-document expansion (tools/import record). */
+window.registerPoeticPassages("cat-pseudepigrapha-apocrypha", [
+ {
+  "key": "1 Enoch 84:1-6",
+  "title": "Enoch's Flood & Remnant Prayer (Book of Dreams)",
+  "corpus": "pse",
+  "verseNotes": {
+   "meter": "Solemn doxological petition prayer ('Enoch lifted up his hands in righteousness and blessed the Lord...') combining elevated titles of divine sovereignty with a plea to preserve a righteous remnant seed."
+  },
+  "poetics": {
+   "title": "Enoch's Flood & Remnant Prayer (Book of Dreams) — 1 Enoch 84:1-6",
+   "tags": [
+    "lament",
+    "anaphora",
+    "repetition",
+    "theophany"
+   ],
+   "devices": [
+    "<strong>Elevated Sovereign Epithets (vv. 2–3):</strong> Addresses God as 'Lord of eternity', 'Lord of lords', 'King of kings', and 'God of the whole world' whose authority, throne, and majesty endure forever.",
+    "<strong>Cosmic Witness &amp; Earthly Ruin Contrast (vv. 1, 4–5):</strong> Lifts hands in righteousness while heaven, earth, and luminaries stand before God as floodwaters/destruction sweep over the earth.",
+    "<strong>Remnant Seed Petition (v. 6):</strong> Pleads for a righteous and upright remnant ('zera' tzaddiq') to remain upon the earth rather than having all flesh swept away."
+   ],
+   "translationLoss": "Ge'ez rendering of a Second Temple Aramaic/Hebrew prayer smooths out underlying Semitic poetic parallelism and rhythmic invocation cadence."
+  },
+  "parallels": [
+   {
+    "ref": "1 Enoch 1:1–9",
+    "note": "Enoch blessing the chosen and righteous alongside cosmic theophany and judgment."
+   },
+   {
+    "ref": "Daniel 9:4–19 & 2 Baruch 21:1–26",
+    "note": "Exilic/cataclysmic prayer appealing to divine majesty, righteousness, and covenant mercy."
+   }
+  ],
+  "allusions": [
+   {
+    "ref": "Genesis 6:5–9:17",
+    "note": "Flood judgment upon the earth and preservation of a righteous remnant."
+   }
+  ],
+  "studyNote": "Overview &amp; Literary Form — Adds a solemn intercessory prayer from the Book of Dreams to data/08-pseudepigrapha-apocrypha.js. Key Terms &amp; Motifs — Centers on 'Lord of eternity', 'righteousness', 'all flesh', and preserving a 'righteous remnant'. Prose &amp; Canonical Context — Bridges Enoch's dream-visions of flood and judgment with hope for a faithful remnant."
+ },
+ {
+  "key": "Jubilees 1:19-25",
+  "title": "Moses's Intercessory Prayer for the Spirit of Holiness",
+  "corpus": "pse",
+  "verseNotes": {
+   "meter": "Sinaitic intercessory prayer moving from urgent pleas against adversarial rule and sin to a vision of a created clean heart, holy spirit, and covenant sonship."
+  },
+  "poetics": {
+   "title": "Moses's Intercessory Prayer for the Spirit of Holiness — Jubilees 1:19-25",
+   "tags": [
+    "lament",
+    "repetition",
+    "theophany",
+    "turning-point"
+   ],
+   "devices": [
+    "<strong>Petition Against Adversarial Dominion (vv. 19–20):</strong> Prays that the Lord not deliver Israel into the power of their enemies or let the spirit of Belial/the adversary rule over them to ensnare them from his path.",
+    "<strong>Creation of Clean Heart &amp; Holy Spirit (v. 23):</strong> Requests that God create a clean heart and a holy spirit ('ruach qodesh') and remove unrighteousness/stumbling blocks.",
+    "<strong>Covenant Father-Child Promise (vv. 24–25):</strong> Culminates in the reciprocal covenant assurance that God will be their Father and they will be his children in truth and righteousness forever."
+   ],
+   "translationLoss": "Translating Hebrew 'bara' ('create') into English/Ge'ez for 'a clean heart and a holy spirit' links inward covenant renewal directly to Genesis's creative act."
+  },
+  "parallels": [
+   {
+    "ref": "Psalm 51:10–12 & Ezekiel 36:26–27",
+    "note": "Creating a clean heart, renewing a right/holy spirit, and covenant indwelling."
+   },
+   {
+    "ref": "1 Enoch 84:1–6",
+    "note": "Intercessory prayer for deliverance from destructive rule and preservation of the covenant people."
+   }
+  ],
+  "allusions": [
+   {
+    "ref": "Exodus 32:11–14 & Deuteronomy 32:6",
+    "note": "Moses interceding on the mountain and Israel's father-child relationship with God."
+   }
+  ],
+  "studyNote": "Overview &amp; Literary Form — Brings a distinctive Sinaitic intercessory prayer on spirit-renewal and father-child covenant intimacy into data/08-pseudepigrapha-apocrypha.js. Key Terms &amp; Motifs — Highlights 'clean heart', 'holy spirit', 'spirit of the adversary', and 'Father and children in truth'. Prose &amp; Canonical Context — Frames the entire Book of Jubilees as a rewriting of Genesis–Exodus revelation on Mount Sinai."
+ },
+ {
+  "key": "3 Maccabees 2:1-20",
+  "title": "High Priest Simon's Sanctuary Prayer Against Profanation",
+  "corpus": "pse",
+  "verseNotes": {
+   "script": "Κύριε, κύριε, βασιλεῦ τῶν οὐρανῶν καὶ πάντων τῶν κτισμάτων κυρίαρχε, ἅγιε ἐν ἁγίοις",
+   "dir": "ltr",
+   "translit": "Kyrie, kyrie, basileu ton ouranon kai panton ton ktismaton kyriarche, hagie en hagiois",
+   "meter": "Solemn high-priestly sanctuary prayer in elevated Hellenistic Greek prose-poetry, invoking the sovereign Creator who sets boundaries on sea and pride before pleading against defilement of the temple."
+  },
+  "poetics": {
+   "title": "High Priest Simon's Sanctuary Prayer Against Profanation — 3 Maccabees 2:1-20",
+   "tags": [
+    "lament",
+    "anaphora",
+    "theophany",
+    "judgment"
+   ],
+   "devices": [
+    "<strong>Sovereign Creator &amp; Sanctuary Holiness Invocation (vv. 2–3):</strong> Addresses the 'Master of all creation, holy among the holy ones' ('hagie en hagiois'), who made all things and founded the chosen sanctuary.",
+    "<strong>Historical Precedents of Humbled Pride (vv. 4–8):</strong> Recalls how God humbled arrogant giants, Sodom, Pharaoh and his host in the Red Sea, and Sennacherib's boastful army.",
+    "<strong>Plea Before the Sanctuary &amp; Defeat of Arrogance (vv. 9–20):</strong> Begs the Lord not to let an uncircumcised/arrogant king trample the beloved house or let the people be cast into reproach."
+   ],
+   "translationLoss": "The compound divine title 'kyriarche' ('absolute sovereign/ruler over all') and 'hagie en hagiois' ('holy among the holy ones') give Simon's prayer a majestic liturgical weight that plain 'Lord' diminishes."
+  },
+  "parallels": [
+   {
+    "ref": "3 Maccabees 6:1–15 & Daniel 3:26–45 (LXX)",
+    "note": "Second Temple prayers invoking divine acts of deliverance in moments of acute peril."
+   },
+   {
+    "ref": "1 Kings 8:22–53 & 2 Maccabees 15:22–24",
+    "note": "Temple prayer appealing to God's dwelling/name against enemy assault."
+   }
+  ],
+  "allusions": [
+   {
+    "ref": "Exodus 14–15 & 2 Kings 19:35",
+    "note": "Red Sea overthrow of Pharaoh and angelic overthrow of Assyria."
+   }
+  ],
+  "studyNote": "Overview &amp; Literary Form — Adds a dramatic Hellenistic-Jewish sanctuary prayer to data/08-pseudepigrapha-apocrypha.js centered on temple holiness and humbled arrogance. Key Terms &amp; Motifs — Centers on 'kyriarche' (Sovereign Master), 'hagie en hagiois' (holy among the holy ones), and 'naos' (sanctuary). Prose &amp; Canonical Context — Sets up the narrative climax in 3 Maccabees where Ptolemy IV is struck down inside the temple precincts."
+ },
+ {
+  "key": "3 Maccabees 6:1-15",
+  "title": "Priest Eleazar's Deliverance Prayer in the Hippodrome",
+  "corpus": "pse",
+  "verseNotes": {
+   "script": "Βασιλεῦ μεγαλόκρατορ, ὕψιστε παντοκράτωρ θεέ, πᾶσαν τὴν κτίσιν εὐμενῶς διακυβερνῶν",
+   "dir": "ltr",
+   "translit": "Basileu megalokrator, hypsiste pantokrator thee, pasan ten ktisin eumenos diakybernon",
+   "meter": "Urgent deliverance prayer ('proseuche') spoken as elephants are driven into the hippodrome, structured around a litany of past rescues ('sy...') and an immediate plea for bright appearance."
+  },
+  "poetics": {
+   "title": "Priest Eleazar's Deliverance Prayer in the Hippodrome — 3 Maccabees 6:1-15",
+   "tags": [
+    "lament",
+    "anaphora",
+    "repetition",
+    "theophany"
+   ],
+   "devices": [
+    "<strong>Benevolent Governance Epithets (v. 2):</strong> Praises the 'Mighty Sovereign King, Most High Almighty God, who kindly governs all creation' ('pasan ten ktisin eumenos diakybernon').",
+    "<strong>Litany of Past Deliverances ('Sy...', vv. 4–8):</strong> Chains examples of divine rescue—Pharaoh's chariots, Sennacherib's host, the three youths in fire, Daniel in the lions' den, and Jonah in the sea-monster.",
+    "<strong>Immediate Epiphany &amp; Rescue Cry (vv. 9–15):</strong> Calls on the Lord to appear gloriously ('epiphanon') and turn the enemy's wrath into confusion before the assembled crowds."
+   ],
+   "translationLoss": "The adverb 'eumenos' ('graciously/kindly') modifies God's governance of all creation right before elephants and crowds are turned into instruments of wrath."
+  },
+  "parallels": [
+   {
+    "ref": "3 Maccabees 2:1–20 & Daniel 3:26–45 (LXX)",
+    "note": "Companion prayers listing canonical rescues to ground present deliverance."
+   },
+   {
+    "ref": "Psalm 44 & Psalm 77",
+    "note": "Recalling ancient deeds of power while crying out in present distress."
+   }
+  ],
+  "allusions": [
+   {
+    "ref": "Daniel 3 & 6; Jonah 2; Exodus 14",
+    "note": "Furnace, lions' den, sea-monster, and Red Sea deliverance traditions."
+   }
+  ],
+  "studyNote": "Overview &amp; Literary Form — Pairs with Simon's prayer in data/08-pseudepigrapha-apocrypha.js to show how scriptural rescue-litanies function as crisis poetry. Key Terms &amp; Motifs — Highlights 'megalokrator' (mighty ruler), 'eumenos diakybernon' (kindly governing), and 'epiphanon' (appear/manifest). Prose &amp; Canonical Context — Marks the turning point of the hippodrome crisis in 3 Maccabees 6."
+ },
+ {
+  "key": "Joseph and Aseneth 21:10-21",
+  "title": "Aseneth's Song of Repentance & Refuge Canticle",
+  "corpus": "pse",
+  "verseNotes": {
+   "meter": "Lyrical first-person song of repentance and refuge ('I have sinned, Lord, I have sinned...'), moving from confession of former idolatry and pride to shelter under the wings of the Most High."
+  },
+  "poetics": {
+   "title": "Aseneth's Song of Repentance & Refuge Canticle — Joseph and Aseneth 21:10-21",
+   "tags": [
+    "lament",
+    "repentance",
+    "metaphor",
+    "reversal"
+   ],
+   "devices": [
+    "<strong>Confessional Anaphora ('I Have Sinned, Lord, I Have Sinned'):</strong> Opens with repeated self-accusation naming sins spoken in ignorance against the Most High and the God of Jacob.",
+    "<strong>Idols-to-Refuge Reversal:</strong> Contrasts casting away silver and golden gods with fleeing for refuge to the Most High as a father to the orphan and protector of the afflicted.",
+    "<strong>Wings-of-Refuge Metaphor:</strong> Draws on sanctuary wing-imagery to portray safety and new life after turning from falsehood."
+   ],
+   "translationLoss": "Rendering the song's rhythmic self-address and confessional refrains as plain narrative prose softens its psalm-like lament-and-refuge arc."
+  },
+  "parallels": [
+   {
+    "ref": "Prayer of Manasseh 1–15 & Psalm 51:1–19",
+    "note": "First-person confession of sin and appeal to divine mercy and refuge."
+   },
+   {
+    "ref": "Odes of Solomon 11",
+    "note": "Inward turning from error/wandering into joyful shelter and renewal."
+   }
+  ],
+  "allusions": [
+   {
+    "ref": "Psalm 17:8, Psalm 36:7 & Ruth 2:12",
+    "note": "Taking refuge under the shadow/shelter of divine wings."
+   }
+  ],
+  "studyNote": "Overview &amp; Literary Form — Adds a lyrical convert's canticle of repentance and refuge to data/08-pseudepigrapha-apocrypha.js. Key Terms &amp; Motifs — Centers on 'I have sinned', turning from idols, 'father to the orphan', and 'refuge under wings'. Prose &amp; Canonical Context — Follows Aseneth's transformation and marriage to Joseph in the Hellenistic-Jewish romance."
+ },
+ {
+  "key": "1 Enoch 94:6-11 & 103:1-8",
+  "title": "Epistle Woes & Righteous Vindication Strophes",
+  "corpus": "pse",
+  "verseNotes": {
+   "meter": "Contrastive prophetic-wisdom strophes alternating 'Woe to you...' indictments against oppressors/sinners with assurances of enduring light, memory, and reward for the afflicted righteous."
+  },
+  "poetics": {
+   "title": "Epistle Woes & Righteous Vindication Strophes — 1 Enoch 94:6-11 & 103:1-8",
+   "tags": [
+    "lament",
+    "antithesis",
+    "reversal",
+    "judgment"
+   ],
+   "devices": [
+    "<strong>Anaphoric 'Woe to You...' Strophes (94:6–11):</strong> Chains prophetic woe-oracles ('Woe to you who build iniquity/deceit...', 'Woe to you who drink/feast on the sweat of laborers...') announcing reversal.",
+    "<strong>Afflicted Righteous vs. Earthly Ease (103:1–8):</strong> Counters the boast that the righteous die in grief with assurances that their souls/spirits rise into great joy, light, and eternal life.",
+    "<strong>Memory &amp; Book-of-Remembrance Motif (103:4):</strong> Links remembrance before the Most High with enduring vindication even when earthly honor is denied."
+   ],
+   "translationLoss": "Ge'ez prose formatting obscures the sharp antiphonal contrast between the 'Woe' strophes against the wicked and the consolation strophes for the righteous."
+  },
+  "parallels": [
+   {
+    "ref": "1 Enoch 62:1–16 & 1 Enoch 1:1–9",
+    "note": "Companion Enochic judgment/vindication poetry contrasting wicked rulers with the righteous."
+   },
+   {
+    "ref": "Isaiah 5:8–23 & Habakkuk 2:6–20",
+    "note": "Prophetic 'woe' poems indicting unjust wealth and oppression."
+   }
+  ],
+  "allusions": [
+   {
+    "ref": "Luke 6:20–26 & James 5:1–6",
+    "note": "Beatitudes/woes and warnings to the rich/oppressive who withhold wages or afflict the righteous."
+   }
+  ],
+  "studyNote": "Overview &amp; Literary Form — Expands Enochic coverage in data/08-pseudepigrapha-apocrypha.js into the Epistle of Enoch's prophetic woes and righteous vindication poems. Key Terms &amp; Motifs — Highlights 'Woe to you', 'righteous', 'great joy', and remembrance before the Most High. Prose &amp; Canonical Context — Illustrates how wisdom woe-poetry and apocalyptic vindication merge in late Second Temple literature."
+ },
+ {
+  "key": "Sibylline Oracles 3:545-572",
+  "title": "Hexameter Call to Turn from Idols & Honor the Temple",
+  "corpus": "pse",
+  "verseNotes": {
+   "meter": "Quantitative Greek dactylic hexameter oracle—contrasting sharply with Semitic parallelism—urging peoples to abandon lifeless idols, revere the one immortal Creator, and honor the temple."
+  },
+  "poetics": {
+   "title": "Hexameter Call to Turn from Idols & Honor the Temple — Sibylline Oracles 3:545-572",
+   "tags": [
+    "hymn",
+    "creation",
+    "antithesis",
+    "repetition"
+   ],
+   "devices": [
+    "<strong>Dactylic Hexameter Oracle Cadence:</strong> Uses classical Greek epic/oracular hexameter rather than Hebrew/Syriac parallel cola to deliver a Jewish monotheistic call.",
+    "<strong>Lifeless Idols vs. Immortal Creator Antithesis:</strong> Contrasts stone/metal/wood idols made by human hands with the eternal God who rules heaven and earth.",
+    "<strong>Temple &amp; Righteous Way Exhortation:</strong> Calls peoples to purify hands, walk in righteousness, and look toward the great temple of the immortal God."
+   ],
+   "translationLoss": "English prose/verse translations lose the quantitative dactylic hexameter meter and classical oracular diction that made Sibylline poetry intelligible to a Greek-reading world."
+  },
+  "parallels": [
+   {
+    "ref": "Psalms of Solomon 17:21–46 & 18:1–12",
+    "note": "Second Temple Jewish poems envisioning devotion to God, purified worship, and turning from nations' ways."
+   },
+   {
+    "ref": "Letter of Jeremiah / Baruch 6",
+    "note": "Polemic against idols crafted by human hands contrasted with the living God."
+   }
+  ],
+  "allusions": [
+   {
+    "ref": "Isaiah 2:2–4 & Acts 17:24–29",
+    "note": "Universal pilgrimage/reverence toward God and critique of divinity fashioned from gold, silver, or stone."
+   }
+  ],
+  "studyNote": "Overview &amp; Literary Form — Introduces classical Greek hexameter meter into data/08-pseudepigrapha-apocrypha.js, broadening the index's prosodic range beyond Semitic parallelism. Key Terms &amp; Motifs — Centers on 'immortal God', 'made by hands', 'righteousness', and 'great temple'. Prose &amp; Canonical Context — Demonstrates Jewish poetic adaptation of Greco-Roman Sibylline hexameter in Hellenistic Egypt."
+ }
+]);
