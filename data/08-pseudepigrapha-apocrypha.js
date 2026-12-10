@@ -733,46 +733,6 @@ window.registerPoeticPassages("cat-pseudepigrapha-apocrypha", [
   "studyNote": "Overview &amp; Literary Form — Pairs with Simon's prayer in data/08-pseudepigrapha-apocrypha.js to show how scriptural rescue-litanies function as crisis poetry. Key Terms &amp; Motifs — Highlights 'megalokrator' (mighty ruler), 'eumenos diakybernon' (kindly governing), and 'epiphanon' (appear/manifest). Prose &amp; Canonical Context — Marks the turning point of the hippodrome crisis in 3 Maccabees 6."
  },
  {
-  "key": "Joseph and Aseneth 21:10-21",
-  "title": "Aseneth's Song of Repentance & Refuge Canticle",
-  "corpus": "pse",
-  "verseNotes": {
-   "meter": "Lyrical first-person song of repentance and refuge ('I have sinned, Lord, I have sinned...'), moving from confession of former idolatry and pride to shelter under the wings of the Most High."
-  },
-  "poetics": {
-   "title": "Aseneth's Song of Repentance & Refuge Canticle — Joseph and Aseneth 21:10-21",
-   "tags": [
-    "lament",
-    "repentance",
-    "metaphor",
-    "reversal"
-   ],
-   "devices": [
-    "<strong>Confessional Anaphora ('I Have Sinned, Lord, I Have Sinned'):</strong> Opens with repeated self-accusation naming sins spoken in ignorance against the Most High and the God of Jacob.",
-    "<strong>Idols-to-Refuge Reversal:</strong> Contrasts casting away silver and golden gods with fleeing for refuge to the Most High as a father to the orphan and protector of the afflicted.",
-    "<strong>Wings-of-Refuge Metaphor:</strong> Draws on sanctuary wing-imagery to portray safety and new life after turning from falsehood."
-   ],
-   "translationLoss": "Rendering the song's rhythmic self-address and confessional refrains as plain narrative prose softens its psalm-like lament-and-refuge arc."
-  },
-  "parallels": [
-   {
-    "ref": "Prayer of Manasseh 1–15 & Psalm 51:1–19",
-    "note": "First-person confession of sin and appeal to divine mercy and refuge."
-   },
-   {
-    "ref": "Odes of Solomon 11",
-    "note": "Inward turning from error/wandering into joyful shelter and renewal."
-   }
-  ],
-  "allusions": [
-   {
-    "ref": "Psalm 17:8, Psalm 36:7 & Ruth 2:12",
-    "note": "Taking refuge under the shadow/shelter of divine wings."
-   }
-  ],
-  "studyNote": "Overview &amp; Literary Form — Adds a lyrical convert's canticle of repentance and refuge to data/08-pseudepigrapha-apocrypha.js. Key Terms &amp; Motifs — Centers on 'I have sinned', turning from idols, 'father to the orphan', and 'refuge under wings'. Prose &amp; Canonical Context — Follows Aseneth's transformation and marriage to Joseph in the Hellenistic-Jewish romance."
- },
- {
   "key": "1 Enoch 94:6-11 & 103:1-8",
   "title": "Epistle Woes & Righteous Vindication Strophes",
   "corpus": "pse",

@@ -15,6 +15,19 @@ const BIBLE_SOURCES = {
     link: { url: "https://ebible.org", label: "eBible.org" }
   },
   ocp: { label: "OCP", name: "Online Critical Pseudepigrapha — English translation", file: "bible-ocp.js", gateway: null, preference: false },
+  enoch: { label: "Charles", name: "1 Enoch \u2014 translation by R. H. Charles", file: "bible-enoch.js", gateway: null, preference: false },
+  jub: { label: "Charles", name: "Jubilees \u2014 translation by R. H. Charles", file: "bible-jub.js", gateway: null, preference: false },
+  web: {
+    label: "WEB", name: "3 Maccabees \u2014 World English Bible, British Edition (public domain)",
+    file: "bible-web.js", gateway: null, preference: false,
+    link: { url: "https://ebible.org", label: "eBible.org" }
+  },
+  sib: {
+    label: "OCP", name: "Sibylline Oracles \u2014 Online Critical Pseudepigrapha English translation",
+    file: "bible-sib.js", gateway: null, preference: false,
+    note: "Numbers are line numbers. \u00a9 Society of Biblical Literature, CC BY-NC-ND 4.0.",
+    link: { url: "https://pseudepigrapha.org", label: "pseudepigrapha.org" }
+  },
   bom: { label: "BoM", name: "The Book of Mormon", file: "bible-bom.js", gateway: null, church: true, preference: false },
   pgp: { label: "PGP", name: "The Pearl of Great Price", file: "bible-pgp.js", gateway: null, church: true, preference: false },
   dc:  { label: "D&C", name: "The Doctrine and Covenants", file: "bible-dc.js", gateway: null, church: true, preference: false },
@@ -285,7 +298,7 @@ function renderVersePopoutCard() {
       html += `<div class="verse-notice">${escapeHtml(sourceLabel)} has no text for ${escapeHtml(parsed.book)} ${escapeHtml(describeChapterList(missingChapters))}.</div>`;
     }
     if (truncated) {
-      html += `<div class="verse-notice">Showing the first ${truncated.shown} of ${truncated.total} verses. Use Bible Gateway below for the full passage.</div>`;
+      html += `<div class="verse-notice">Showing the first ${truncated.shown} of ${truncated.total} verses. ${shownSources.some(v => BIBLE_SOURCES[v].gateway) ? "Use Bible Gateway below for the full passage." : "Open a shorter range to read the rest."}</div>`;
     }
   }
 

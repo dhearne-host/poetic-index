@@ -97,7 +97,7 @@ window.registerPoeticTranche = function(tranche) {
   const R = window.INDEX_REGISTRY;
 
   const META_FIELDS = ["key", "title", "corpus", "categoryId", "primaryLabel", "primaryUrl",
-                       "links", "interlinearUrl", "lxxUrl"];
+                       "links", "interlinearUrl"];
   const SECTION_FIELDS = ["verseNotes", "poetics", "chiasm", "parallels", "allusions", "studyNote"];
   const KNOWN_FIELDS = new Set(META_FIELDS.concat(SECTION_FIELDS));
 

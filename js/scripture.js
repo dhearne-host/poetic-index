@@ -1,48 +1,5 @@
 /* scripture.js — external-link builders, reference parsing, and verse lookup
    in the local Bible text files. Book names come from books.js. */
-function sefariaUrl(key) {
-  if (!key || typeof key !== "string") return "https://www.sefaria.org/?lang=bi";
-
-  const book = key.trim().replace(/\s+/g, " ");
-  const m = book.match(/^(.+?)\s+(\d+)(?:-(\d+))?(?::(\d+)(?:-(\d+))?)?$/);
-
-  if (!m) {
-    let fallback = book
-      .replace(/^1\s+/, "I_")
-      .replace(/^2\s+/, "II_")
-      .replace(/^3\s+/, "III_");
-    if (fallback.startsWith("Psalm ")) fallback = "Psalms" + fallback.slice(5);
-    fallback = fallback.replace(/\s+/g, "_").replace(/\s*:\s*/g, ".");
-    return `https://www.sefaria.org/${encodeURIComponent(fallback)}?lang=bi`;
-  }
-
-  let rawBook = m[1].trim()
-    .replace(/^1\s+/, "I_")
-    .replace(/^2\s+/, "II_")
-    .replace(/^3\s+/, "III_");
-
-  if (rawBook === "Psalm") rawBook = "Psalms";
-  const knownBook = lookupBook(m[1]);
-  const bookSlug = knownBook ? sefariaBookSlug(knownBook) : rawBook.replace(/\s+/g, "_");
-
-  const startCh = m[2];
-  const endCh = m[3];
-  const startVs = m[4];
-  const endVs = m[5];
-
-  let refPart = startCh;
-
-  if (endCh && startVs) {
-    refPart = `${startCh}-${endCh}`;
-  } else if (endCh) {
-    refPart = `${startCh}-${endCh}`;
-  } else if (startVs) {
-    refPart = endVs ? `${startCh}.${startVs}-${endVs}` : `${startCh}.${startVs}`;
-  }
-
-  return `https://www.sefaria.org/${encodeURIComponent(`${bookSlug}.${refPart}`)}?lang=bi`;
-}
-
 function gatewayUrl(key, version = "NRSVUE") {
   return `https://www.biblegateway.com/passage/?search=${encodeURIComponent(key)}&version=${version}`;
 }
@@ -55,11 +12,6 @@ function parseBookAndChapter(key) {
   if (!m) return null;
   const book = lookupBook(m[1]);
   return book ? { book, chapter: m[2] } : null;
-}
-
-function septuagintUrl(key) {
-  const p = parseBookAndChapter(key);
-  return p && p.book.t === "ot" ? `https://biblehub.com/sep/${bibleHubSlug(p.book)}/${p.chapter}.htm` : null;
 }
 
 function bibleHubInterlinearUrl(key) {
@@ -76,26 +28,17 @@ function resolveLinks(item) {
       : [];
   }
 
-  const defaultPrimaryUrl = item.corpus === "hb"
-    ? sefariaUrl(item.key)
-    : gatewayUrl(item.key, item.corpus === "dc" ? "NRSVUE" : "KJV");
-  const defaultPrimaryLabel = item.corpus === "hb" ? "Sefaria" : "Gateway";
-
-  const links = [{
-    label: item.primaryLabel || defaultPrimaryLabel,
-    url: item.primaryUrl || defaultPrimaryUrl
-  }];
+  // Hebrew Bible passages have no default outside link: JPS and the LXX are read in the app.
+  const links = [];
+  const primaryUrl = item.primaryUrl ||
+    (item.corpus === "hb" ? null : gatewayUrl(item.key, item.corpus === "dc" ? "NRSVUE" : "KJV"));
+  if (primaryUrl) {
+    links.push({ label: item.primaryLabel || (item.corpus === "hb" ? "Source" : "Gateway"), url: primaryUrl });
+  }
 
   const interlinear = item.interlinearUrl || bibleHubInterlinearUrl(item.key);
   if (interlinear) {
     links.push({ label: "Interlinear", url: interlinear });
-  }
-
-  if (item.corpus === "hb") {
-    const lxx = item.lxxUrl || septuagintUrl(item.key);
-    if (lxx) {
-      links.push({ label: "LXX", url: lxx });
-    }
   }
 
   return links;
@@ -161,6 +104,9 @@ function parseScriptureReference(refStr) {
   trimmed = trimmed.replace(/(\d)[a-c](?=$|[\s,;\-–—])/gi, "$1");
   trimmed = trimmed.replace(/^(.*?\s)(\d+)\s*[-–—]\s*(\d+):(\d+)\s*[-–—]\s*(\d+)$/, (all, pre, c1, c2, v1, v2) =>
     parseInt(c2, 10) > parseInt(c1, 10) ? `${pre}${c1}:${v1}-${c2}:${v2}` : all);
+
+  // "94:6-11 & 103:1-8": an ampersand before chapter:verse starts another range of the same book.
+  trimmed = trimmed.replace(/\s*&\s*(?=\d+:\d+)/g, ", ");
 
   const segs = trimmed.split(/\s*,\s*/);
   const head = parseSingleScriptureRange(segs[0]);

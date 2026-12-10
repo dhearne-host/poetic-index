@@ -1,5 +1,5 @@
 /* books.js — the single source of truth for book names.
-   Everything else (alias lookup, Sefaria / BibleHub / LXX slugs, Bible-text
+   Everything else (alias lookup, BibleHub slugs, Bible-text
    book names, verse auto-linking) is derived from this one table.
 
    Fields
@@ -9,7 +9,6 @@
      l      extra abbreviations that are safe to AUTO-LINK in running prose
             (kept short on purpose: e.g. "Is" would match ordinary English)
      hub    BibleHub slug when it differs from the lowercase name with "_"
-     sef    Sefaria slug when it differs from the default (I_Samuel style)
      store  book name(s) used inside bible-kjv.js / bible-bsb.js if different
      lds    path on churchofjesuschrist.org (e.g. "bofm/1-ne") for the "ChurchofJesusChrist.org" link
      src    id of a fixed text source (see BIBLE_SOURCES in bible-popout.js) for
@@ -38,7 +37,7 @@ const BOOKS = [
   {n:"Psalms", t:"ot", a:["ps","psa","psalm"], l:["Psalm","Ps","Psa"], store:["Psalm"]},
   {n:"Proverbs", t:"ot", a:["prov","pro"], l:["Prov"]},
   {n:"Ecclesiastes", t:"ot", a:["eccl","ecc","qoh"], l:["Eccl"]},
-  {n:"Song of Solomon", t:"ot", a:["song","sos","song of songs","canticles"], l:["Song of Songs","Song"], hub:"songs", sef:"Song_of_Songs", store:["Song of Songs"]},
+  {n:"Song of Solomon", t:"ot", a:["song","sos","song of songs","canticles"], l:["Song of Songs","Song"], hub:"songs", store:["Song of Songs"]},
   {n:"Isaiah", t:"ot", a:["isa","is"], l:["Isa"]},
   {n:"Jeremiah", t:"ot", a:["jer"], l:["Jer"]},
   {n:"Lamentations", t:"ot", a:["lam"], l:["Lam"]},
@@ -97,10 +96,13 @@ const BOOKS = [
   {n:"Bel and the Dragon", t:"dc", store:["Bel"]},
   {n:"Prayer of Azariah", t:"dc", a:["song of the three"], store:["Azariah"]}
 ,
-  /* Pseudepigrapha with text in bible-ocp.js */
-  { n: "1 Enoch", t: "pse", a: ["1 en", "enoch", "ethiopic enoch"], src: "ocp" },
+  /* Pseudepigrapha with their own text files */
+  { n: "1 Enoch", t: "pse", a: ["1 en", "enoch", "ethiopic enoch"], src: "enoch" },
   { n: "2 Baruch", t: "pse", a: ["2 bar", "syriac baruch", "apocalypse of baruch", "syriac apocalypse of baruch"], src: "ocp" },
   { n: "4 Baruch", t: "pse", a: ["4 bar", "paraleipomena of jeremiah", "paraleipomena jeremiou", "paraleipomena ieremiou", "rest of the words of baruch", "the rest of the words of baruch"], src: "ocp" },
+  { n: "3 Maccabees", t: "pse", a: ["3 macc", "3 mac"], l: ["3 Macc"], src: "web" },
+  { n: "Jubilees", t: "pse", a: ["jub", "book of jubilees"], l: ["Jub"], src: "jub" },
+  { n: "Sibylline Oracles", t: "pse", a: ["sibylline oracle", "sib or", "sib", "sibyllines"], l: ["Sib Or"], src: "sib" },
   { n: "Odes of Solomon", t: "pse", a: ["ode", "odes", "ode of solomon", "odes sol"], src: "odes" },
   { n: "Acts of John", t: "pse", a: ["acta joannis", "acts joh"], src: "acts" },
   { n: "Psalms of Solomon", t: "pse", a: ["psalm of solomon", "pss sol", "ps sol", "pss solomon"], l: ["Pss Sol", "Ps Sol"], src: "ocp" },
@@ -166,9 +168,6 @@ function isDeuterocanonBook(book) {
 function bibleHubSlug(b) {
   if (!b || (b.t !== "ot" && b.t !== "nt")) return null;   // BibleHub covers the Protestant canon only
   return b.hub || b.n.toLowerCase().replace(/\s+/g, "_");
-}
-function sefariaBookSlug(b) {
-  return b.sef || b.n.replace(/^1 /, "I_").replace(/^2 /, "II_").replace(/^3 /, "III_").replace(/\s+/g, "_");
 }
 
 /* Regex that finds scripture references in running text (modal auto-linking). */

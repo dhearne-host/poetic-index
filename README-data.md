@@ -11,8 +11,13 @@ data/
 bible-kjv.js, bible-bsb.js         verse text for the "Read Verse" pop-out
 bible-jps.js                       Jewish Publication Society Tanakh (1917), Hebrew Bible books only
 bible-lxx.js                       Septuagint (Brenton, eBible.org 2012; Nehemiah from eBible.org eng-Brenton), Hebrew Bible books, plus the Hebrew-to-LXX verse map
-bible-ocp.js                       English text of 1 Enoch, 2 Baruch, 4 Baruch, Psalms of Solomon, Psalm 151
+bible-ocp.js                       English text of 2 Baruch, 4 Baruch, Psalms of Solomon, Psalm 151
 bible-bom.js, bible-pgp.js, bible-dc.js   Book of Mormon, Pearl of Great Price, Doctrine and Covenants
+bible-enoch.js, bible-jub.js       1 Enoch and Jubilees (R. H. Charles)
+bible-sib.js                       Sibylline Oracles (OCP English translation, CC BY-NC-ND 4.0)
+bible-web.js                       3 Maccabees (World English Bible British Edition)
+tools/build_3mac_text.py           regenerates bible-web.js
+tools/build_pse_text.py            regenerates bible-enoch/jub/sib.js
 bible-odes.js                      The Odes of Solomon (Nuhra Version, 2021)
 bible-acts.js                      The Acts of John (M. R. James, 1924), chapters 18-115
 tools/build_lxx_text.py            regenerates bible-lxx.js from eng-lxx2012_usfx.xml + tools/source/lxx-hebrew-map.json
@@ -54,7 +59,7 @@ tools/build_acts_text.py           regenerates bible-acts.js from tools/source/a
 ```
 
 Optional link overrides (otherwise generated from the key): `primaryLabel`,
-`primaryUrl`, `interlinearUrl`, `lxxUrl`, or a full `links: [{label, url}]`.
+`primaryUrl`, `interlinearUrl`, or a full `links: [{label, url}]`.
 
 To add a passage, paste a record into the file for its category. To add a
 category, add it to `data/categories.js`, create a data file that starts with
@@ -105,7 +110,9 @@ between; other sources are chosen automatically from the book:
 | KJV / BSB | `bible-kjv.js`, `bible-bsb.js` | the Bible (KJV also has the Apocrypha) |
 | JPS | `bible-jps.js` | the 39 Hebrew Bible books (same chapter/verse numbering as the KJV) |
 | LXX | `bible-lxx.js` | all 39 Hebrew Bible books (Nehemiah comes from the separate eBible eng-Brenton file); shown under the Hebrew verse numbers |
-| OCP | `bible-ocp.js` | 1 Enoch, 2 Baruch, 4 Baruch, Psalms of Solomon, Psalm 151 |
+| Charles | `bible-enoch.js`, `bible-jub.js` | 1 Enoch, Jubilees |
+| OCP | `bible-sib.js` | Sibylline Oracles books 1–8 and 11–14 (verse number = line number) |
+| OCP | `bible-ocp.js` | 2 Baruch, 4 Baruch, Psalms of Solomon, Psalm 151 |
 | BoM | `bible-bom.js` | 1 Nephi … Moroni |
 | PGP | `bible-pgp.js` | Moses, Abraham, Joseph Smith—Matthew, Joseph Smith—History, Articles of Faith |
 | D&C | `bible-dc.js` | Doctrine and Covenants, sections 1–138 (a section is a "chapter") |
@@ -122,18 +129,16 @@ title/superscription. Files load only when needed.
 **To add a book with its own text:**
 1. Put its verses in a new `bible-xxx.js` file, as `window.BIBLE_VERSIONS.xxx = { "Book 1:1": "…", … }`.
 2. Add the source to `BIBLE_SOURCES` in `js/bible-popout.js` (label, name, file).
-3. Add the book to `js/books.js` with `src: "xxx"` (and `t: "pse"` if BibleHub/Sefaria have no page for it).
+3. Add the book to `js/books.js` with `src: "xxx"` (and `t: "pse"` if BibleHub has no page for it).
 
 Optional `window.BIBLE_SOURCE_NOTES.xxx = { "Book 12": "note shown whenever chapter 12 is displayed" }`.
 
 **Regenerating `bible-ocp.js`:**
-`python3 tools/build_ocp_text.py <folder with 1En.xml 2Bar.xml 4Bar.xml PssSol.xml Ps151.xml> bible-ocp.js`
+`python3 tools/build_ocp_text.py <folder with 2Bar.xml 4Bar.xml PssSol.xml Ps151.xml> bible-ocp.js`
 It uses only the OCP English translation sections, joins phrase-level units
 into verses, drops the Psalms of Solomon alignment fillers (`[...]`, `•`),
 keeps real manuscript gaps as `[…]`, and moves the Psalms of Solomon
-manuscript subscription out of verse 18:12 into a chapter note. 1 Enoch
-chapters absent from the Ethiopic text (it ends at chapter 71 in this edition)
-are filled from the Greek fragments and flagged to the reader.
+manuscript subscription out of verse 18:12 into a chapter note.
 
 **Regenerating the LDS files:**
 `python3 tools/build_lds_text.py <folder with the three .json files> .`
