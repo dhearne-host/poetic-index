@@ -68,7 +68,8 @@ a{color:var(--acc)}
 .meta-kicker{font-size:.76rem;color:var(--mut);text-transform:uppercase;letter-spacing:.04em}
 .subtitle{color:var(--mut);font-size:.82rem}
 .modal-section,.study-block{margin:0 0 1rem}
-.study-block-heading{font-weight:700;margin:.6rem 0 .2rem}
+.study-block{padding:.7rem .85rem;border:1px solid var(--line);border-radius:12px;background:var(--chip)}
+.study-block-heading{font-weight:700;margin:0 0 .25rem}
 .ext-source-link{display:inline-flex;align-items:center;min-height:44px}
 
 /* sheets */

@@ -239,7 +239,7 @@ window.registerPoeticPassages("cat-book-of-mormon", [
     "note": "Echoes 'Only Begotten of the Father, full of grace and truth' alongside singing a new song of redemption."
    }
   ],
-  "studyNote": "Overview &amp; Literary Form — Pairs a piercing covenant-renewal question about singing the 'song of redeeming love' with a formal prophetic testimony declaration in Zarahemla. Key Terms &amp; Motifs — Centers on 'mighty change of heart', 'song of redeeming love', and prophetic certainty borne of fasting, prayer, and the Holy Spirit. Prose &amp; Canonical Context — Adds a distinctive hymnic and prophetic-testimony voice to data/07-book-of-mormon.js alongside Nephi's psalm and Mormon's wisdom reflection."
+  "studyNote": "Overview &amp; Literary Form — Pairs a piercing covenant-renewal question about singing the 'song of redeeming love' with a formal prophetic testimony declaration in Zarahemla. Key Terms &amp; Motifs — Centers on 'mighty change of heart', 'song of redeeming love', and prophetic certainty borne of fasting, prayer, and the Holy Spirit. Prose &amp; Canonical Context — Adds a distinctive hymnic and prophetic-testimony voice alongside Nephi's psalm and Mormon's wisdom reflection."
  },
  {
   "key": "2 Nephi 33:1-15",
@@ -293,7 +293,7 @@ window.registerPoeticPassages("cat-book-of-mormon", [
     "note": "Moses's written witness placed beside the ark as a testimony and closing farewell song."
    }
   ],
-  "studyNote": "Overview &amp; Literary Form — Serves as Nephi's solemn valedictory poem and legal witness sealing the Small Plates before passing the record to Jacob. Key Terms &amp; Motifs — Interweaves 'mighty in writing', 'words of Christ', 'judgment-bar of God', and 'everlasting farewell'. Prose &amp; Canonical Context — Bookends Nephi's writings in data/07-book-of-mormon.js by pairing his opening lament-psalm (2 Nephi 4) with his closing farewell seal (2 Nephi 33)."
+  "studyNote": "Overview &amp; Literary Form — Serves as Nephi's solemn valedictory poem and legal witness sealing the Small Plates before passing the record to Jacob. Key Terms &amp; Motifs — Interweaves 'mighty in writing', 'words of Christ', 'judgment-bar of God', and 'everlasting farewell'. Prose &amp; Canonical Context — Bookends Nephi's writings by pairing his opening lament-psalm (2 Nephi 4) with his closing farewell seal (2 Nephi 33)."
  },
  {
   "key": "Moroni 10:20-34",
@@ -335,7 +335,7 @@ window.registerPoeticPassages("cat-book-of-mormon", [
     "note": "Awakening from dust, putting on beautiful garments, enlarging tent stakes, and faith-hope-charity."
    }
   ],
-  "studyNote": "Overview &amp; Literary Form — Closes the entire Book of Mormon with a lyrical synthesis of Pauline virtues, Isaianic Zion restoration, and perfecting grace in Christ. Key Terms &amp; Motifs — Highlights 'faith, hope, and charity', 'daughter of Zion', 'perfected in him', and 'pleasing bar of the great Jehovah'. Prose &amp; Canonical Context — Provides a fitting eschatological finale in data/07-book-of-mormon.js that harmonizes Nephite parting testimony with Isaiah's restoration poetry."
+  "studyNote": "Overview &amp; Literary Form — Closes the entire Book of Mormon with a lyrical synthesis of Pauline virtues, Isaianic Zion restoration, and perfecting grace in Christ. Key Terms &amp; Motifs — Highlights 'faith, hope, and charity', 'daughter of Zion', 'perfected in him', and 'pleasing bar of the great Jehovah'. Prose &amp; Canonical Context — Provides a fitting eschatological finale that harmonizes Nephite parting testimony with Isaiah's restoration poetry."
  }
 ]);
 
@@ -381,7 +381,7 @@ window.registerPoeticPassages("cat-doctrine-covenants", [
     "note": "Canopy/pavilion hiding place and explicit comparison to Job's trials and friends."
    }
   ],
-  "studyNote": "Overview &amp; Literary Form — Captures the clearest biblical-style lament psalm and divine oracle response in the Doctrine and Covenants. Key Terms &amp; Motifs — Centers on 'pavilion that covereth thy hiding place', 'How long', 'peace be unto thy soul', and 'a small moment'. Prose &amp; Canonical Context — Anchors data/08-doctrine-and-covenants.js by demonstrating how Hebrew lament form resurfaces in nineteenth-century prison prayer."
+  "studyNote": "Overview &amp; Literary Form — Captures the clearest biblical-style lament psalm and divine oracle response in the Doctrine and Covenants. Key Terms &amp; Motifs — Centers on 'pavilion that covereth thy hiding place', 'How long', 'peace be unto thy soul', and 'a small moment'. Prose &amp; Canonical Context — Demonstrates how Hebrew lament form resurfaces in nineteenth-century prison prayer."
  },
  {
   "key": "D&C 76:1-10, 19-24",
@@ -423,7 +423,7 @@ window.registerPoeticPassages("cat-doctrine-covenants", [
     "note": "Prophetic invocation of heavens and earth as cosmic covenant witnesses."
    }
   ],
-  "studyNote": "Overview &amp; Literary Form — Unites a classical prophetic heaven-and-earth exordium with a lofty Christological creation hymn. Key Terms &amp; Motifs — Features 'Hear, O ye heavens', 'wonders of eternity', 'That he lives!', and 'begotten sons and daughters unto God'. Prose &amp; Canonical Context — Adds prophetic call-to-worship and cosmic Christology to data/08-doctrine-and-covenants.js."
+  "studyNote": "Overview &amp; Literary Form — Unites a classical prophetic heaven-and-earth exordium with a lofty Christological creation hymn. Key Terms &amp; Motifs — Features 'Hear, O ye heavens', 'wonders of eternity', 'That he lives!', and 'begotten sons and daughters unto God'. Prose &amp; Canonical Context — Adds prophetic call-to-worship and cosmic Christology."
  },
  {
   "key": "D&C 109:1-80",
@@ -465,7 +465,7 @@ window.registerPoeticPassages("cat-doctrine-covenants", [
     "note": "Anointed ones clothed with salvation, saints shouting for joy, and Hosanna/blessing to God and the Lamb."
    }
   ],
-  "studyNote": "Overview &amp; Literary Form — Provides a sustained liturgical temple dedication prayer bridging Old Testament sanctuary devotion with Revelation-style heavenly worship. Key Terms &amp; Motifs — Anchors on 'keepest covenant and showest mercy', 'We ask thee, Holy Father', 'clothed with salvation', and 'Hosanna to God and the Lamb'. Prose &amp; Canonical Context — Completes data/08-doctrine-and-covenants.js with the primary communal liturgical prayer of the Restoration."
+  "studyNote": "Overview &amp; Literary Form — Provides a sustained liturgical temple dedication prayer bridging Old Testament sanctuary devotion with Revelation-style heavenly worship. Key Terms &amp; Motifs — Anchors on 'keepest covenant and showest mercy', 'We ask thee, Holy Father', 'clothed with salvation', and 'Hosanna to God and the Lamb'. Prose &amp; Canonical Context — The primary communal liturgical prayer of the Restoration."
  }
 ]);
 
@@ -511,7 +511,7 @@ window.registerPoeticPassages("cat-pearl", [
     "note": "Mercy and truth going before God's face, and the Lord grieved at heart over wickedness on the earth."
    }
   ],
-  "studyNote": "Overview &amp; Literary Form — Unites divine pathos, prophetic empathy, and creation's personified lament into a dramatic cosmic dialogue. Key Terms &amp; Motifs — Centers on 'How is it that thou canst weep?', 'workmanship of mine own hands', 'mercy and truth shall go before thy face', and 'Wo, wo is me, the mother of men'. Prose &amp; Canonical Context — Anchors data/09-pearl-of-great-price.js with one of the most distinctive visionary laments in Latter-day Saint scripture."
+  "studyNote": "Overview &amp; Literary Form — Unites divine pathos, prophetic empathy, and creation's personified lament into a dramatic cosmic dialogue. Key Terms &amp; Motifs — Centers on 'How is it that thou canst weep?', 'workmanship of mine own hands', 'mercy and truth shall go before thy face', and 'Wo, wo is me, the mother of men'. Prose &amp; Canonical Context — One of the most distinctive visionary laments in Latter-day Saint scripture."
  },
  {
   "key": "Abraham 3:1-19",
@@ -553,6 +553,6 @@ window.registerPoeticPassages("cat-pearl", [
     "note": "Abrahamic star-seed promise and a thousand years in divine reckoning."
    }
   ],
-  "studyNote": "Overview &amp; Literary Form — Complements Moses 7 with a structured sapiential-cosmological poem that moves from astronomical order to eternal intelligences. Key Terms &amp; Motifs — Highlights 'Kolob', 'times and seasons', 'greater things above them', and 'I am more intelligent than they all'. Prose &amp; Canonical Context — Completes data/09-pearl-of-great-price.js by pairing Enoch's cosmic lament (Moses 7) with Abraham's sapiential cosmology (Abraham 3)."
+  "studyNote": "Overview &amp; Literary Form — Complements Moses 7 with a structured sapiential-cosmological poem that moves from astronomical order to eternal intelligences. Key Terms &amp; Motifs — Highlights 'Kolob', 'times and seasons', 'greater things above them', and 'I am more intelligent than they all'. Prose &amp; Canonical Context — Pairs Enoch's cosmic lament (Moses 7) with Abraham's sapiential cosmology (Abraham 3)."
  }
 ]);

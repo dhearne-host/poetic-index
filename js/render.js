@@ -412,6 +412,7 @@ function renderTables() {
     const table = document.createElement("table");
     table.className = "ref-table";
     table.innerHTML = `
+      <colgroup><col class="col-passage"><col class="col-notes"><col class="col-script"><col class="col-links"></colgroup>
       <thead>
         <tr>
           <th>Passage &amp; Title</th>

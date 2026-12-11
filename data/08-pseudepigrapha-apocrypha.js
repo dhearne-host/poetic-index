@@ -604,7 +604,7 @@ window.registerPoeticPassages("cat-pseudepigrapha-apocrypha", [
     "note": "Flood judgment upon the earth and preservation of a righteous remnant."
    }
   ],
-  "studyNote": "Overview &amp; Literary Form — Adds a solemn intercessory prayer from the Book of Dreams to data/08-pseudepigrapha-apocrypha.js. Key Terms &amp; Motifs — Centers on 'Lord of eternity', 'righteousness', 'all flesh', and preserving a 'righteous remnant'. Prose &amp; Canonical Context — Bridges Enoch's dream-visions of flood and judgment with hope for a faithful remnant."
+  "studyNote": "Overview &amp; Literary Form — A solemn intercessory prayer from the Book of Dreams. Key Terms &amp; Motifs — Centers on 'Lord of eternity', 'righteousness', 'all flesh', and preserving a 'righteous remnant'. Prose &amp; Canonical Context — Bridges Enoch's dream-visions of flood and judgment with hope for a faithful remnant."
  },
  {
   "key": "Jubilees 1:19-25",
@@ -644,7 +644,7 @@ window.registerPoeticPassages("cat-pseudepigrapha-apocrypha", [
     "note": "Moses interceding on the mountain and Israel's father-child relationship with God."
    }
   ],
-  "studyNote": "Overview &amp; Literary Form — Brings a distinctive Sinaitic intercessory prayer on spirit-renewal and father-child covenant intimacy into data/08-pseudepigrapha-apocrypha.js. Key Terms &amp; Motifs — Highlights 'clean heart', 'holy spirit', 'spirit of the adversary', and 'Father and children in truth'. Prose &amp; Canonical Context — Frames the entire Book of Jubilees as a rewriting of Genesis–Exodus revelation on Mount Sinai."
+  "studyNote": "Overview &amp; Literary Form — A distinctive Sinaitic intercessory prayer on spirit-renewal and father-child covenant intimacy. Key Terms &amp; Motifs — Highlights 'clean heart', 'holy spirit', 'spirit of the adversary', and 'Father and children in truth'. Prose &amp; Canonical Context — Frames the entire Book of Jubilees as a rewriting of Genesis–Exodus revelation on Mount Sinai."
  },
  {
   "key": "3 Maccabees 2:1-20",
@@ -687,7 +687,7 @@ window.registerPoeticPassages("cat-pseudepigrapha-apocrypha", [
     "note": "Red Sea overthrow of Pharaoh and angelic overthrow of Assyria."
    }
   ],
-  "studyNote": "Overview &amp; Literary Form — Adds a dramatic Hellenistic-Jewish sanctuary prayer to data/08-pseudepigrapha-apocrypha.js centered on temple holiness and humbled arrogance. Key Terms &amp; Motifs — Centers on 'kyriarche' (Sovereign Master), 'hagie en hagiois' (holy among the holy ones), and 'naos' (sanctuary). Prose &amp; Canonical Context — Sets up the narrative climax in 3 Maccabees where Ptolemy IV is struck down inside the temple precincts."
+  "studyNote": "Overview &amp; Literary Form — A dramatic Hellenistic-Jewish sanctuary prayer centered on temple holiness and humbled arrogance. Key Terms &amp; Motifs — Centers on 'kyriarche' (Sovereign Master), 'hagie en hagiois' (holy among the holy ones), and 'naos' (sanctuary). Prose &amp; Canonical Context — Sets up the narrative climax in 3 Maccabees where Ptolemy IV is struck down inside the temple precincts."
  },
  {
   "key": "3 Maccabees 6:1-15",
@@ -730,7 +730,7 @@ window.registerPoeticPassages("cat-pseudepigrapha-apocrypha", [
     "note": "Furnace, lions' den, sea-monster, and Red Sea deliverance traditions."
    }
   ],
-  "studyNote": "Overview &amp; Literary Form — Pairs with Simon's prayer in data/08-pseudepigrapha-apocrypha.js to show how scriptural rescue-litanies function as crisis poetry. Key Terms &amp; Motifs — Highlights 'megalokrator' (mighty ruler), 'eumenos diakybernon' (kindly governing), and 'epiphanon' (appear/manifest). Prose &amp; Canonical Context — Marks the turning point of the hippodrome crisis in 3 Maccabees 6."
+  "studyNote": "Overview &amp; Literary Form — Pairs with Simon's prayer to show how scriptural rescue-litanies function as crisis poetry. Key Terms &amp; Motifs — Highlights 'megalokrator' (mighty ruler), 'eumenos diakybernon' (kindly governing), and 'epiphanon' (appear/manifest). Prose &amp; Canonical Context — Marks the turning point of the hippodrome crisis in 3 Maccabees 6."
  },
  {
   "key": "1 Enoch 94:6-11 & 103:1-8",
@@ -770,7 +770,7 @@ window.registerPoeticPassages("cat-pseudepigrapha-apocrypha", [
     "note": "Beatitudes/woes and warnings to the rich/oppressive who withhold wages or afflict the righteous."
    }
   ],
-  "studyNote": "Overview &amp; Literary Form — Expands Enochic coverage in data/08-pseudepigrapha-apocrypha.js into the Epistle of Enoch's prophetic woes and righteous vindication poems. Key Terms &amp; Motifs — Highlights 'Woe to you', 'righteous', 'great joy', and remembrance before the Most High. Prose &amp; Canonical Context — Illustrates how wisdom woe-poetry and apocalyptic vindication merge in late Second Temple literature."
+  "studyNote": "Overview &amp; Literary Form — Expands Enochic coverage into the Epistle of Enoch's prophetic woes and righteous vindication poems. Key Terms &amp; Motifs — Highlights 'Woe to you', 'righteous', 'great joy', and remembrance before the Most High. Prose &amp; Canonical Context — Illustrates how wisdom woe-poetry and apocalyptic vindication merge in late Second Temple literature."
  },
  {
   "key": "Sibylline Oracles 3:545-572",
@@ -810,6 +810,6 @@ window.registerPoeticPassages("cat-pseudepigrapha-apocrypha", [
     "note": "Universal pilgrimage/reverence toward God and critique of divinity fashioned from gold, silver, or stone."
    }
   ],
-  "studyNote": "Overview &amp; Literary Form — Introduces classical Greek hexameter meter into data/08-pseudepigrapha-apocrypha.js, broadening the index's prosodic range beyond Semitic parallelism. Key Terms &amp; Motifs — Centers on 'immortal God', 'made by hands', 'righteousness', and 'great temple'. Prose &amp; Canonical Context — Demonstrates Jewish poetic adaptation of Greco-Roman Sibylline hexameter in Hellenistic Egypt."
+  "studyNote": "Overview &amp; Literary Form — Introduces classical Greek hexameter meter into the collection, broadening its prosodic range beyond Semitic parallelism. Key Terms &amp; Motifs — Centers on 'immortal God', 'made by hands', 'righteousness', and 'great temple'. Prose &amp; Canonical Context — Demonstrates Jewish poetic adaptation of Greco-Roman Sibylline hexameter in Hellenistic Egypt."
  }
 ]);

@@ -2,7 +2,7 @@
    Two caches:  upi-shell-<version>  the app itself (pre-cached on install)
                 upi-text-<version>   Bible text files: cached the first time a book is read, or all at once from
                                      the "Download for offline" button in the app menu (the page fills this cache). */
-const VERSION = "1.18.0";
+const VERSION = "1.19.0";
 const SHELL = `upi-shell-${VERSION}`, TEXT = `upi-text-${VERSION}`;
 const SHELL_FILES = [
   "./", "mobile.html", "mobile.css", "manifest.webmanifest", "bible/manifest.js",

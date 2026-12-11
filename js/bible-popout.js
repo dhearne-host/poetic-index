@@ -5,41 +5,37 @@
    reader picks between with the KJV/BSB switch; the others are chosen
    automatically from the book (see BOOKS[].src in books.js). */
 const BIBLE_SOURCES = {
-  kjv: { label: "KJV", name: "King James Version (KJV)", file: "bible-kjv.js", gateway: "KJV", preference: true },
-  bsb: { label: "BSB", name: "Berean Standard Bible (BSB)", file: "bible-bsb.js", gateway: "BSB", preference: true },
-  jps: { label: "JPS", name: "The Holy Scriptures — Jewish Publication Society (1917)", file: "bible-jps.js", gateway: null, preference: true, testament: "ot" },
+  kjv: { label: "KJV", name: "King James Version (KJV)", file: "bible-kjv.js", preference: true },
+  bsb: { label: "BSB", name: "Berean Standard Bible (BSB)", file: "bible-bsb.js", preference: true },
+  jps: { label: "JPS", name: "The Holy Scriptures — Jewish Publication Society (1917)", file: "bible-jps.js", preference: true, testament: "ot" },
   lxx: {
     label: "LXX", name: "The Septuagint — Brenton\u2019s English translation (eBible.org edition, 2012; Nehemiah from eBible.org\u2019s Brenton edition), public domain",
-    file: "bible-lxx.js", gateway: null, preference: true, testament: "ot", mapped: true,
-    note: "Each LXX verse is shown under the Hebrew (KJV/JPS) verse number it translates; where the LXX numbers it differently its own number (as numbered in this edition) is shown in grey. In Psalms 113\u2013115 this edition divides the psalms as the Hebrew does, so its numbers there differ from the traditional Septuagint numbering. A greyed line means the LXX has no counterpart. \u2303 marks a plural \u201cyou\u201d.",
-    link: { url: "https://ebible.org", label: "eBible.org" }
+    file: "bible-lxx.js", preference: true, testament: "ot", mapped: true,
+    note: "Each LXX verse is shown under the Hebrew (KJV/JPS) verse number it translates; where the LXX numbers it differently its own number (as numbered in this edition) is shown in grey. In Psalms 113\u2013115 this edition divides the psalms as the Hebrew does, so its numbers there differ from the traditional Septuagint numbering. A greyed line means the LXX has no counterpart. \u2303 marks a plural \u201cyou\u201d."
   },
-  ocp: { label: "OCP", name: "Online Critical Pseudepigrapha — English translation", file: "bible-ocp.js", gateway: null, preference: false },
-  enoch: { label: "Charles", name: "1 Enoch \u2014 translation by R. H. Charles", file: "bible-enoch.js", gateway: null, preference: false },
-  jub: { label: "Charles", name: "Jubilees \u2014 translation by R. H. Charles", file: "bible-jub.js", gateway: null, preference: false },
+  ocp: { label: "OCP", name: "Online Critical Pseudepigrapha — English translation", file: "bible-ocp.js", preference: false },
+  enoch: { label: "Charles", name: "1 Enoch \u2014 translation by R. H. Charles", file: "bible-enoch.js", preference: false },
+  jub: { label: "Charles", name: "Jubilees \u2014 translation by R. H. Charles", file: "bible-jub.js", preference: false },
   web: {
     label: "WEB", name: "3 Maccabees \u2014 World English Bible, British Edition (public domain)",
-    file: "bible-web.js", gateway: null, preference: false,
-    link: { url: "https://ebible.org", label: "eBible.org" }
+    file: "bible-web.js", preference: false
   },
   sib: {
     label: "OCP", name: "Sibylline Oracles \u2014 Online Critical Pseudepigrapha English translation",
-    file: "bible-sib.js", gateway: null, preference: false,
-    note: "Numbers are line numbers. \u00a9 Society of Biblical Literature, CC BY-NC-ND 4.0.",
-    link: { url: "https://pseudepigrapha.org", label: "pseudepigrapha.org" }
+    file: "bible-sib.js", preference: false,
+    note: "Numbers are line numbers. \u00a9 Society of Biblical Literature, CC BY-NC-ND 4.0."
   },
-  bom: { label: "BoM", name: "The Book of Mormon", file: "bible-bom.js", gateway: null, church: true, preference: false },
-  pgp: { label: "PGP", name: "The Pearl of Great Price", file: "bible-pgp.js", gateway: null, church: true, preference: false },
-  dc:  { label: "D&C", name: "The Doctrine and Covenants", file: "bible-dc.js", gateway: null, church: true, preference: false },
+  bom: { label: "BoM", name: "The Book of Mormon", file: "bible-bom.js", preference: false },
+  pgp: { label: "PGP", name: "The Pearl of Great Price", file: "bible-pgp.js", preference: false },
+  dc:  { label: "D&C", name: "The Doctrine and Covenants", file: "bible-dc.js", preference: false },
   odes: {
     label: "Nuhra", name: "The Odes of Solomon — The Nuhra Version (Zinner & Mattison, 2021), public domain",
-    file: "bible-odes.js", gateway: null, preference: false,
-    note: "[ ] missing text · < > conjectural emendation · ( ) explanatory gloss",
-    link: { url: "https://www.nuhra.net/nuhra-2021", label: "Nuhra.net" }
+    file: "bible-odes.js", preference: false,
+    note: "[ ] missing text · < > conjectural emendation · ( ) explanatory gloss"
   },
   acts: {
     label: "James", name: "The Acts of John — English translation by M. R. James (1924)",
-    file: "bible-acts.js", gateway: null, preference: false, paragraphs: true,
+    file: "bible-acts.js", preference: false, paragraphs: true,
     note: "Paragraph numbers (¶), not verse numbers · ⟨ ⟩ words supplied by the translator · digital text: Open Greek and Latin, CC BY-SA 4.0"
   }
 };
@@ -298,30 +294,17 @@ function renderVersePopoutCard() {
       html += `<div class="verse-notice">${escapeHtml(sourceLabel)} has no text for ${escapeHtml(parsed.book)} ${escapeHtml(describeChapterList(missingChapters))}.</div>`;
     }
     if (truncated) {
-      html += `<div class="verse-notice">Showing the first ${truncated.shown} of ${truncated.total} verses. ${shownSources.some(v => BIBLE_SOURCES[v].gateway) ? "Use Bible Gateway below for the full passage." : "Open a shorter range to read the rest."}</div>`;
+      html += `<div class="verse-notice">Showing the first ${truncated.shown} of ${truncated.total} verses. Open a shorter range to read the rest.</div>`;
     }
   }
 
   bodyEl.innerHTML = html;
 
   const indexedMatch = window.INDEX_REGISTRY.passages.find(p => p.key === activePopoutRef || (parsed && p.key === parsed.normalizedLabel));
-  /* One outside link, only when the text comes from a single source. */
-  let externalLink = null;
-  if (shownSources.length === 1) {
-    const src = BIBLE_SOURCES[shownSources[0]];
-    if (src.gateway) externalLink = { url: gatewayUrl(displayRef, src.gateway), label: "Bible Gateway" };
-    else if (src.church && parsed && churchStudyUrl(parsed)) externalLink = { url: churchStudyUrl(parsed), label: "ChurchofJesusChrist.org" };
-    else if (src.link) externalLink = src.link;
-  }
-
   const footerActions = [];
   if (indexedMatch) {
     footerActions.push(`<button type="button" class="ctrl-btn" id="popoutJumpIndexBtn">Jump in Index</button>`);
   }
-  if (externalLink) {
-    footerActions.push(`<a class="ext-source-link" href="${escapeAttr(externalLink.url)}" target="_blank" rel="noopener noreferrer">${escapeHtml(externalLink.label)} ↗</a>`);
-  }
-
   footerEl.innerHTML = `
     <span class="subtitle">${escapeHtml(displayRef)}</span>
     <div style="display:flex;gap:0.35rem;align-items:center;">${footerActions.join("")}</div>

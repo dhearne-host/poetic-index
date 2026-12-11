@@ -4,14 +4,12 @@ function gatewayUrl(key, version = "NRSVUE") {
   return `https://www.biblegateway.com/passage/?search=${encodeURIComponent(key)}&version=${version}`;
 }
 
-/* "Book 12", "Book 12-13", "Book 12:3-5" -> { book, chapter } (first chapter) */
+/* First book + chapter of any reference the verse reader accepts, so
+   "Isaiah 52:13-53:12" gives Isaiah 52 and "Revelation 4:8, 11" gives Revelation 4. */
 function parseBookAndChapter(key) {
-  if (!key || typeof key !== "string") return null;
-  const normalized = key.trim().replace(/\s+/g, " ");
-  const m = normalized.match(/^([1-3]?\s?[A-Za-z\s]+?)\s+(\d+)(?:[-–]\d+)?(?::\d+(?:[-–]\d+)?)?$/);
-  if (!m) return null;
-  const book = lookupBook(m[1]);
-  return book ? { book, chapter: m[2] } : null;
+  const p = parseScriptureReference(key);
+  const book = p && lookupBook(p.book);
+  return book ? { book, chapter: p.chapter } : null;
 }
 
 function bibleHubInterlinearUrl(key) {
@@ -21,6 +19,12 @@ function bibleHubInterlinearUrl(key) {
 }
 
 function resolveLinks(item) {
+  /* A passage with a Read Verse button is read in the app: its only outside link is the interlinear. */
+  if (parseScriptureReference(item.key)) {
+    const url = item.interlinearUrl || bibleHubInterlinearUrl(item.key);
+    return url ? [{ label: "Interlinear", url }] : [];
+  }
+
   if (Array.isArray(item.links) && item.links.length) return item.links;
   if (item.corpus === "bom") {
     return item.primaryUrl
@@ -132,19 +136,6 @@ function parseScriptureReference(refStr) {
     extraRanges,
     normalizedLabel: `${head.normalizedLabel}, ${labels.join(", ")}`
   });
-}
-
-/* Link to the same chapter/verses on churchofjesuschrist.org (BOOKS[].lds). */
-function churchStudyUrl(parsed) {
-  const b = parsed && BOOK_BY_NAME.get(parsed.book);
-  if (!b || !b.lds) return null;
-  let url = `https://www.churchofjesuschrist.org/study/scriptures/${b.lds}/${parsed.chapter}?lang=eng`;
-  const sameChapter = !parsed.endChapter || parsed.endChapter === parsed.chapter;
-  if (parsed.verseStart && sameChapter) {
-    const end = parsed.verseEnd && parsed.verseEnd !== parsed.verseStart ? `-p${parsed.verseEnd}` : "";
-    url += `&id=p${parsed.verseStart}${end}#p${parsed.verseStart}`;
-  }
-  return url;
 }
 
 function getBibleStore(ver) {

@@ -224,6 +224,8 @@ function renderIntertextHtml(passageKey, parallels, allusions, indexedKeysSet, p
   return parts.join("");
 }
 
+const STUDY_HEADING_RE = /(Overview &(?:amp;)? Literary Form|Key Terms &(?:amp;)? Motifs|Prose &(?:amp;)? Canonical Context)\s+—\s+/;
+
 function renderStudyNoteHtml(passageKey, studyNotes, passageTitle) {
   const sn = studyNotes[passageKey];
   if (!sn) {
@@ -231,7 +233,14 @@ function renderStudyNoteHtml(passageKey, studyNotes, passageTitle) {
   }
 
   if (typeof sn === "string") {
-    return `<p style="margin:0;">${richText(sn)}</p>`;
+    /* "Heading — text Heading — text": give each of the standard headings its own block. */
+    const parts = sn.split(STUDY_HEADING_RE);
+    if (parts.length < 3) return `<p style="margin:0;">${richText(sn)}</p>`;
+    let html = parts[0].trim() ? `<p style="margin:0;">${richText(parts[0].trim())}</p>` : "";
+    for (let i = 1; i < parts.length; i += 2) {
+      html += `<div class="study-block"><div class="study-block-heading">${richText(parts[i])}</div><div>${richText(parts[i + 1].trim())}</div></div>`;
+    }
+    return html;
   }
 
   const list = Array.isArray(sn) ? sn : [sn];

@@ -40,7 +40,7 @@ window.registerPoeticPassages("cat-deuterocanon", [
         note: "Echoes Genesis 1's spoken creation and humanity's rule over creatures as the basis for praying for Wisdom."
       }
     ],
-    studyNote: "Overview & Literary Form — A structured prayer attributed to Solomon asking for the Wisdom who sits beside God's throne to guide righteous rule. Key Terms & Motifs — Connects creation through word and wisdom, earthly bodily frailty, and the sending of God's holy Spirit from on high. Prose & Canonical Context — Reworks Solomon's prayer (Wisdom 9:1–18 on Bible Gateway; cf. 1 Kgs 3:6–9 on Sefaria) alongside creation motifs from Genesis 1."
+    studyNote: "Overview & Literary Form — A structured prayer attributed to Solomon asking for the Wisdom who sits beside God's throne to guide righteous rule. Key Terms & Motifs — Connects creation through word and wisdom, earthly bodily frailty, and the sending of God's holy Spirit from on high. Prose & Canonical Context — Reworks Solomon's prayer (cf. 1 Kgs 3:6–9) alongside creation motifs from Genesis 1."
   },
   {
     key: "Baruch 3:9-4:4",
@@ -80,7 +80,7 @@ window.registerPoeticPassages("cat-deuterocanon", [
         note: "Follows the penitential prayer of exiles confessing sin and asking to be heard."
       }
     ],
-    studyNote: "Overview & Literary Form — A wisdom poem asking where true insight and understanding are found and identifying Wisdom with God's enduring commandments. Key Terms & Motifs — Contrasts past rulers and giants who lacked wisdom with holding fast to the book of God's commandments and the law that endures forever. Prose & Canonical Context — Follows the exilic prayer in Baruch 3:1–8 (Bible Gateway) and resonates with Deuteronomic proximity of commandment (Deut 30:11–14 on Sefaria)."
+    studyNote: "Overview & Literary Form — A wisdom poem asking where true insight and understanding are found and identifying Wisdom with God's enduring commandments. Key Terms & Motifs — Contrasts past rulers and giants who lacked wisdom with holding fast to the book of God's commandments and the law that endures forever. Prose & Canonical Context — Follows the exilic prayer in Baruch 3:1–8 and resonates with Deuteronomic proximity of commandment (Deut 30:11–14)."
   },
   {
     key: "Sirach 24:1-22",
@@ -476,7 +476,7 @@ window.registerPoeticPassages("cat-deuterocanon", [
     "note": "Contrite spirit/broken heart where sacrifices are absent, alongside exilic confession."
    }
   ],
-  "studyNote": "Overview &amp; Literary Form — Adds a classic penitential prayer to data/05-deuterocanon.js that sets up the celebratory creation hymn that immediately follows in the Greek Daniel tradition. Key Terms &amp; Motifs — Centers on 'Eulogetos ei' (Blessed are you), 'pneumati syntetrimmeni' (contrite spirit), and 'en pase kardia' (with whole heart). Prose &amp; Canonical Context — Bridges narrative trial and liturgical praise inside the Greek additions to Daniel 3."
+  "studyNote": "Overview &amp; Literary Form — A classic penitential prayer that sets up the celebratory creation hymn that immediately follows in the Greek Daniel tradition. Key Terms &amp; Motifs — Centers on 'Eulogetos ei' (Blessed are you), 'pneumati syntetrimmeni' (contrite spirit), and 'en pase kardia' (with whole heart). Prose &amp; Canonical Context — Bridges narrative trial and liturgical praise inside the Greek additions to Daniel 3."
  },
  {
   "key": "Prayer of Azariah 1:29-68",
@@ -519,7 +519,7 @@ window.registerPoeticPassages("cat-deuterocanon", [
     "note": "The narrative setting of the sevenfold-heated furnace and miraculous preservation."
    }
   ],
-  "studyNote": "Overview &amp; Literary Form — Enriches data/05-deuterocanon.js with a sweeping liturgical creation hymn that parallels Psalm 148 in a dramatic furnace setting. Key Terms &amp; Motifs — Features 'eulogete' (bless), 'hymneite kai hyperhypsoute' (sing praise and highly exalt), and 'panta ta erga kyriou' (all works of the Lord). Prose &amp; Canonical Context — One of the most widely chanted canticles in Christian liturgy ('Benedicite, omnia opera Domini')."
+  "studyNote": "Overview &amp; Literary Form — A sweeping liturgical creation hymn that parallels Psalm 148 in a dramatic furnace setting. Key Terms &amp; Motifs — Features 'eulogete' (bless), 'hymneite kai hyperhypsoute' (sing praise and highly exalt), and 'panta ta erga kyriou' (all works of the Lord). Prose &amp; Canonical Context — One of the most widely chanted canticles in Christian liturgy ('Benedicite, omnia opera Domini')."
  },
  {
   "key": "Sirach 50:1-21",
@@ -562,7 +562,7 @@ window.registerPoeticPassages("cat-deuterocanon", [
     "note": "Priestly blessing with uplifted hands over the assembled people."
    }
   ],
-  "studyNote": "Overview &amp; Literary Form — Completes Ben Sira's major poetic showcase in data/05-deuterocanon.js by pairing Wisdom's self-praise with a vivid hymn of high-priestly and temple splendor. Key Terms &amp; Motifs — Highlights 'aster heothinos' (morning star), 'stolen doxes' (robe of glory), and 'eulogian Hypsistou' (blessing of the Most High). Prose &amp; Canonical Context — Climaxes the Praise of the Ancestors (Sirach 44–50) with an eyewitness-like portrait of Second Temple liturgy."
+  "studyNote": "Overview &amp; Literary Form — Completes Ben Sira's major poetic showcase by pairing Wisdom's self-praise with a vivid hymn of high-priestly and temple splendor. Key Terms &amp; Motifs — Highlights 'aster heothinos' (morning star), 'stolen doxes' (robe of glory), and 'eulogian Hypsistou' (blessing of the Most High). Prose &amp; Canonical Context — Climaxes the Praise of the Ancestors (Sirach 44–50) with an eyewitness-like portrait of Second Temple liturgy."
  },
  {
   "key": "Baruch 4:5-5:9",
@@ -605,7 +605,7 @@ window.registerPoeticPassages("cat-deuterocanon", [
     "note": "Leveling mountains/hills and comforting Zion over returning children."
    }
   ],
-  "studyNote": "Overview &amp; Literary Form — Builds on Baruch 3:9–4:4 in data/05-deuterocanon.js by capturing the book's lyrical shift from wisdom's law to Jerusalem's consolation and restoration. Key Terms &amp; Motifs — Centers on 'Tharseite' (Take courage), 'stolen tou penthous' (garment of mourning), and 'ho aionios' (the Everlasting). Prose &amp; Canonical Context — Unites Lamentations-style maternal grief with Second-Isaiah restoration imagery."
+  "studyNote": "Overview &amp; Literary Form — Builds on Baruch 3:9–4:4 by capturing the book's lyrical shift from wisdom's law to Jerusalem's consolation and restoration. Key Terms &amp; Motifs — Centers on 'Tharseite' (Take courage), 'stolen tou penthous' (garment of mourning), and 'ho aionios' (the Everlasting). Prose &amp; Canonical Context — Unites Lamentations-style maternal grief with Second-Isaiah restoration imagery."
  },
  {
   "key": "Prayer of Manasseh 1:1-15",
@@ -648,7 +648,7 @@ window.registerPoeticPassages("cat-deuterocanon", [
     "note": "Manasseh's captivity/repentance and God's abounding mercy and compassion."
    }
   ],
-  "studyNote": "Overview &amp; Literary Form — Provides a concise, focused penitential prayer entry in data/05-deuterocanon.js that pairs well with the Prayer of Azariah. Key Terms &amp; Motifs — Highlights 'pantokrator' (Almighty), 'klino gony kardias' (bend the knee of the heart), and 'chrestotes' (kindness/grace). Prose &amp; Canonical Context — Expands the brief notice of Manasseh's prayer in 2 Chronicles 33 into a jewel of Second Temple penitential poetry."
+  "studyNote": "Overview &amp; Literary Form — A concise, focused penitential prayer that pairs well with the Prayer of Azariah. Key Terms &amp; Motifs — Highlights 'pantokrator' (Almighty), 'klino gony kardias' (bend the knee of the heart), and 'chrestotes' (kindness/grace). Prose &amp; Canonical Context — Expands the brief notice of Manasseh's prayer in 2 Chronicles 33 into a jewel of Second Temple penitential poetry."
  },
  {
   "key": "1 Maccabees 2:49-68",
@@ -691,6 +691,6 @@ window.registerPoeticPassages("cat-deuterocanon", [
     "note": "The scriptural episodes recalled across the exemplar catalog."
    }
   ],
-  "studyNote": "Overview &amp; Literary Form — Adds a testamentary exemplar poem to data/05-deuterocanon.js that brings heroic and covenantal memory into the poetic index. Key Terms &amp; Motifs — Centers on 'zelosate to nomo' (be zealous for the law), 'diathekes pateron' (covenant of ancestors), and 'isxyete' (be strong). Prose &amp; Canonical Context — Models an ancestral faith catalog (comparable to Hebrews 11) inside Hasmonean historical narrative."
+  "studyNote": "Overview &amp; Literary Form — A testamentary exemplar poem that celebrates heroic and covenantal memory. Key Terms &amp; Motifs — Centers on 'zelosate to nomo' (be zealous for the law), 'diathekes pateron' (covenant of ancestors), and 'isxyete' (be strong). Prose &amp; Canonical Context — Models an ancestral faith catalog (comparable to Hebrews 11) inside Hasmonean historical narrative."
  }
 ]);

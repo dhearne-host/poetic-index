@@ -60,7 +60,7 @@ window.registerPoeticPassages("cat-new-testament", [
         note: "Engages the Mosaic quest to see God's glory and goodness as grace and truth come through Jesus Christ."
       }
     ],
-    studyNote: "Overview & Literary Form — The rhythmic theological prologue to John's Gospel, unfolding from eternal 'Word' and light to incarnation in Jesus Christ. Key Terms & Motifs — Centers on Logos, life and light overcoming darkness, 'the Word became flesh and tabernacled among us,' and grace and truth. Prose & Canonical Context — Opens the Fourth Gospel (John 1:1–18 on Bible Gateway; BibleHub), echoing Genesis 1:1–5 and Exodus 33:18–23 on Sefaria."
+    studyNote: "Overview & Literary Form — The rhythmic theological prologue to John's Gospel, unfolding from eternal 'Word' and light to incarnation in Jesus Christ. Key Terms & Motifs — Centers on Logos, life and light overcoming darkness, 'the Word became flesh and tabernacled among us,' and grace and truth. Prose & Canonical Context — Opens the Fourth Gospel (John 1:1–18), echoing Genesis 1:1–5 and Exodus 33:18–23."
   },
   {
     key: "Luke 1:46-55",
@@ -121,7 +121,7 @@ window.registerPoeticPassages("cat-new-testament", [
         note: "Recalls God's covenant promise to Abraham and his offspring forever."
       }
     ],
-    studyNote: "Overview & Literary Form — Mary's hymn of praise echoing Hannah's song (1 Samuel 2), celebrating God's mighty reversals and covenant mercy. Key Terms & Motifs — Exalts the lowly, fills the hungry, scatters the proud, and remembers mercy promised to Abraham and his offspring forever. Prose & Canonical Context — Bursts forth after Elizabeth's greeting (Luke 1:39–45 on Bible Gateway; BibleHub), tying Hannah's reversal song to Abrahamic covenant promise (Gen 17:7 on Sefaria)."
+    studyNote: "Overview & Literary Form — Mary's hymn of praise echoing Hannah's song (1 Samuel 2), celebrating God's mighty reversals and covenant mercy. Key Terms & Motifs — Exalts the lowly, fills the hungry, scatters the proud, and remembers mercy promised to Abraham and his offspring forever. Prose & Canonical Context — Bursts forth after Elizabeth's greeting (Luke 1:39–45), tying Hannah's reversal song to Abrahamic covenant promise (Gen 17:7)."
   },
   {
     key: "Luke 1:68-79",
@@ -170,7 +170,7 @@ window.registerPoeticPassages("cat-new-testament", [
         note: "Echoes the divine oath sworn to Abraham regarding blessing and offspring."
       }
     ],
-    studyNote: "Overview & Literary Form — Zechariah's prophetic hymn blessing the Lord for redemption, a horn of salvation in David's house, and the dawning light. Key Terms & Motifs — Connects oath sworn to Abraham, dawn/branch (anatole) visiting from on high, and guiding feet into the way of peace. Prose & Canonical Context — Follows the naming of John and Zechariah's restored voice (Luke 1:57–67 on Bible Gateway; BibleHub), anchoring prophetic hope in the oath to Abraham (Gen 22:16–18 on Sefaria)."
+    studyNote: "Overview & Literary Form — Zechariah's prophetic hymn blessing the Lord for redemption, a horn of salvation in David's house, and the dawning light. Key Terms & Motifs — Connects oath sworn to Abraham, dawn/branch (anatole) visiting from on high, and guiding feet into the way of peace. Prose & Canonical Context — Follows the naming of John and Zechariah's restored voice (Luke 1:57–67), anchoring prophetic hope in the oath to Abraham (Gen 22:16–18)."
   },
   {
     key: "Luke 2:14",
@@ -210,7 +210,7 @@ window.registerPoeticPassages("cat-new-testament", [
         note: "Draws on heavenly-host imagery from prophetic throne visions."
       }
     ],
-    studyNote: "Overview & Literary Form — A compact angelic acclamation sung at the announcement to the shepherds in Luke's nativity narrative. Key Terms & Motifs — Pairs 'Glory to God in the highest' with 'and on earth peace among those with whom He is pleased / of goodwill'. Prose & Canonical Context — Spoken at the center of the shepherd scene (Luke 2:8–20 on Bible Gateway; BibleHub), echoing heavenly-host imagery (1 Kgs 22:19 on Sefaria)."
+    studyNote: "Overview & Literary Form — A compact angelic acclamation sung at the announcement to the shepherds in Luke's nativity narrative. Key Terms & Motifs — Pairs 'Glory to God in the highest' with 'and on earth peace among those with whom He is pleased / of goodwill'. Prose & Canonical Context — Spoken at the center of the shepherd scene (Luke 2:8–20), echoing heavenly-host imagery (1 Kgs 22:19)."
   },
   {
     key: "Luke 2:29-32",
@@ -254,7 +254,7 @@ window.registerPoeticPassages("cat-new-testament", [
         note: "Echoes servant-song language of light for revelation to the nations and salvation reaching to the ends of the earth."
       }
     ],
-    studyNote: "Overview & Literary Form — Simeon's brief, serene song upon holding the infant Jesus in the temple, framing peaceful release in light of salvation seen. Key Terms & Motifs — Calls the child 'Your salvation,' 'a light for revelation to the Gentiles,' and 'the glory of Your people Israel'. Prose & Canonical Context — Uttered during the temple presentation (Luke 2:22–38 on Bible Gateway; BibleHub), echoing light-to-the-nations motifs in Isaiah 49:6 (Sefaria)."
+    studyNote: "Overview & Literary Form — Simeon's brief, serene song upon holding the infant Jesus in the temple, framing peaceful release in light of salvation seen. Key Terms & Motifs — Calls the child 'Your salvation,' 'a light for revelation to the Gentiles,' and 'the glory of Your people Israel'. Prose & Canonical Context — Uttered during the temple presentation (Luke 2:22–38), echoing light-to-the-nations motifs in Isaiah 49:6."
   },
   {
     key: "Matthew 5:3-12",
@@ -299,7 +299,7 @@ window.registerPoeticPassages("cat-new-testament", [
         note: "Echoes prophetic comfort for the poor and mourning in announcing kingdom blessing."
       }
     ],
-    studyNote: "Overview & Literary Form — The opening series of beatitudes in the Sermon on the Mount, pronouncing kingdom blessing and future fulfillment. Key Terms & Motifs — Blesses the poor in spirit, those who mourn, the meek, those hungering/thirsting for righteousness, the merciful, pure in heart, peacemakers, and the persecuted. Prose & Canonical Context — Opens the Sermon on the Mount (Matthew 5:1–16 on Bible Gateway; BibleHub), echoing prophetic comfort for the poor and mourning in Isaiah 61:1–2 (Sefaria)."
+    studyNote: "Overview & Literary Form — The opening series of beatitudes in the Sermon on the Mount, pronouncing kingdom blessing and future fulfillment. Key Terms & Motifs — Blesses the poor in spirit, those who mourn, the meek, those hungering/thirsting for righteousness, the merciful, pure in heart, peacemakers, and the persecuted. Prose & Canonical Context — Opens the Sermon on the Mount (Matthew 5:1–16), echoing prophetic comfort for the poor and mourning in Isaiah 61:1–2."
   },
   {
     key: "Luke 6:20-26",
@@ -343,7 +343,7 @@ window.registerPoeticPassages("cat-new-testament", [
         note: "Resonates with Torah concern for the poor and needy in the land."
       }
     ],
-    studyNote: "Overview & Literary Form — Luke's counterpart series pairing blessings for the poor, hungry, weeping, and reviled with woes for the rich, full, laughing, and well-spoken-of. Key Terms & Motifs — Sharpens socio-economic reversal and future recompense in direct address to disciples and hearers. Prose & Canonical Context — Delivered on a level place (Luke 6:17–36 on Bible Gateway; BibleHub), resonating with covenantal concern for the poor in Deuteronomy 15:7–11 (Sefaria)."
+    studyNote: "Overview & Literary Form — Luke's counterpart series pairing blessings for the poor, hungry, weeping, and reviled with woes for the rich, full, laughing, and well-spoken-of. Key Terms & Motifs — Sharpens socio-economic reversal and future recompense in direct address to disciples and hearers. Prose & Canonical Context — Delivered on a level place (Luke 6:17–36), resonating with covenantal concern for the poor in Deuteronomy 15:7–11."
   },
   {
     key: "Colossians 1:15-20",
@@ -404,7 +404,7 @@ window.registerPoeticPassages("cat-new-testament", [
         note: "Echoes Genesis 1's creation of 'the heavens and the earth' expanded across visible/invisible and thrones/dominions."
       }
     ],
-    studyNote: "Overview & Literary Form — An elevated hymnic passage celebrating Christ's preeminence in creation, headship over the church, and reconciliation of all things. Key Terms & Motifs — Highlights 'image of the invisible God,' 'firstborn of all creation' and 'firstborn from the dead,' fullness dwelling in Him, and peace by the cross. Prose & Canonical Context — Stands within Colossians's thanksgiving and prayer (Colossians 1:9–23 on Bible Gateway; BibleHub), echoing creation origins in Genesis 1:1 (Sefaria)."
+    studyNote: "Overview & Literary Form — An elevated hymnic passage celebrating Christ's preeminence in creation, headship over the church, and reconciliation of all things. Key Terms & Motifs — Highlights 'image of the invisible God,' 'firstborn of all creation' and 'firstborn from the dead,' fullness dwelling in Him, and peace by the cross. Prose & Canonical Context — Stands within Colossians's thanksgiving and prayer (Colossians 1:9–23), echoing creation origins in Genesis 1:1."
   },
   {
     key: "1 Timothy 3:16",
@@ -457,7 +457,7 @@ window.registerPoeticPassages("cat-new-testament", [
         note: "Immediately precedes the confession as 'great indeed is the mystery of godliness' after speaking of the church as pillar and bulwark of truth."
       }
     ],
-    studyNote: "Overview & Literary Form — A six-line rhythmic confession celebrating the 'mystery of godliness' across earthly manifestation, vindication, proclamation, faith, and glory. Key Terms & Motifs — Links flesh and Spirit, angels and nations, world and glory in a balanced early Christian confession. Prose & Canonical Context — Follows instructions on conduct in the household of God (1 Timothy 3:14–16 on Bible Gateway; BibleHub)."
+    studyNote: "Overview & Literary Form — A six-line rhythmic confession celebrating the 'mystery of godliness' across earthly manifestation, vindication, proclamation, faith, and glory. Key Terms & Motifs — Links flesh and Spirit, angels and nations, world and glory in a balanced early Christian confession. Prose & Canonical Context — Follows instructions on conduct in the household of God (1 Timothy 3:14–16)."
   },
   {
     key: "Hebrews 1:1-4",
@@ -514,7 +514,7 @@ window.registerPoeticPassages("cat-new-testament", [
         note: "Resonates with prophetic modes of speech in contrast to final revelation in a Son."
       }
     ],
-    studyNote: "Overview & Literary Form — A single, majestic periodic sentence opening Hebrews by contrasting past prophetic speech with final revelation through the Son. Key Terms & Motifs — Portrays the Son as heir of all things, agent of creation, radiance of glory, exact imprint of being, purifier of sins, and enthroned superior to angels. Prose & Canonical Context — Launches the epistle (Hebrews 1:1–14 on Bible Gateway; BibleHub), setting up the Old Testament catena in Hebrews 1:5–14."
+    studyNote: "Overview & Literary Form — A single, majestic periodic sentence opening Hebrews by contrasting past prophetic speech with final revelation through the Son. Key Terms & Motifs — Portrays the Son as heir of all things, agent of creation, radiance of glory, exact imprint of being, purifier of sins, and enthroned superior to angels. Prose & Canonical Context — Launches the epistle (Hebrews 1:1–14), setting up the Old Testament catena in Hebrews 1:5–14."
   },
   {
     key: "Revelation 4:8, 11",
@@ -558,7 +558,7 @@ window.registerPoeticPassages("cat-new-testament", [
         note: "Echoes creator sovereignty over all things that exist because of God's will."
       }
     ],
-    studyNote: "Overview & Literary Form — Heavenly throne-room acclamations uniting the thrice-holy song with praise of God as Creator of all things. Key Terms & Motifs — Centers on 'Holy, holy, holy, the Lord God Almighty' and 'You created all things, and by Your will they existed and were created'. Prose & Canonical Context — Anchored in the heavenly throne vision (Revelation 4:1–11 on Bible Gateway; BibleHub), echoing Isaiah's throne vision in Isaiah 6:1–3 (Sefaria)."
+    studyNote: "Overview & Literary Form — Heavenly throne-room acclamations uniting the thrice-holy song with praise of God as Creator of all things. Key Terms & Motifs — Centers on 'Holy, holy, holy, the Lord God Almighty' and 'You created all things, and by Your will they existed and were created'. Prose & Canonical Context — Anchored in the heavenly throne vision (Revelation 4:1–11), echoing Isaiah's throne vision in Isaiah 6:1–3."
   },
   {
     key: "Revelation 5:9-10, 12-13",
@@ -606,7 +606,7 @@ window.registerPoeticPassages("cat-new-testament", [
         note: "Echoes Exodus 19's covenantal phrase 'a kingdom of priests and a holy nation'."
       }
     ],
-    studyNote: "Overview & Literary Form — Antiphonal heavenly songs and doxologies honoring the Lamb and expanding outward to every creature in heaven and on earth. Key Terms & Motifs — Celebrates redemption into a kingdom and priests, proclaims 'Worthy is the Lamb,' and builds to a sevenfold doxology and universal praise. Prose & Canonical Context — Unfolds the scroll-and-Lamb scene (Revelation 5:1–14 on Bible Gateway; BibleHub), drawing on Exodus 19:5–6 and Daniel 7:9–14 (Sefaria)."
+    studyNote: "Overview & Literary Form — Antiphonal heavenly songs and doxologies honoring the Lamb and expanding outward to every creature in heaven and on earth. Key Terms & Motifs — Celebrates redemption into a kingdom and priests, proclaims 'Worthy is the Lamb,' and builds to a sevenfold doxology and universal praise. Prose & Canonical Context — Unfolds the scroll-and-Lamb scene (Revelation 5:1–14), drawing on Exodus 19:5–6 and Daniel 7:9–14."
   },
   {
     key: "Revelation 19:1-8",
@@ -650,7 +650,7 @@ window.registerPoeticPassages("cat-new-testament", [
         note: "Draws on prophetic spousal/covenantal imagery of restoration and joy."
       }
     ],
-    studyNote: "Overview & Literary Form — A jubilant heavenly chorus of 'Hallelujah' acclamations celebrating righteous judgment and the marriage of the Lamb. Key Terms & Motifs — Unites salvation, glory, and power with 'Hallelujah! For the Lord our God the Almighty reigns' and the bride's fine linen. Prose & Canonical Context — Opens the heavenly celebration in Revelation 19:1–10 (Bible Gateway; BibleHub), resonating with prophetic spousal restoration in Isaiah 54:5–6 (Sefaria)."
+    studyNote: "Overview & Literary Form — A jubilant heavenly chorus of 'Hallelujah' acclamations celebrating righteous judgment and the marriage of the Lamb. Key Terms & Motifs — Unites salvation, glory, and power with 'Hallelujah! For the Lord our God the Almighty reigns' and the bride's fine linen. Prose & Canonical Context — Opens the heavenly celebration in Revelation 19:1–10, resonating with prophetic spousal restoration in Isaiah 54:5–6."
   },
   {
     key: "1 Corinthians 13:1-13",
@@ -815,7 +815,7 @@ window.registerPoeticPassages("cat-new-testament", [
     "note": "Divine name, glory, and priestly keeping/guarding of the covenant community."
    }
   ],
-  "studyNote": "Overview &amp; Literary Form — Adds the New Testament's longest sustained prayer to data/06-new-testament.js, balancing shorter infancy canticles with Johannine concentric repetition. Key Terms &amp; Motifs — Centers on 'hora' (hour), 'doxazo' (glorify), 'en te aletheia' (in the truth), and 'hina pantes hen osin' (that all may be one). Prose &amp; Canonical Context — Culminates the Farewell Discourse (John 13–17) in data/06-new-testament.js before the passion narrative begins."
+  "studyNote": "Overview &amp; Literary Form — The New Testament's longest sustained prayer, balancing shorter infancy canticles with Johannine concentric repetition. Key Terms &amp; Motifs — Centers on 'hora' (hour), 'doxazo' (glorify), 'en te aletheia' (in the truth), and 'hina pantes hen osin' (that all may be one). Prose &amp; Canonical Context — Culminates the Farewell Discourse (John 13–17) before the passion narrative begins."
  },
  {
   "key": "Matthew 6:9-13",
@@ -857,7 +857,7 @@ window.registerPoeticPassages("cat-new-testament", [
     "note": "God sanctifying his great name and providing allotted daily bread."
    }
   ],
-  "studyNote": "Overview &amp; Literary Form — Provides the foundational Gospel prayer form in data/06-new-testament.js, showcasing crisp imperative rhythm and balanced 'Your' vs. 'our' strophes. Key Terms &amp; Motifs — Highlights 'hagiastheto' (be hallowed), 'basileia' (kingdom), 'epiousion' (daily/coming bread), and 'opheilemata' (debts). Prose &amp; Canonical Context — Anchors Jesus's teaching on authentic prayer at the center of the Sermon on the Mount (Matthew 6)."
+  "studyNote": "Overview &amp; Literary Form — Provides the foundational Gospel prayer form, showcasing crisp imperative rhythm and balanced 'Your' vs. 'our' strophes. Key Terms &amp; Motifs — Highlights 'hagiastheto' (be hallowed), 'basileia' (kingdom), 'epiousion' (daily/coming bread), and 'opheilemata' (debts). Prose &amp; Canonical Context — Anchors Jesus's teaching on authentic prayer at the center of the Sermon on the Mount (Matthew 6)."
  },
  {
   "key": "Revelation 15:3-4",
@@ -900,7 +900,7 @@ window.registerPoeticPassages("cat-new-testament", [
     "note": "All nations coming to worship, righteous ways, and 'Who would not fear you, O King of the nations?'"
    }
   ],
-  "studyNote": "Overview &amp; Literary Form — Rounds out the Revelation hymn sequence in data/06-new-testament.js by explicitly uniting the Song of Moses with the Song of the Lamb. Key Terms &amp; Motifs — Centers on 'pantokrator' (Almighty), 'basileus ton ethnon' (King of the nations), and 'monos hosios' (alone holy). Prose &amp; Canonical Context — Bridges Old Testament Exodus typology with the eschatological worship of the Apocalypse."
+  "studyNote": "Overview &amp; Literary Form — Rounds out the Revelation hymn sequence by explicitly uniting the Song of Moses with the Song of the Lamb. Key Terms &amp; Motifs — Centers on 'pantokrator' (Almighty), 'basileus ton ethnon' (King of the nations), and 'monos hosios' (alone holy). Prose &amp; Canonical Context — Bridges Old Testament Exodus typology with the eschatological worship of the Apocalypse."
  },
  {
   "key": "1 Peter 2:22-25",
@@ -939,7 +939,7 @@ window.registerPoeticPassages("cat-new-testament", [
     "note": "Direct verbal echoes of no deceit in mouth, silent endurance, bearing sins, healing by stripes/wounds, and straying sheep."
    }
   ],
-  "studyNote": "Overview &amp; Literary Form — Creates a direct New Testament poetic bridge to the Fourth Servant Song (Isaiah 52:13–53:12) in your Prophets module. Key Terms &amp; Motifs — Highlights 'dolos' (deceit), 'to molopi iathete' (by whose wound you were healed), and 'poimena kai episkopon' (Shepherd and Overseer). Prose &amp; Canonical Context — Embeds an early Christian passion hymn inside household ethical instruction in data/06-new-testament.js."
+  "studyNote": "Overview &amp; Literary Form — Creates a direct New Testament poetic bridge to the Fourth Servant Song (Isaiah 52:13–53:12) (see the Prophets section). Key Terms &amp; Motifs — Highlights 'dolos' (deceit), 'to molopi iathete' (by whose wound you were healed), and 'poimena kai episkopon' (Shepherd and Overseer). Prose &amp; Canonical Context — Embeds an early Christian passion hymn inside household ethical instruction."
  },
  {
   "key": "Romans 11:33-36",
@@ -982,6 +982,6 @@ window.registerPoeticPassages("cat-new-testament", [
     "note": "Septuagintal phrasing on knowing the mind of the Lord, counseling him, and giving to him first."
    }
   ],
-  "studyNote": "Overview &amp; Literary Form — Adds a concise, rhetorically dense Pauline doxology to data/06-new-testament.js that ties together wisdom, mystery, and cosmic sovereignty. Key Terms &amp; Motifs — Centers on 'bathos' (depth), 'anexerauneta' (unsearchable), 'anexichniastoi' (untraceable), and 'ex autou kai di' autou kai eis auton'. Prose &amp; Canonical Context — Seals Paul's three-chapter reflection on Israel and Gentile mercy (Romans 9–11) before turning to ethical exhortation."
+  "studyNote": "Overview &amp; Literary Form — A concise, rhetorically dense Pauline doxology that ties together wisdom, mystery, and cosmic sovereignty. Key Terms &amp; Motifs — Centers on 'bathos' (depth), 'anexerauneta' (unsearchable), 'anexichniastoi' (untraceable), and 'ex autou kai di' autou kai eis auton'. Prose &amp; Canonical Context — Seals Paul's three-chapter reflection on Israel and Gentile mercy (Romans 9–11) before turning to ethical exhortation."
  }
 ]);

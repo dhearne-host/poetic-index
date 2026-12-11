@@ -343,7 +343,14 @@ table.ref-table {
   width: 100%;
   border-collapse: collapse;
   font-size: 0.88rem;
+  table-layout: fixed;          /* same column widths in every category; long titles wrap */
+  min-width: 760px;
 }
+col.col-passage { width: 28%; }
+col.col-notes { width: 40%; }
+col.col-script { width: 15%; }
+col.col-links { width: 17%; }
+.passage-key-text, .passage-title-text { overflow-wrap: break-word; }
 
 table.ref-table thead {
   display: table-header-group;
@@ -619,7 +626,7 @@ tr.detail-row.open { display: table-row; }
 }
 
 .study-block {
-  margin-top: 0.5rem;
+  margin-top: 0.75rem;
   padding: 0.6rem 0.75rem;
   border-radius: 7px;
   background: var(--surface-alt);

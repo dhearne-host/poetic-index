@@ -1,6 +1,59 @@
-/* Psalms — 17 passages.
+/* Psalms — 18 passages.
    One record per passage (see README-data.md for the schema). */
 window.registerPoeticPassages("cat-psalms", [
+  {
+    key: "Psalm 1:1-6",
+    title: "The Two Ways",
+    corpus: "hb",
+    verseNotes: {
+      dir: "rtl",
+      script: "אַשְׁרֵי הָאִישׁ אֲשֶׁר לֹא הָלַךְ בַּעֲצַת רְשָׁעִים",
+      translit: "'Ashrei ha-'ish 'asher lo halakh ba'atzat rsha'im",
+      meter: "Wisdom gate-psalm contrasting rooted tree imagery with wind-driven chaff and a chiastic two-ways frame."
+    },
+    poetics: {
+      title: "The Two Ways — Psalm 1:1–6",
+      tags: [
+        "chiasm",
+        "antithesis",
+        "metaphor"
+      ],
+      devices: [
+        "<strong>Gradation of Posture:</strong> <em>Halakh</em> ('walk'), <em>'amad</em> ('stand'), and <em>yashav</em> ('sit') trace deepening alignment.",
+        "<strong>Sharp Pivot (<em>Lo-khen</em>):</strong> 'Not so the wicked!' breaks abruptly from fertile tree imagery to chaff."
+      ],
+      translationLoss: "<em>'Ashrei</em> expresses deep flourishing/well-being rather than fleeting mood, and <em>lo-khen</em> acts as a sharp structural hinge."
+    },
+    chiasm: {
+      title: "Chiastic Two-Ways Frame — Psalm 1:1–6",
+      pivot: "<strong>Center &amp; Pivot (C):</strong> The well-watered tree ('like a tree planted by streams of water') stands at the center, embodying stable covenant vitality between Torah meditation and eschatological fate.",
+      symmetry: "<strong>Structural Symmetry &amp; Echoes:</strong> A/A' contrasts 'way of the wicked' (<em>derekh rsha'im</em>) and 'way of the righteous' (<em>derekh tzaddiqim</em>); B/B' opposes delight/meditation in Torah with wind-driven chaff and judgment.",
+      lines: [
+        "<strong>A:</strong> Blessed ('ashrei) is the one who walks not in the counsel of the wicked (v. 1)",
+        "<strong>B:</strong> Delight is in the law of the LORD, meditating (<em>yehgeh</em>) day and night (v. 2)",
+        "<strong>C (Pivot):</strong> Like a tree planted by streams of water, yielding fruit in season and leaf never withering (v. 3)",
+        "<strong>B':</strong> Not so the wicked—like chaff driven away by the wind; not standing in judgment (vv. 4–5)",
+        "<strong>A':</strong> The LORD knows/watches over the way of the righteous, but the way of the wicked will perish (v. 6)"
+      ]
+    },
+    parallels: [
+      {
+        ref: "Psalm 119:1-16",
+        note: "Expands the delight-in-Torah theme of Psalm 1 into an extended wisdom meditation."
+      },
+      {
+        ref: "Jeremiah 17:5-8",
+        note: "Close poetic parallel contrasting a desert bush with a tree planted by water whose leaves stay green in drought."
+      }
+    ],
+    allusions: [
+      {
+        ref: "Joshua 1:8",
+        note: "Echoes Joshua's commissioning charge to meditate on Torah day and night for prosperous/wise conduct."
+      }
+    ],
+    studyNote: "Overview & Literary Form — A six-verse wisdom gate-psalm introducing the Psalter through contrasting paths of flourishing and ruin. Key Terms & Motifs — Contrasts Torah delight and a tree planted by water with chaff driven by the wind and the way of the wicked. Prose & Canonical Context — Opens the Psalter and echoes Torah-meditation language found in narrative commissioning texts like Joshua 1:8."
+  },
   {
     key: "Psalm 2:1-12",
     title: "The Royal Messianic Psalm",
@@ -56,7 +109,7 @@ window.registerPoeticPassages("cat-psalms", [
         note: "Draws on the Nathan oracle's royal sonship and everlasting house promise to David."
       }
     ],
-    studyNote: "Overview & Literary Form — A dramatic royal psalm staging tension between rebellious nations/kings, enthroned divine laughter, and the decree of sonship. Key Terms & Motifs — Centers on 'You are My Son; today I have begotten You' and calls rulers to wise homage and refuge. Prose & Canonical Context — Reads alongside the Davidic covenant oracle in 2 Samuel 7:12–16 (Sefaria; BibleHub) and early Christian prayer in Acts 4:25–28."
+    studyNote: "Overview & Literary Form — A dramatic royal psalm staging tension between rebellious nations/kings, enthroned divine laughter, and the decree of sonship. Key Terms & Motifs — Centers on 'You are My Son; today I have begotten You' and calls rulers to wise homage and refuge. Prose & Canonical Context — Reads alongside the Davidic covenant oracle in 2 Samuel 7:12–16 and early Christian prayer in Acts 4:25–28."
   },
   {
     key: "Psalm 8:1-9",
@@ -100,7 +153,7 @@ window.registerPoeticPassages("cat-psalms", [
         note: "Echoes the Genesis 1 creation mandate over birds of the air, fish of the sea, and creatures of the field."
       }
     ],
-    studyNote: "Overview & Literary Form — A hymn of praise framed by an envelope inclusio, admiring God's majesty in the heavens and humanity's crowned place in creation. Key Terms & Motifs — Asks 'What is a human being that You are mindful of him?' and pairs crowned glory/honor with care for creation. Prose & Canonical Context — Pairs lyric praise with Genesis 1:26–28 (Sefaria; BibleHub) and is quoted extensively in Hebrews 2:6–9."
+    studyNote: "Overview & Literary Form — A hymn of praise framed by an envelope inclusio, admiring God's majesty in the heavens and humanity's crowned place in creation. Key Terms & Motifs — Asks 'What is a human being that You are mindful of him?' and pairs crowned glory/honor with care for creation. Prose & Canonical Context — Pairs lyric praise with Genesis 1:26–28 and is quoted extensively in Hebrews 2:6–9."
   },
   {
     key: "Psalm 19:1-14",
@@ -152,7 +205,7 @@ window.registerPoeticPassages("cat-psalms", [
         note: "Echoes Deuteronomy's praise of righteous statutes and ordinances that give wisdom and discernment."
       }
     ],
-    studyNote: "Overview & Literary Form — A bipartite psalm moving from wordless cosmic witness and the sun's course to six terms celebrating Torah's reviving wisdom. Key Terms & Motifs — Bridges creation's silent glory with inward prayer for cleansing and acceptance before God as Rock and Redeemer. Prose & Canonical Context — Bridges creation witness and Torah devotion (Psalm 19 on Sefaria; BibleHub), resonating with Deuteronomy's view of righteous statutes (Deut 4:5–8)."
+    studyNote: "Overview & Literary Form — A bipartite psalm moving from wordless cosmic witness and the sun's course to six terms celebrating Torah's reviving wisdom. Key Terms & Motifs — Bridges creation's silent glory with inward prayer for cleansing and acceptance before God as Rock and Redeemer. Prose & Canonical Context — Bridges creation witness and Torah devotion, resonating with Deuteronomy's view of righteous statutes (Deut 4:5–8)."
   },
   {
     key: "Psalm 22:1-31",
@@ -196,7 +249,7 @@ window.registerPoeticPassages("cat-psalms", [
         note: "Explicitly cites Psalm 22:18 regarding dividing garments and casting lots for clothing."
       }
     ],
-    studyNote: "Overview & Literary Form — An individual lament moving from agonizing abandonment and surrounding adversaries to confident trust and assembly-wide praise. Key Terms & Motifs — Opens with 'My God, my God, why have You forsaken me?' and pivots on God's holiness to vows of global praise. Prose & Canonical Context — Stands as a landmark individual lament (Psalm 22 on Sefaria; BibleHub) whose imagery of mockery, thirst, and garments echoes prominently in Passion narratives such as Matthew 27:39–46."
+    studyNote: "Overview & Literary Form — An individual lament moving from agonizing abandonment and surrounding adversaries to confident trust and assembly-wide praise. Key Terms & Motifs — Opens with 'My God, my God, why have You forsaken me?' and pivots on God's holiness to vows of global praise. Prose & Canonical Context — Stands as a landmark individual lament whose imagery of mockery, thirst, and garments echoes prominently in Passion narratives such as Matthew 27:39–46."
   },
   {
     key: "Psalm 23:1-6",
@@ -241,7 +294,7 @@ window.registerPoeticPassages("cat-psalms", [
         note: "Echoes shepherd-and-pasture imagery where God personally seeks, gathers, and feeds the flock."
       }
     ],
-    studyNote: "Overview & Literary Form — A tender confessional psalm blending pastoral shepherding imagery with festal table hospitality in God's house. Key Terms & Motifs — Moves from green pastures, still waters, and dark valleys to anointing oil, overflowing cup, goodness, and khesed. Prose & Canonical Context — Pairs pastoral refuge with table hospitality (Psalm 23 on Sefaria; BibleHub), resonating with prophetic shepherd promises in Ezekiel 34:11–16."
+    studyNote: "Overview & Literary Form — A tender confessional psalm blending pastoral shepherding imagery with festal table hospitality in God's house. Key Terms & Motifs — Moves from green pastures, still waters, and dark valleys to anointing oil, overflowing cup, goodness, and khesed. Prose & Canonical Context — Pairs pastoral refuge with table hospitality, resonating with prophetic shepherd promises in Ezekiel 34:11–16."
   },
   {
     key: "Psalm 24:1-10",
@@ -294,7 +347,7 @@ window.registerPoeticPassages("cat-psalms", [
         note: "Shares the confession that the earth and all that is in it belong to YHWH."
       }
     ],
-    studyNote: "Overview & Literary Form — A temple-ascent and gate-procession psalm moving from earth's ownership and clean hands to antiphonal cries for the King of Glory. Key Terms & Motifs — Links integrity of heart/hands with seeking God's face and opening ancient gates to the LORD of hosts. Prose & Canonical Context — Often associated with sanctuary/ark procession liturgies (Psalm 24 on Sefaria; BibleHub), comparable to the ark procession in 2 Samuel 6:12–19."
+    studyNote: "Overview & Literary Form — A temple-ascent and gate-procession psalm moving from earth's ownership and clean hands to antiphonal cries for the King of Glory. Key Terms & Motifs — Links integrity of heart/hands with seeking God's face and opening ancient gates to the LORD of hosts. Prose & Canonical Context — Often associated with sanctuary/ark procession liturgies, comparable to the ark procession in 2 Samuel 6:12–19."
   },
   {
     key: "Psalm 42-43:1-5",
@@ -348,7 +401,7 @@ window.registerPoeticPassages("cat-psalms", [
         note: "Resonates with deep-sorrow prayer and weeping in distress before the sanctuary."
       }
     ],
-    studyNote: "Overview & Literary Form — A three-stanza lament split across Psalms 42 and 43 in Masoretic numbering, held together by a recurring refrain of hope in God. Key Terms & Motifs — Pairs thirsty longing and sweeping waters with memories of festive procession and prayer for light and truth to lead to God's altar. Prose & Canonical Context — Reading Psalm 42 and Psalm 43 together on Sefaria (BibleHub) restores the unified three-stanza structure broken across two chapter numbers."
+    studyNote: "Overview & Literary Form — A three-stanza lament split across Psalms 42 and 43 in Masoretic numbering, held together by a recurring refrain of hope in God. Key Terms & Motifs — Pairs thirsty longing and sweeping waters with memories of festive procession and prayer for light and truth to lead to God's altar. Prose & Canonical Context — Reading Psalm 42 and Psalm 43 together restores the unified three-stanza structure broken across two chapter numbers."
   },
   {
     key: "Psalm 46:1-11",
@@ -400,7 +453,7 @@ window.registerPoeticPassages("cat-psalms", [
         note: "Echoes the motif of a gladdening river associated with God's dwelling/sanctuary."
       }
     ],
-    studyNote: "Overview & Literary Form — A Zion refuge hymn structured in stanzas marked by Selah and a refrain declaring that the LORD of hosts is with us. Key Terms & Motifs — Contrasts shaking mountains and roaring waters with a gladdening river, shattered weapons, and the call to desist/know God. Prose & Canonical Context — Celebrates Zion refuge amid cosmic turmoil (Psalm 46 on Sefaria; BibleHub), echoing deliverance narratives like 2 Kings 19:32–35."
+    studyNote: "Overview & Literary Form — A Zion refuge hymn structured in stanzas marked by Selah and a refrain declaring that the LORD of hosts is with us. Key Terms & Motifs — Contrasts shaking mountains and roaring waters with a gladdening river, shattered weapons, and the call to desist/know God. Prose & Canonical Context — Celebrates Zion refuge amid cosmic turmoil, echoing deliverance narratives like 2 Kings 19:32–35."
   },
   {
     key: "Psalm 51:1-19",
@@ -444,7 +497,7 @@ window.registerPoeticPassages("cat-psalms", [
         note: "Uses the creation verb bara' to ask for an inward new creation rather than surface mending."
       }
     ],
-    studyNote: "Overview & Literary Form — A deeply inward penitential prayer pleading for blotting out transgression, inner renewal, and restoration of joy. Key Terms & Motifs — Uses the creation verb bara' for a clean heart and contrasts outward sacrifices with a broken and contrite spirit. Prose & Canonical Context — Traditionally linked with David's penitence after Nathan's rebuke (2 Samuel 11–12 on Sefaria; BibleHub), moving from inner re-creation to true contrition."
+    studyNote: "Overview & Literary Form — A deeply inward penitential prayer pleading for blotting out transgression, inner renewal, and restoration of joy. Key Terms & Motifs — Uses the creation verb bara' for a clean heart and contrasts outward sacrifices with a broken and contrite spirit. Prose & Canonical Context — Traditionally linked with David's penitence after Nathan's rebuke (2 Samuel 11–12), moving from inner re-creation to true contrition."
   },
   {
     key: "Psalm 90:1-17",
@@ -500,7 +553,7 @@ window.registerPoeticPassages("cat-psalms", [
         note: "Echoes human return to dust and mortal transience."
       }
     ],
-    studyNote: "Overview & Literary Form — A wisdom-inflected communal lament and prayer contrasting God's eternal dwelling with human transience and brief years. Key Terms & Motifs — Prays to number days for a heart of wisdom and asks for morning satisfaction in khesed and established work. Prose & Canonical Context — Attributed to Moses (Psalm 90 on Sefaria; BibleHub), turning awareness of brief mortal days into a prayer for wisdom and steadfast love."
+    studyNote: "Overview & Literary Form — A wisdom-inflected communal lament and prayer contrasting God's eternal dwelling with human transience and brief years. Key Terms & Motifs — Prays to number days for a heart of wisdom and asks for morning satisfaction in khesed and established work. Prose & Canonical Context — Attributed to Moses, turning awareness of brief mortal days into a prayer for wisdom and steadfast love."
   },
   {
     key: "Psalm 103:1-22",
@@ -540,7 +593,7 @@ window.registerPoeticPassages("cat-psalms", [
         note: "Recalls human frailty ('He knows our frame; He remembers that we are dust') alongside tender parental compassion."
       }
     ],
-    studyNote: "Overview & Literary Form — An expansive hymn of praise framed by an inclusio ('Bless the LORD, O my soul'), cataloguing forgiveness, healing, and covenant mercy. Key Terms & Motifs — Evokes fatherly/maternal compassion (rakhamim), far-removed transgression, and heavens-high steadfast love (khesed). Prose & Canonical Context — Expanse of praise (Psalm 103 on Sefaria; BibleHub) rooted in the covenantal self-revelation of Exodus 34:6–7."
+    studyNote: "Overview & Literary Form — An expansive hymn of praise framed by an inclusio ('Bless the LORD, O my soul'), cataloguing forgiveness, healing, and covenant mercy. Key Terms & Motifs — Evokes fatherly/maternal compassion (rakhamim), far-removed transgression, and heavens-high steadfast love (khesed). Prose & Canonical Context — Expanse of praise rooted in the covenantal self-revelation of Exodus 34:6–7."
   },
   {
     key: "Psalm 110:1-7",
@@ -592,7 +645,7 @@ window.registerPoeticPassages("cat-psalms", [
         note: "Cites Psalm 110:1 in temple debate on David's son and Lord."
       }
     ],
-    studyNote: "Overview & Literary Form — A compact royal psalm containing two solemn divine oracles—one of right-hand rule and one of eternal priesthood after Melchizedek. Key Terms & Motifs — Combines 'Sit at My right hand,' subjugation of foes, and perpetual priesthood 'after the order of Melchizedek'. Prose & Canonical Context — Links royal enthronement and Melchizedek priesthood (Psalm 110 on Sefaria; BibleHub), echoing Genesis 14:18–20 and echoed across New Testament texts like Hebrews 7:15–21."
+    studyNote: "Overview & Literary Form — A compact royal psalm containing two solemn divine oracles—one of right-hand rule and one of eternal priesthood after Melchizedek. Key Terms & Motifs — Combines 'Sit at My right hand,' subjugation of foes, and perpetual priesthood 'after the order of Melchizedek'. Prose & Canonical Context — Links royal enthronement and Melchizedek priesthood, echoing Genesis 14:18–20 and echoed across New Testament texts like Hebrews 7:15–21."
   },
   {
     key: "Psalm 121:1-8",
@@ -645,7 +698,7 @@ window.registerPoeticPassages("cat-psalms", [
         note: "Echoes covenantal 'going out and coming in' protection across daily movement."
       }
     ],
-    studyNote: "Overview & Literary Form — A Song of Ascents built as a reassuring dialogue/meditation chaining lines together through repeated use of shamar ('keep/guard'). Key Terms & Motifs — Affirms help from the Maker of heaven and earth, a keeper who neither slumbers nor sleeps, and protection in going out and coming in. Prose & Canonical Context — A Song of Ascents (Psalm 121 on Sefaria; BibleHub) resonating with covenantal movement blessings such as Deuteronomy 28:6."
+    studyNote: "Overview & Literary Form — A Song of Ascents built as a reassuring dialogue/meditation chaining lines together through repeated use of shamar ('keep/guard'). Key Terms & Motifs — Affirms help from the Maker of heaven and earth, a keeper who neither slumbers nor sleeps, and protection in going out and coming in. Prose & Canonical Context — A Song of Ascents resonating with covenantal movement blessings such as Deuteronomy 28:6."
   },
   {
     key: "Psalm 130:1-8",
@@ -698,7 +751,7 @@ window.registerPoeticPassages("cat-psalms", [
         note: "Rests on the covenantal character of God who forgives iniquity rather than marking every fault."
       }
     ],
-    studyNote: "Overview & Literary Form — A penitential Song of Ascents moving from abyssal cries and awareness of sin to patient waiting for morning and redemption. Key Terms & Motifs — Links forgiveness (slikhah) with reverence, compares waiting to watchmen for morning, and grounds hope in khesed and redemption. Prose & Canonical Context — Penitential Song of Ascents (Psalm 130 on Sefaria; BibleHub) grounded in covenant forgiveness (Exod 34:6–7)."
+    studyNote: "Overview & Literary Form — A penitential Song of Ascents moving from abyssal cries and awareness of sin to patient waiting for morning and redemption. Key Terms & Motifs — Links forgiveness (slikhah) with reverence, compares waiting to watchmen for morning, and grounds hope in khesed and redemption. Prose & Canonical Context — Penitential Song of Ascents grounded in covenant forgiveness (Exod 34:6–7)."
   },
   {
     key: "Psalm 139:1-24",
@@ -751,7 +804,7 @@ window.registerPoeticPassages("cat-psalms", [
         note: "Draws on creation-forming intimacy as God knits inward parts in secret."
       }
     ],
-    studyNote: "Overview & Literary Form — A profound meditation on divine omniscience, inescapable presence, prenatal formation, and self-examination. Key Terms & Motifs — Spans heaven to Sheol and dawn to sea, celebrates being woven in secret in the womb, and ends with 'Search me, O God'. Prose & Canonical Context — Meditates on divine knowledge, presence, and prenatal craft (Psalm 139 on Sefaria; BibleHub), alongside prophetic reflections on inescapable presence in Jeremiah 23:23–24."
+    studyNote: "Overview & Literary Form — A profound meditation on divine omniscience, inescapable presence, prenatal formation, and self-examination. Key Terms & Motifs — Spans heaven to Sheol and dawn to sea, celebrates being woven in secret in the womb, and ends with 'Search me, O God'. Prose & Canonical Context — Meditates on divine knowledge, presence, and prenatal craft, alongside prophetic reflections on inescapable presence in Jeremiah 23:23–24."
   },
   {
     key: "Psalm 114:1-8",

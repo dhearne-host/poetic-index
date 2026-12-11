@@ -44,7 +44,7 @@ window.registerPoeticPassages("cat-torah-history", [
         note: "Draws on the Genesis 2 creation/one-flesh context surrounding Adam's naming poem in teaching on marriage."
       }
     ],
-    studyNote: "Overview & Literary Form — An ecstatic two-line poetic exclamation (bicolon) spoken at the first human encounter in the second creation account. Key Terms & Motifs — Plays on shared bone/flesh kinship and paronomasia between 'ish ('man') and 'ishshah ('woman'). Prose & Canonical Context — Situated at the climax of the second creation account (Genesis 2:18–25 on Sefaria; BibleHub), this poem bridges the naming of creatures (Gen 2:19–20) and the 'one flesh' narrative conclusion (Gen 2:24)."
+    studyNote: "Overview & Literary Form — An ecstatic two-line poetic exclamation (bicolon) spoken at the first human encounter in the second creation account. Key Terms & Motifs — Plays on shared bone/flesh kinship and paronomasia between 'ish ('man') and 'ishshah ('woman'). Prose & Canonical Context — Situated at the climax of the second creation account (Genesis 2:18–25), this poem bridges the naming of creatures (Gen 2:19–20) and the 'one flesh' narrative conclusion (Gen 2:24)."
   },
   {
     key: "Genesis 3:14-19",
@@ -85,7 +85,7 @@ window.registerPoeticPassages("cat-torah-history", [
         note: "Echoes the broader Edenic judgment/creation motif of groaning and labor pains under frustration."
       }
     ],
-    studyNote: "Overview & Literary Form — Poetic judgment speeches pronounced in the garden following the transgression, addressed in turn to the serpent, the woman, and the man. Key Terms & Motifs — Links 'adam ('human') and 'adamah ('ground/arable soil') and frames human mortality with dust and return ('afar ... 'afar). Prose & Canonical Context — Embedded inside the Eden narrative (Genesis 3:1–24 on Sefaria; BibleHub), these poetic speeches separate the interrogation scene (Gen 3:9–13) from expulsion from the garden (Gen 3:22–24)."
+    studyNote: "Overview & Literary Form — Poetic judgment speeches pronounced in the garden following the transgression, addressed in turn to the serpent, the woman, and the man. Key Terms & Motifs — Links 'adam ('human') and 'adamah ('ground/arable soil') and frames human mortality with dust and return ('afar ... 'afar). Prose & Canonical Context — Embedded inside the Eden narrative (Genesis 3:1–24), these poetic speeches separate the interrogation scene (Gen 3:9–13) from expulsion from the garden (Gen 3:22–24)."
   },
   {
     key: "Genesis 4:23-24",
@@ -126,7 +126,7 @@ window.registerPoeticPassages("cat-torah-history", [
         note: "Turns Lamech's boast of seventy-sevenfold retaliation on its head by commanding seventy-sevenfold forgiveness."
       }
     ],
-    studyNote: "Overview & Literary Form — An archaic poetic boast addressed by Lamech to his two wives, Adah and Zillah, embedded inside the Cainite genealogy. Key Terms & Motifs — Escalates Cain's sevenfold avenging mark into seventy-sevenfold vengeance, showcasing post-Edenic spiral violence. Prose & Canonical Context — Interrupts the Cainite genealogy (Genesis 4:17–26 on Sefaria; BibleHub), contrasting Lamech's violent boast with the birth of Seth and calling on the name of YHWH in Genesis 4:25–26."
+    studyNote: "Overview & Literary Form — An archaic poetic boast addressed by Lamech to his two wives, Adah and Zillah, embedded inside the Cainite genealogy. Key Terms & Motifs — Escalates Cain's sevenfold avenging mark into seventy-sevenfold vengeance, showcasing post-Edenic spiral violence. Prose & Canonical Context — Interrupts the Cainite genealogy (Genesis 4:17–26), contrasting Lamech's violent boast with the birth of Seth and calling on the name of YHWH in Genesis 4:25–26."
   },
   {
     key: "Genesis 9:25-27",
@@ -162,7 +162,7 @@ window.registerPoeticPassages("cat-torah-history", [
         note: "Follows the Noahic blessing to be fruitful and multiply after the flood."
       }
     ],
-    studyNote: "Overview & Literary Form — A brief poetic curse and blessing spoken by Noah after the flood narrative, pairing Canaan's subjugation with blessing on Shem and Japheth. Key Terms & Motifs — Features name-play on Japheth/enlargement (yaft / Yefet) and sets up the Table of Nations in Genesis 10. Prose & Canonical Context — Concludes the post-flood narrative in Genesis 9:18–29 (Sefaria; BibleHub), linking the sons of Noah to the Table of Nations in Genesis 10."
+    studyNote: "Overview & Literary Form — A brief poetic curse and blessing spoken by Noah after the flood narrative, pairing Canaan's subjugation with blessing on Shem and Japheth. Key Terms & Motifs — Features name-play on Japheth/enlargement (yaft / Yefet) and sets up the Table of Nations in Genesis 10. Prose & Canonical Context — Concludes the post-flood narrative in Genesis 9:18–29, linking the sons of Noah to the Table of Nations in Genesis 10."
   },
   {
     key: "Genesis 11:1-9",
@@ -203,7 +203,7 @@ window.registerPoeticPassages("cat-torah-history", [
         note: "Forms a canonical counterpart in which diverse languages understand a single message rather than scattering in confusion."
       }
     ],
-    studyNote: "Overview & Literary Form — A tightly wrought primeval narrative rich in poetic assonance, chiasm, and paronomasia centered on speech, brick-building, and scattering. Key Terms & Motifs — Contrasts 'one lip/language' (safah 'akhat) and human ambition to make a 'name' (shem) with scattered speech and Babel/confusion. Prose & Canonical Context — Wraps up the Primeval History in Genesis 11:1–9 (Sefaria; BibleHub) right before Abram's genealogy (Gen 11:10–32) and the call to leave one's land and kindred (Gen 12:1–3)."
+    studyNote: "Overview & Literary Form — A tightly wrought primeval narrative rich in poetic assonance, chiasm, and paronomasia centered on speech, brick-building, and scattering. Key Terms & Motifs — Contrasts 'one lip/language' (safah 'akhat) and human ambition to make a 'name' (shem) with scattered speech and Babel/confusion. Prose & Canonical Context — Wraps up the Primeval History in Genesis 11:1–9 right before Abram's genealogy (Gen 11:10–32) and the call to leave one's land and kindred (Gen 12:1–3)."
   },
   {
     key: "Genesis 16:11-12",
@@ -259,7 +259,7 @@ window.registerPoeticPassages("cat-torah-history", [
         note: "Answers Hagar's flight from Sarai's harshness and the angel's call to return and submit."
       }
     ],
-    studyNote: "Overview & Literary Form — A compact poetic annunciation spoken by the angel of the LORD to Hagar in the wilderness, structured chiastically around Ishmael's name and desert character. Key Terms & Motifs — Connects Yishma'e'l ('God hears') with Hagar's affliction ('ony) and pictures a free, untamed desert existence (pere' 'adam). Prose & Canonical Context — Forms the poetic core of Hagar's wilderness encounter (Genesis 16:1–16 on Sefaria; BibleHub), immediately followed by Hagar naming God El-roi in Genesis 16:13."
+    studyNote: "Overview & Literary Form — A compact poetic annunciation spoken by the angel of the LORD to Hagar in the wilderness, structured chiastically around Ishmael's name and desert character. Key Terms & Motifs — Connects Yishma'e'l ('God hears') with Hagar's affliction ('ony) and pictures a free, untamed desert existence (pere' 'adam). Prose & Canonical Context — Forms the poetic core of Hagar's wilderness encounter (Genesis 16:1–16), immediately followed by Hagar naming God El-roi in Genesis 16:13."
   },
   {
     key: "Genesis 25:23",
@@ -319,7 +319,7 @@ window.registerPoeticPassages("cat-torah-history", [
         note: "Cites the Rebekah birth oracle in arguing that election precedes deeds."
       }
     ],
-    studyNote: "Overview & Literary Form — A crisp chiastic birth oracle given to Rebekah while twins struggle within her womb, framing the rivalry of Jacob and Esau. Key Terms & Motifs — Pairs 'two nations' and 'two peoples' and announces an inversion of seniority ('the elder shall serve the younger'). Prose & Canonical Context — Stands at the pivot of the Jacob–Esau birth narrative (Genesis 25:19–34 on Sefaria; BibleHub), preceding the birthright trade in Genesis 25:29–34."
+    studyNote: "Overview & Literary Form — A crisp chiastic birth oracle given to Rebekah while twins struggle within her womb, framing the rivalry of Jacob and Esau. Key Terms & Motifs — Pairs 'two nations' and 'two peoples' and announces an inversion of seniority ('the elder shall serve the younger'). Prose & Canonical Context — Stands at the pivot of the Jacob–Esau birth narrative (Genesis 25:19–34), preceding the birthright trade in Genesis 25:29–34."
   },
   {
     key: "Genesis 49:2-27",
@@ -359,7 +359,7 @@ window.registerPoeticPassages("cat-torah-history", [
         note: "Draws on Jacob's lion-and-scepter imagery for Judah (Gen 49:9–10) in apocalyptic acclamation."
       }
     ],
-    studyNote: "Overview & Literary Form — A poetic cycle of deathbed sayings spoken by Jacob to his twelve sons, blending rebuke, blessing, tribal wordplay, and animal/plant imagery. Key Terms & Motifs — Highlights Judah's lion/scepter imagery and Joseph's fruitful strength across the emerging tribes of Israel. Prose & Canonical Context — Delivered at Jacob's deathbed (Genesis 49:1–33 on Sefaria; BibleHub), framing the transition from patriarchal family stories to the twelve tribes of Israel."
+    studyNote: "Overview & Literary Form — A poetic cycle of deathbed sayings spoken by Jacob to his twelve sons, blending rebuke, blessing, tribal wordplay, and animal/plant imagery. Key Terms & Motifs — Highlights Judah's lion/scepter imagery and Joseph's fruitful strength across the emerging tribes of Israel. Prose & Canonical Context — Delivered at Jacob's deathbed (Genesis 49:1–33), framing the transition from patriarchal family stories to the twelve tribes of Israel."
   },
   {
     key: "Exodus 15:1-18",
@@ -399,7 +399,7 @@ window.registerPoeticPassages("cat-torah-history", [
         note: "Links the song of Moses with triumph and awe before God's righteous works."
       }
     ],
-    studyNote: "Overview & Literary Form — A triumphant victory hymn celebrating deliverance at the sea, moving from horse and rider cast into the sea to God's sanctuary and reign. Key Terms & Motifs — Celebrates YHWH as warrior and sanctuary-builder, echoed immediately in Miriam's antiphonal refrain (vv. 20–21). Prose & Canonical Context — Follows the sea crossing (Exodus 14 on Sefaria; BibleHub) and transitions into the wilderness journey toward Marah and Elim (Exod 15:22–27)."
+    studyNote: "Overview & Literary Form — A triumphant victory hymn celebrating deliverance at the sea, moving from horse and rider cast into the sea to God's sanctuary and reign. Key Terms & Motifs — Celebrates YHWH as warrior and sanctuary-builder, echoed immediately in Miriam's antiphonal refrain (vv. 20–21). Prose & Canonical Context — Follows the sea crossing (Exodus 14) and transitions into the wilderness journey toward Marah and Elim (Exod 15:22–27)."
   },
   {
     key: "Numbers 6:24-26",
@@ -435,7 +435,7 @@ window.registerPoeticPassages("cat-torah-history", [
         note: "Weaves the priestly benediction's phrasing into a communal psalm asking that God's way be known on earth."
       }
     ],
-    studyNote: "Overview & Literary Form — A three-line liturgical blessing spoken by the priests over Israel, built on a classic staircase expansion of 3, 5, and 7 words. Key Terms & Motifs — Centers on blessing, guarding/keeping (shamar), shining face/grace, and shalom ('wholeness/peace'). Prose & Canonical Context — Concludes the Nazirite laws in Numbers 6:22–27 (Sefaria; BibleHub), establishing the liturgical blessing spoken over the assembly."
+    studyNote: "Overview & Literary Form — A three-line liturgical blessing spoken by the priests over Israel, built on a classic staircase expansion of 3, 5, and 7 words. Key Terms & Motifs — Centers on blessing, guarding/keeping (shamar), shining face/grace, and shalom ('wholeness/peace'). Prose & Canonical Context — Concludes the Nazirite laws in Numbers 6:22–27, establishing the liturgical blessing spoken over the assembly."
   },
   {
     key: "Numbers 21:17-18",
@@ -472,7 +472,7 @@ window.registerPoeticPassages("cat-torah-history", [
         note: "Contrasts earlier wilderness water-strife at Massah and Meribah with communal song at a dug well."
       }
     ],
-    studyNote: "Overview & Literary Form — A short, rhythmic desert well-chant preserving communal celebration as water springs forth in the wilderness. Key Terms & Motifs — Opens with 'Spring up, O well; sing to it' and links leaders/staffs with life-sustaining desert water. Prose & Canonical Context — Appears within the wilderness travel notices of Numbers 21:10–20 (Sefaria; BibleHub), preserving an ancient communal work/water chant."
+    studyNote: "Overview & Literary Form — A short, rhythmic desert well-chant preserving communal celebration as water springs forth in the wilderness. Key Terms & Motifs — Opens with 'Spring up, O well; sing to it' and links leaders/staffs with life-sustaining desert water. Prose & Canonical Context — Appears within the wilderness travel notices of Numbers 21:10–20, preserving an ancient communal work/water chant."
   },
   {
     key: "Numbers 23:7-10",
@@ -508,7 +508,7 @@ window.registerPoeticPassages("cat-torah-history", [
         note: "Resonates with the foundational patriarchal promise regarding blessing and cursing Israel."
       }
     ],
-    studyNote: "Overview & Literary Form — The opening poetic mashal of Balaam's oracle cycle, spoken from Bamoth-baal in response to Balak's summons to curse Israel. Key Terms & Motifs — Questions how one can curse whom God has not cursed and sets Israel apart among the nations. Prose & Canonical Context — Launches Balaam's poetic oracles (Numbers 23:1–12 on Sefaria; BibleHub), followed immediately by Balak's frustrated reaction in Numbers 23:11–12."
+    studyNote: "Overview & Literary Form — The opening poetic mashal of Balaam's oracle cycle, spoken from Bamoth-baal in response to Balak's summons to curse Israel. Key Terms & Motifs — Questions how one can curse whom God has not cursed and sets Israel apart among the nations. Prose & Canonical Context — Launches Balaam's poetic oracles (Numbers 23:1–12), followed immediately by Balak's frustrated reaction in Numbers 23:11–12."
   },
   {
     key: "Numbers 23:18-24",
@@ -545,7 +545,7 @@ window.registerPoeticPassages("cat-torah-history", [
         note: "Echoes Balaam's second-oracle affirmation that God is not human to lie or change His mind."
       }
     ],
-    studyNote: "Overview & Literary Form — Balaam's second poetic oracle, combining an affirmation of God's unchangeable word with fierce lion and wild-ox imagery. Key Terms & Motifs — Asserts that God does not lie or repent like a human being and portrays Israel's strength and blessing. Prose & Canonical Context — Sits between prose transitions on Pisgah (Numbers 23:13–26 on Sefaria; BibleHub), pairing divine immutability with fierce royal/lion imagery."
+    studyNote: "Overview & Literary Form — Balaam's second poetic oracle, combining an affirmation of God's unchangeable word with fierce lion and wild-ox imagery. Key Terms & Motifs — Asserts that God does not lie or repent like a human being and portrays Israel's strength and blessing. Prose & Canonical Context — Sits between prose transitions on Pisgah (Numbers 23:13–26), pairing divine immutability with fierce royal/lion imagery."
   },
   {
     key: "Numbers 24:3-9",
@@ -582,7 +582,7 @@ window.registerPoeticPassages("cat-torah-history", [
         note: "Shares lion-crouching/rising imagery with Jacob's blessing on Judah."
       }
     ],
-    studyNote: "Overview & Literary Form — Balaam's third poetic oracle, delivered as the Spirit of God comes upon him overlooking Israel's encampment. Key Terms & Motifs — Shifts from warlike strength to lush valleys, river gardens, cedars, and royal exaltation. Prose & Canonical Context — Marks Balaam's Spirit-inspired turn in Numbers 24:1–9 (Sefaria; BibleHub), moving from battle-fierceness to lush river-garden prosperity."
+    studyNote: "Overview & Literary Form — Balaam's third poetic oracle, delivered as the Spirit of God comes upon him overlooking Israel's encampment. Key Terms & Motifs — Shifts from warlike strength to lush valleys, river gardens, cedars, and royal exaltation. Prose & Canonical Context — Marks Balaam's Spirit-inspired turn in Numbers 24:1–9, moving from battle-fierceness to lush river-garden prosperity."
   },
   {
     key: "Numbers 24:15-24",
@@ -618,7 +618,7 @@ window.registerPoeticPassages("cat-torah-history", [
         note: "Resonates with eastern star-and-king motifs in later reception of the star-from-Jacob oracle."
       }
     ],
-    studyNote: "Overview & Literary Form — The culminating poetic oracle of the Balaam cycle, looking ahead to 'the latter days' and surrounding nations. Key Terms & Motifs — Pairs 'a star shall come out of Jacob' and 'a scepter shall rise out of Israel' with oracles concerning Edom, Amalek, and ships from Kittim. Prose & Canonical Context — Concludes Balaam's oracle cycle (Numbers 24:15–25 on Sefaria; BibleHub) before Balaam departs in Numbers 24:25."
+    studyNote: "Overview & Literary Form — The culminating poetic oracle of the Balaam cycle, looking ahead to 'the latter days' and surrounding nations. Key Terms & Motifs — Pairs 'a star shall come out of Jacob' and 'a scepter shall rise out of Israel' with oracles concerning Edom, Amalek, and ships from Kittim. Prose & Canonical Context — Concludes Balaam's oracle cycle (Numbers 24:15–25) before Balaam departs in Numbers 24:25."
   },
   {
     key: "Deuteronomy 32:1-43",
@@ -658,7 +658,7 @@ window.registerPoeticPassages("cat-torah-history", [
         note: "Quotes Deuteronomy 32:21 on provoking to jealousy by what is not a nation."
       }
     ],
-    studyNote: "Overview & Literary Form — A sweeping covenantal song taught by Moses to stand as a witness, weaving historical memory, lawsuit indictment, and final restoration. Key Terms & Motifs — Contrasts God as faithful Rock (Tzur) with fickleness, and ends with atonement/cleansing for God's people and land. Prose & Canonical Context — Anchored between Moses's song-commissioning (Deut 31:16–30 on Sefaria; BibleHub) and the final blessing/death of Moses (Deut 33–34)."
+    studyNote: "Overview & Literary Form — A sweeping covenantal song taught by Moses to stand as a witness, weaving historical memory, lawsuit indictment, and final restoration. Key Terms & Motifs — Contrasts God as faithful Rock (Tzur) with fickleness, and ends with atonement/cleansing for God's people and land. Prose & Canonical Context — Anchored between Moses's song-commissioning (Deut 31:16–30) and the final blessing/death of Moses (Deut 33–34)."
   },
   {
     key: "Judges 5:2-31",
@@ -694,7 +694,7 @@ window.registerPoeticPassages("cat-torah-history", [
         note: "Transitions back into the standard Judges refrain that the land had rest for forty years."
       }
     ],
-    studyNote: "Overview & Literary Form — An archaic triumph poem celebrating deliverance from Sisera, pairing cosmic storm imagery with vivid human vignettes. Key Terms & Motifs — Highlights voluntary leadership, tribal response, Jael's decisive act, and Sisera's mother waiting at the window. Prose & Canonical Context — Pairs poetically with the prose battle account in Judges 4 (Sefaria; BibleHub), offering distinct details on tribal participation and scene framing."
+    studyNote: "Overview & Literary Form — An archaic triumph poem celebrating deliverance from Sisera, pairing cosmic storm imagery with vivid human vignettes. Key Terms & Motifs — Highlights voluntary leadership, tribal response, Jael's decisive act, and Sisera's mother waiting at the window. Prose & Canonical Context — Pairs poetically with the prose battle account in Judges 4, offering distinct details on tribal participation and scene framing."
   },
   {
     key: "1 Samuel 2:1-10",
@@ -738,7 +738,7 @@ window.registerPoeticPassages("cat-torah-history", [
         note: "Immediate prose return to Elkanah's household while young Samuel remains at Shiloh."
       }
     ],
-    studyNote: "Overview & Literary Form — Hannah's hymn of praise and reversal following the dedication of Samuel at Shiloh, rich in antithetic couplets. Key Terms & Motifs — Celebrates God lifting the lowly and reversing strength, plenty, and barrenness, culminating in exaltation of the anointed king. Prose & Canonical Context — Follows Hannah's prayer and Samuel's weaning in 1 Samuel 1 (Sefaria; BibleHub), setting the reversal and anointed-king themes of 1–2 Samuel."
+    studyNote: "Overview & Literary Form — Hannah's hymn of praise and reversal following the dedication of Samuel at Shiloh, rich in antithetic couplets. Key Terms & Motifs — Celebrates God lifting the lowly and reversing strength, plenty, and barrenness, culminating in exaltation of the anointed king. Prose & Canonical Context — Follows Hannah's prayer and Samuel's weaning in 1 Samuel 1, setting the reversal and anointed-king themes of 1–2 Samuel."
   },
   {
     key: "2 Samuel 1:19-27",
@@ -788,7 +788,7 @@ window.registerPoeticPassages("cat-torah-history", [
         note: "Laments the battle on Mount Gilboa recounted in 1 Samuel 31."
       }
     ],
-    studyNote: "Overview & Literary Form — David's royal elegy lamenting Saul and Jonathan after Mount Gilboa, structured chiastically around their shared bond. Key Terms & Motifs — Uses the elegiac 'How ('eikh) the mighty have fallen' refrain and mourns Jonathan with intimate personal grief. Prose & Canonical Context — Placed right after the report of Saul and Jonathan's deaths (2 Sam 1:1–18 on Sefaria; BibleHub), marking David's royal grief before his move to Hebron (2 Sam 2:1–4)."
+    studyNote: "Overview & Literary Form — David's royal elegy lamenting Saul and Jonathan after Mount Gilboa, structured chiastically around their shared bond. Key Terms & Motifs — Uses the elegiac 'How ('eikh) the mighty have fallen' refrain and mourns Jonathan with intimate personal grief. Prose & Canonical Context — Placed right after the report of Saul and Jonathan's deaths (2 Sam 1:1–18), marking David's royal grief before his move to Hebron (2 Sam 2:1–4)."
   },
   {
     key: "2 Samuel 22:2-51",
@@ -832,6 +832,6 @@ window.registerPoeticPassages("cat-torah-history", [
         note: "Pairs with 'the last words of David' near the close of 2 Samuel."
       }
     ],
-    studyNote: "Overview & Literary Form — A grand royal thanksgiving poem (parallel to Psalm 18) uniting intimate refuge metaphors with dramatic storm-theophany. Key Terms & Motifs — Stacks rock/fortress deliverance titles, depicts God rescuing from deep waters and enemies, and closes with khesed to David's line. Prose & Canonical Context — Located in the concluding appendix of 2 Samuel (2 Samuel 22 on Sefaria; BibleHub), offering a grand royal retrospective alongside its twin in Psalm 18."
+    studyNote: "Overview & Literary Form — A grand royal thanksgiving poem (parallel to Psalm 18) uniting intimate refuge metaphors with dramatic storm-theophany. Key Terms & Motifs — Stacks rock/fortress deliverance titles, depicts God rescuing from deep waters and enemies, and closes with khesed to David's line. Prose & Canonical Context — Located in the concluding appendix of 2 Samuel, offering a grand royal retrospective alongside its twin in Psalm 18."
   }
 ]);

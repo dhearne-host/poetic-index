@@ -20,3 +20,9 @@
 ## v1.18.0 (outside links)
 * Removed the Sefaria and BibleHub LXX links (JPS and the LXX are read in the app). Interlinear, Bible Gateway and other source links are unchanged.
 * Study notes still mention Sefaria / BibleHub in their wording.
+
+## v1.19.0
+* Passages with Read Verse show only the Interlinear link; the verse pop-out has no outside links.
+* Interlinear uses the first chapter of cross-chapter and verse-list references.
+* Psalm 1 moved to Psalms. Desktop table columns are fixed width.
+* Study notes: the three standard headings render as separate blocks; Sefaria / BibleHub / Bible Gateway wording and `data/*.js` file names removed.

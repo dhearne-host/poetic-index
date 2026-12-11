@@ -1,59 +1,6 @@
-/* Wisdom & Lamentations — 11 passages.
+/* Wisdom & Lamentations — 10 passages.
    One record per passage (see README-data.md for the schema). */
 window.registerPoeticPassages("cat-wisdom-lamentations", [
-  {
-    key: "Psalm 1:1-6",
-    title: "The Two Ways",
-    corpus: "hb",
-    verseNotes: {
-      dir: "rtl",
-      script: "אַשְׁרֵי הָאִישׁ אֲשֶׁר לֹא הָלַךְ בַּעֲצַת רְשָׁעִים",
-      translit: "'Ashrei ha-'ish 'asher lo halakh ba'atzat rsha'im",
-      meter: "Wisdom gate-psalm contrasting rooted tree imagery with wind-driven chaff and a chiastic two-ways frame."
-    },
-    poetics: {
-      title: "The Two Ways — Psalm 1:1–6",
-      tags: [
-        "chiasm",
-        "antithesis",
-        "metaphor"
-      ],
-      devices: [
-        "<strong>Gradation of Posture:</strong> <em>Halakh</em> ('walk'), <em>'amad</em> ('stand'), and <em>yashav</em> ('sit') trace deepening alignment.",
-        "<strong>Sharp Pivot (<em>Lo-khen</em>):</strong> 'Not so the wicked!' breaks abruptly from fertile tree imagery to chaff."
-      ],
-      translationLoss: "<em>'Ashrei</em> expresses deep flourishing/well-being rather than fleeting mood, and <em>lo-khen</em> acts as a sharp structural hinge."
-    },
-    chiasm: {
-      title: "Chiastic Two-Ways Frame — Psalm 1:1–6",
-      pivot: "<strong>Center &amp; Pivot (C):</strong> The well-watered tree ('like a tree planted by streams of water') stands at the center, embodying stable covenant vitality between Torah meditation and eschatological fate.",
-      symmetry: "<strong>Structural Symmetry &amp; Echoes:</strong> A/A' contrasts 'way of the wicked' (<em>derekh rsha'im</em>) and 'way of the righteous' (<em>derekh tzaddiqim</em>); B/B' opposes delight/meditation in Torah with wind-driven chaff and judgment.",
-      lines: [
-        "<strong>A:</strong> Blessed ('ashrei) is the one who walks not in the counsel of the wicked (v. 1)",
-        "<strong>B:</strong> Delight is in the law of the LORD, meditating (<em>yehgeh</em>) day and night (v. 2)",
-        "<strong>C (Pivot):</strong> Like a tree planted by streams of water, yielding fruit in season and leaf never withering (v. 3)",
-        "<strong>B':</strong> Not so the wicked—like chaff driven away by the wind; not standing in judgment (vv. 4–5)",
-        "<strong>A':</strong> The LORD knows/watches over the way of the righteous, but the way of the wicked will perish (v. 6)"
-      ]
-    },
-    parallels: [
-      {
-        ref: "Psalm 119:1-16",
-        note: "Expands the delight-in-Torah theme of Psalm 1 into an extended wisdom meditation."
-      },
-      {
-        ref: "Jeremiah 17:5-8",
-        note: "Close poetic parallel contrasting a desert bush with a tree planted by water whose leaves stay green in drought."
-      }
-    ],
-    allusions: [
-      {
-        ref: "Joshua 1:8",
-        note: "Echoes Joshua's commissioning charge to meditate on Torah day and night for prosperous/wise conduct."
-      }
-    ],
-    studyNote: "Overview & Literary Form — A six-verse wisdom gate-psalm introducing the Psalter through contrasting paths of flourishing and ruin. Key Terms & Motifs — Contrasts Torah delight and a tree planted by water with chaff driven by the wind and the way of the wicked. Prose & Canonical Context — Opens the Psalter (Psalm 1 on Sefaria; BibleHub) and echoes Torah-meditation language found in narrative commissioning texts like Joshua 1:8."
-  },
   {
     key: "Proverbs 1:20-33",
     title: "Wisdom Cries Out in the Streets",
@@ -93,7 +40,7 @@ window.registerPoeticPassages("cat-wisdom-lamentations", [
         note: "Enacts the opening motto of Proverbs by contrasting those who choose knowledge/fear of YHWH with those who spurn reproof."
       }
     ],
-    studyNote: "Overview & Literary Form — Personified Wisdom's first extended speech in Proverbs, delivered publicly in streets and city gates to the simple, scoffers, and fools. Key Terms & Motifs — Contrasts heeding counsel and dwelling securely with ignoring reproof and reaping the fruit of one's own ways. Prose & Canonical Context — Launches personified Wisdom's public address (Proverbs 1:20–33 on Sefaria; BibleHub) right after the book's prologue and motto (Prov 1:1–7)."
+    studyNote: "Overview & Literary Form — Personified Wisdom's first extended speech in Proverbs, delivered publicly in streets and city gates to the simple, scoffers, and fools. Key Terms & Motifs — Contrasts heeding counsel and dwelling securely with ignoring reproof and reaping the fruit of one's own ways. Prose & Canonical Context — Launches personified Wisdom's public address right after the book's prologue and motto (Prov 1:1–7)."
   },
   {
     key: "Proverbs 8:1-36",
@@ -153,7 +100,7 @@ window.registerPoeticPassages("cat-wisdom-lamentations", [
         note: "Echoes primordial waters, deeps, and foundations as Wisdom speaks of her presence before creation's works."
       }
     ],
-    studyNote: "Overview & Literary Form — Personified Wisdom's self-presentation and creation hymn, joining upright speech and precious value with primeval origins before creation. Key Terms & Motifs — Highlights Wisdom's presence before earth's depths/mountains and promises life and favor to those who find her. Prose & Canonical Context — Pairs with creation motifs (Proverbs 8:22–31 on Sefaria; BibleHub) and Job 28:12–28 in exploring wisdom's cosmic stature."
+    studyNote: "Overview & Literary Form — Personified Wisdom's self-presentation and creation hymn, joining upright speech and precious value with primeval origins before creation. Key Terms & Motifs — Highlights Wisdom's presence before earth's depths/mountains and promises life and favor to those who find her. Prose & Canonical Context — Pairs with creation motifs (Proverbs 8:22–31) and Job 28:12–28 in exploring wisdom's cosmic stature."
   },
   {
     key: "Proverbs 31:10-31",
@@ -192,7 +139,7 @@ window.registerPoeticPassages("cat-wisdom-lamentations", [
         note: "Follows King Lemuel's charge to speak out for the voiceless and administer justice."
       }
     ],
-    studyNote: "Overview & Literary Form — A 22-verse alphabetic acrostic closing the book of Proverbs with a vivid portrait of household, economic, and compassionate capability. Key Terms & Motifs — Centers on the 'eshet chayil ('woman of worth/valor'), highlighting industry, generosity to the poor, wise speech, and fear of the LORD. Prose & Canonical Context — Closes the book of Proverbs (Proverbs 31:10–31 on Sefaria; BibleHub) and shares the 'eshet chayil title found in narrative prose in Ruth 3:11."
+    studyNote: "Overview & Literary Form — A 22-verse alphabetic acrostic closing the book of Proverbs with a vivid portrait of household, economic, and compassionate capability. Key Terms & Motifs — Centers on the 'eshet chayil ('woman of worth/valor'), highlighting industry, generosity to the poor, wise speech, and fear of the LORD. Prose & Canonical Context — Closes the book of Proverbs and shares the 'eshet chayil title found in narrative prose in Ruth 3:11."
   },
   {
     key: "Song of Songs 8:6-7",
@@ -245,7 +192,7 @@ window.registerPoeticPassages("cat-wisdom-lamentations", [
         note: "Resonates with Genesis 2's language of clinging/cleaving in committed attachment."
       }
     ],
-    studyNote: "Overview & Literary Form — A concentrated two-verse lyrical climax celebrating the enduring intensity of love against mortality, Sheol, waters, and wealth. Key Terms & Motifs — Uses seal imagery on heart and arm, compares love's strength to death and Sheol, and declares love unquenchable by many waters. Prose & Canonical Context — Forms the lyrical climax of Song of Songs (Song 8:6–7 on Sefaria; BibleHub), elevating love's seal and flame above death and wealth."
+    studyNote: "Overview & Literary Form — A concentrated two-verse lyrical climax celebrating the enduring intensity of love against mortality, Sheol, waters, and wealth. Key Terms & Motifs — Uses seal imagery on heart and arm, compares love's strength to death and Sheol, and declares love unquenchable by many waters. Prose & Canonical Context — Forms the lyrical climax of Song of Songs, elevating love's seal and flame above death and wealth."
   },
   {
     key: "Job 3:1-26",
@@ -285,7 +232,7 @@ window.registerPoeticPassages("cat-wisdom-lamentations", [
         note: "Recalls 'mother's womb' from Job's earlier trial response as suffering now breaks into full lament."
       }
     ],
-    studyNote: "Overview & Literary Form — Job's first speech breaking seven days of silence, opening the poetic dialogue with a passionate curse on the day of his birth. Key Terms & Motifs — Inverts Genesis 1 light back toward darkness and deep gloom (tzalmavet) and longs for rest where the weary are at peace. Prose & Canonical Context — Follows the prose prologue and seven days of silence (Job 1–2 on Sefaria; BibleHub), opening the poetic dialogue with a stark inversion of creation light."
+    studyNote: "Overview & Literary Form — Job's first speech breaking seven days of silence, opening the poetic dialogue with a passionate curse on the day of his birth. Key Terms & Motifs — Inverts Genesis 1 light back toward darkness and deep gloom (tzalmavet) and longs for rest where the weary are at peace. Prose & Canonical Context — Follows the prose prologue and seven days of silence (Job 1–2), opening the poetic dialogue with a stark inversion of creation light."
   },
   {
     key: "Job 38:1-41",
@@ -329,7 +276,7 @@ window.registerPoeticPassages("cat-wisdom-lamentations", [
         note: "Revisits creation's boundaries, darkness/light, and enclosed waters through sweeping rhetorical questions."
       }
     ],
-    studyNote: "Overview & Literary Form — God's opening whirlwind speech answering Job through a sweeping sequence of rhetorical questions on creation's foundations and wonders. Key Terms & Motifs — Questions Job about laying earth's foundations, enclosing the sea, dawn, light/darkness, and cosmic weather and stars. Prose & Canonical Context — Launches God's response out of the whirlwind (Job 38:1–41 on Sefaria; BibleHub), echoing creation themes from Genesis 1."
+    studyNote: "Overview & Literary Form — God's opening whirlwind speech answering Job through a sweeping sequence of rhetorical questions on creation's foundations and wonders. Key Terms & Motifs — Questions Job about laying earth's foundations, enclosing the sea, dawn, light/darkness, and cosmic weather and stars. Prose & Canonical Context — Launches God's response out of the whirlwind, echoing creation themes from Genesis 1."
   },
   {
     key: "Ecclesiastes 3:1-8",
@@ -370,7 +317,7 @@ window.registerPoeticPassages("cat-wisdom-lamentations", [
         note: "Resonates with post-flood rhythms of recurring times and seasons under heaven."
       }
     ],
-    studyNote: "Overview & Literary Form — A structured poem of fourteen paired opposites ('times/seasons') surveying recurring rhythms of human existence under heaven. Key Terms & Motifs — Uses polar pairs (birth/death, planting/uprooting, war/peace) to depict comprehensive rhythms of time ('et). Prose & Canonical Context — Followed directly by Qoheleth's prose meditation in Ecclesiastes 3:9–15 (Sefaria; BibleHub), echoing broader creation rhythms like Genesis 8:22."
+    studyNote: "Overview & Literary Form — A structured poem of fourteen paired opposites ('times/seasons') surveying recurring rhythms of human existence under heaven. Key Terms & Motifs — Uses polar pairs (birth/death, planting/uprooting, war/peace) to depict comprehensive rhythms of time ('et). Prose & Canonical Context — Followed directly by Qoheleth's prose meditation in Ecclesiastes 3:9–15, echoing broader creation rhythms like Genesis 8:22."
   },
   {
     key: "Ecclesiastes 12:1-7",
@@ -410,7 +357,7 @@ window.registerPoeticPassages("cat-wisdom-lamentations", [
         note: "Reverses the forming of humanity from dust of the ground and breath of life as dust returns to earth and breath/spirit to God."
       }
     ],
-    studyNote: "Overview & Literary Form — Qoheleth's closing poetic movement urging remembrance of one's Creator in youth through evocative imagery of aging and mortal return. Key Terms & Motifs — Weaves darkening light, fading senses, and snapped cord/bowl images toward dust returning to earth and breath/spirit to God. Prose & Canonical Context — Brings Qoheleth's metaphors of aging and mortality (Ecclesiastes 12:1–7 on Sefaria; BibleHub) to the threshold of the book's epilogue (Eccles 12:8–14)."
+    studyNote: "Overview & Literary Form — Qoheleth's closing poetic movement urging remembrance of one's Creator in youth through evocative imagery of aging and mortal return. Key Terms & Motifs — Weaves darkening light, fading senses, and snapped cord/bowl images toward dust returning to earth and breath/spirit to God. Prose & Canonical Context — Brings Qoheleth's metaphors of aging and mortality to the threshold of the book's epilogue (Eccles 12:8–14)."
   },
   {
     key: "Lamentations 1:1-22",
@@ -587,7 +534,7 @@ window.registerPoeticPassages("cat-wisdom-lamentations", [
     "note": "Fear of the Lord as the beginning and foundation of wisdom."
    }
   ],
-  "studyNote": "Overview &amp; Literary Form — Adds a distinctive refrain-driven wisdom poem in data/03-wisdom-lamentations.js contrasting human earth-digging with divine wisdom. Key Terms &amp; Motifs — Centers on 'khokhmah' (wisdom), 'binah' (understanding), 'yir'at 'Adonai' (fear of the Lord), and 'sur mera'' (turning from evil). Prose &amp; Canonical Context — Serves as a sapiential interlude between the dialogue cycles and Job's final oath of innocence."
+  "studyNote": "Overview &amp; Literary Form — A distinctive refrain-driven wisdom poem contrasting human earth-digging with divine wisdom. Key Terms &amp; Motifs — Centers on 'khokhmah' (wisdom), 'binah' (understanding), 'yir'at 'Adonai' (fear of the Lord), and 'sur mera'' (turning from evil). Prose &amp; Canonical Context — Serves as a sapiential interlude between the dialogue cycles and Job's final oath of innocence."
  },
  {
   "key": "Lamentations 5:1-22",
@@ -630,6 +577,6 @@ window.registerPoeticPassages("cat-wisdom-lamentations", [
     "note": "Returning/turning ('hashivenu... v'nashuvah') and the fall of Jerusalem."
    }
   ],
-  "studyNote": "Overview &amp; Literary Form — Completes the Lamentations arc in data/03-wisdom-lamentations.js by adding the scroll's closing communal prayer. Key Terms &amp; Motifs — Highlights 'Z'khor' (Remember), 'kherpatenu' (our reproach), and 'hashivenu... v'nashuvah' (restore us... and let us return). Prose &amp; Canonical Context — Concludes the Book of Lamentations with an open-ended liturgical plea for renewal."
+  "studyNote": "Overview &amp; Literary Form — Completes the Lamentations arc with the scroll's closing communal prayer. Key Terms &amp; Motifs — Highlights 'Z'khor' (Remember), 'kherpatenu' (our reproach), and 'hashivenu... v'nashuvah' (restore us... and let us return). Prose &amp; Canonical Context — Concludes the Book of Lamentations with an open-ended liturgical plea for renewal."
  }
 ]);

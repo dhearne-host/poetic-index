@@ -59,7 +59,8 @@ tools/build_acts_text.py           regenerates bible-acts.js from tools/source/a
 ```
 
 Optional link overrides (otherwise generated from the key): `primaryLabel`,
-`primaryUrl`, `interlinearUrl`, or a full `links: [{label, url}]`.
+`primaryUrl`, `interlinearUrl`, or a full `links: [{label, url}]`. A passage whose
+key the verse reader can parse shows only the Interlinear link (first chapter of the range).
 
 To add a passage, paste a record into the file for its category. To add a
 category, add it to `data/categories.js`, create a data file that starts with
@@ -119,8 +120,7 @@ between; other sources are chosen automatically from the book:
 | Nuhra | `bible-odes.js` | The Odes of Solomon, odes 1–42 |
 | James | `bible-acts.js` | The Acts of John, chapters 18–115 |
 
-For the LDS books the pop-out also offers a **ChurchofJesusChrist.org** link
-(built from the `lds` path in `js/books.js`) instead of Bible Gateway.
+The pop-out has no outside links.
 Abbreviations like `1 Ne`, `Hel`, `JS-H`, `A of F`, `D&C` and `DC` are all recognised.
 
 Each file is a flat object: `"Book Chapter:Verse": "text"`. Verse 0 means a
@@ -166,7 +166,7 @@ The translator's notes appear as chapter notes (long ones fold away). The eight 
 (numbered with Roman numerals) are not included.
 
 A source can mark its numbers as paragraphs with `paragraphs: true`, show a legend with `note: "…"`, and
-add an outside link with `link: { url, label }` in `BIBLE_SOURCES` (`js/bible-popout.js`).
+
 
 **JPS (1917)** is a third choice in the KJV/BSB switch for Hebrew Bible books. A source can be limited to one
 testament with `testament: "ot"` in `BIBLE_SOURCES` (`js/bible-popout.js`): for any other book the pop-out

@@ -56,7 +56,7 @@ window.registerPoeticPassages("cat-prophets", [
         note: "Introduces the opening vision concerning Judah and Jerusalem in Isaiah 2."
       }
     ],
-    studyNote: "Overview & Literary Form — A prophetic oracle of pilgrimage to Zion, divine instruction among nations, and disarmament into agricultural tools. Key Terms & Motifs — Pairs exaltation of the LORD's mountain and nations seeking instruction with beating swords into plowshares and spears into pruning hooks. Prose & Canonical Context — Introduced by the vision superscription in Isaiah 2:1 (Sefaria; BibleHub) and paralleled in Micah 4:1–3."
+    studyNote: "Overview & Literary Form — A prophetic oracle of pilgrimage to Zion, divine instruction among nations, and disarmament into agricultural tools. Key Terms & Motifs — Pairs exaltation of the LORD's mountain and nations seeking instruction with beating swords into plowshares and spears into pruning hooks. Prose & Canonical Context — Introduced by the vision superscription in Isaiah 2:1 and paralleled in Micah 4:1–3."
   },
   {
     key: "Isaiah 14:4-21",
@@ -96,7 +96,7 @@ window.registerPoeticPassages("cat-prophets", [
         note: "Preceding prose oracle setting up Israel's restoration and reversal over former taskmasters."
       }
     ],
-    studyNote: "Overview & Literary Form — A prophetic taunt-song (mashal) mocking an arrogant ruler's fall from lofty pretensions down to Sheol and the pit. Key Terms & Motifs — Contrasts boasts of ascending to the stars with underworld mockery and an unburied fall from royal splendor. Prose & Canonical Context — Follows the restoration oracle in Isaiah 14:1–3 (Sefaria; BibleHub), pairing satiric taunt with royal downfall."
+    studyNote: "Overview & Literary Form — A prophetic taunt-song (mashal) mocking an arrogant ruler's fall from lofty pretensions down to Sheol and the pit. Key Terms & Motifs — Contrasts boasts of ascending to the stars with underworld mockery and an unburied fall from royal splendor. Prose & Canonical Context — Follows the restoration oracle in Isaiah 14:1–3, pairing satiric taunt with royal downfall."
   },
   {
     key: "Jeremiah 31:15-22",
@@ -140,7 +140,7 @@ window.registerPoeticPassages("cat-prophets", [
         note: "Draws on the ancestral prose account of Rachel's death and burial monument."
       }
     ],
-    studyNote: "Overview & Literary Form — A poignant poetic exchange answering Rachel's weeping at Ramah with promises of return for Ephraim and tender parental compassion. Key Terms & Motifs — Moves from maternal grief and wandering to returning children, set-up waymarks, and God's yearning compassion. Prose & Canonical Context — Nestled inside the Book of Consolation (Jeremiah 31 on Sefaria; BibleHub), echoing ancestral memory (Gen 35:16–20) and quoted in Matthew 2:17–18."
+    studyNote: "Overview & Literary Form — A poignant poetic exchange answering Rachel's weeping at Ramah with promises of return for Ephraim and tender parental compassion. Key Terms & Motifs — Moves from maternal grief and wandering to returning children, set-up waymarks, and God's yearning compassion. Prose & Canonical Context — Nestled inside the Book of Consolation (Jeremiah 31), echoing ancestral memory (Gen 35:16–20) and quoted in Matthew 2:17–18."
   },
   {
     key: "Hosea 11:1-11",
@@ -184,7 +184,7 @@ window.registerPoeticPassages("cat-prophets", [
         note: "Echoes Moses's commissioning word calling Israel God's firstborn son brought out of Egypt."
       }
     ],
-    studyNote: "Overview & Literary Form — A tender covenantal poem blending exodus remembrance and parent-child imagery with God's inward turning from wrath to compassion. Key Terms & Motifs — Recalls calling Israel out of Egypt, teaching a child to walk, cords of kindness, and a heart stirred with compassion. Prose & Canonical Context — Develops Exodus sonship imagery (Exod 4:22–23 on Sefaria; BibleHub) into tender parental yearning (Hos 11:1–11) and is cited in Matthew 2:15."
+    studyNote: "Overview & Literary Form — A tender covenantal poem blending exodus remembrance and parent-child imagery with God's inward turning from wrath to compassion. Key Terms & Motifs — Recalls calling Israel out of Egypt, teaching a child to walk, cords of kindness, and a heart stirred with compassion. Prose & Canonical Context — Develops Exodus sonship imagery (Exod 4:22–23) into tender parental yearning (Hos 11:1–11) and is cited in Matthew 2:15."
   },
   {
     key: "Amos 5:21-24",
@@ -237,7 +237,7 @@ window.registerPoeticPassages("cat-prophets", [
         note: "Immediate sequel questioning wilderness offerings and warning of exile."
       }
     ],
-    studyNote: "Overview & Literary Form — A stinging prophetic oracle rejecting hollow ritual/assemblies and calling for justice and righteousness to flow without ceasing. Key Terms & Motifs — Contrasts rejected feasts, offerings, and songs with mishpat and tzedaqah rolling down like an ever-flowing stream. Prose & Canonical Context — Stands at the heart of Amos's central indictment (Amos 5:21–27 on Sefaria; BibleHub), aligning closely with Isaiah 1:11–17."
+    studyNote: "Overview & Literary Form — A stinging prophetic oracle rejecting hollow ritual/assemblies and calling for justice and righteousness to flow without ceasing. Key Terms & Motifs — Contrasts rejected feasts, offerings, and songs with mishpat and tzedaqah rolling down like an ever-flowing stream. Prose & Canonical Context — Stands at the heart of Amos's central indictment (Amos 5:21–27), aligning closely with Isaiah 1:11–17."
   },
   {
     key: "Micah 6:1-8",
@@ -289,7 +289,7 @@ window.registerPoeticPassages("cat-prophets", [
         note: "Recalls what happened between Balak and Balaam from Shittim to Gilgal in Micah 6:5."
       }
     ],
-    studyNote: "Overview & Literary Form — A covenant lawsuit (riv) recalling God's faithful acts and answering excessive ritual sacrifices with a concise ethical triad. Key Terms & Motifs — Asks what the LORD requires and answers with doing justice, loving khesed, and walking humbly with God. Prose & Canonical Context — Recalls wilderness/exodus history (Micah 6:1–8 on Sefaria; BibleHub) and echoes Deuteronomic covenant summaries like Deuteronomy 10:12–13."
+    studyNote: "Overview & Literary Form — A covenant lawsuit (riv) recalling God's faithful acts and answering excessive ritual sacrifices with a concise ethical triad. Key Terms & Motifs — Asks what the LORD requires and answers with doing justice, loving khesed, and walking humbly with God. Prose & Canonical Context — Recalls wilderness/exodus history and echoes Deuteronomic covenant summaries like Deuteronomy 10:12–13."
   },
   {
     key: "Jonah 2:2-9",
@@ -342,7 +342,7 @@ window.registerPoeticPassages("cat-prophets", [
         note: "Refers to the sign of Jonah and three days/nights in the belly of the sea monster."
       }
     ],
-    studyNote: "Overview & Literary Form — A psalm of thanksgiving spoken by Jonah from inside the fish, using classic lament-to-praise motifs of watery descent and deliverance. Key Terms & Motifs — Contrasts the belly of Sheol and swirling waters with looking toward God's temple, paying vows, and confessing that salvation belongs to the LORD. Prose & Canonical Context — Embedded inside the prose narrative of Jonah 1:17–2:10 (Sefaria; BibleHub), bridging storm/descent and dry-land restoration."
+    studyNote: "Overview & Literary Form — A psalm of thanksgiving spoken by Jonah from inside the fish, using classic lament-to-praise motifs of watery descent and deliverance. Key Terms & Motifs — Contrasts the belly of Sheol and swirling waters with looking toward God's temple, paying vows, and confessing that salvation belongs to the LORD. Prose & Canonical Context — Embedded inside the prose narrative of Jonah 1:17–2:10, bridging storm/descent and dry-land restoration."
   },
   {
     key: "Joel 2:28-32",
@@ -386,7 +386,7 @@ window.registerPoeticPassages("cat-prophets", [
         note: "Resonates with Moses's wish that all of YHWH's people might prophesy as the spirit rests upon them."
       }
     ],
-    studyNote: "Overview & Literary Form — A prophetic oracle promising a broad outpouring of God's Spirit alongside cosmic signs and deliverance for all who call on the LORD. Key Terms & Motifs — Spans sons and daughters, old and young, and male and female servants, culminating in calling on the name of the LORD. Prose & Canonical Context — Expands Spirit-prophecy hopes (Joel 2:28–32 / 3:1–5 on Sefaria; BibleHub), echoing Numbers 11:29 and quoted in Acts 2:14–21."
+    studyNote: "Overview & Literary Form — A prophetic oracle promising a broad outpouring of God's Spirit alongside cosmic signs and deliverance for all who call on the LORD. Key Terms & Motifs — Spans sons and daughters, old and young, and male and female servants, culminating in calling on the name of the LORD. Prose & Canonical Context — Expands Spirit-prophecy hopes (Joel 2:28–32 / 3:1–5), echoing Numbers 11:29 and quoted in Acts 2:14–21."
   },
   {
     key: "Zechariah 9:9-10",
@@ -430,7 +430,7 @@ window.registerPoeticPassages("cat-prophets", [
         note: "Resonates with royal anointing/procession imagery as Solomon rides the king's mule down to Gihon."
       }
     ],
-    studyNote: "Overview & Literary Form — A royal peace oracle calling Daughter Zion to rejoice at the coming of a righteous, victorious yet humble king riding a donkey. Key Terms & Motifs — Banishes war-chariots and bows, proclaims peace (shalom) to the nations, and envisions universal dominion. Prose & Canonical Context — Announces humble, peaceful kingship (Zechariah 9:9–10 on Sefaria; BibleHub), echoing royal procession motifs (1 Kgs 1:32–40) and quoted in Matthew 21:1–9."
+    studyNote: "Overview & Literary Form — A royal peace oracle calling Daughter Zion to rejoice at the coming of a righteous, victorious yet humble king riding a donkey. Key Terms & Motifs — Banishes war-chariots and bows, proclaims peace (shalom) to the nations, and envisions universal dominion. Prose & Canonical Context — Announces humble, peaceful kingship (Zechariah 9:9–10), echoing royal procession motifs (1 Kgs 1:32–40) and quoted in Matthew 21:1–9."
   },
   {
     key: "Isaiah 5:1-7",
@@ -898,7 +898,7 @@ window.registerPoeticPassages("cat-prophets", [
     "note": "Quoting Isaiah 42:1–4 regarding gentle healing and hope for the nations."
    }
   ],
-  "studyNote": "Overview &amp; Literary Form — Anchors the Servant Song sequence in data/04-prophets.js by pairing cosmic justice for the nations with delicate care for what is bruised or nearly extinguished. Key Terms &amp; Motifs — Centers on 'mishpat' (justice), 'qaneh ratzutz' (bruised reed), 'pishtah khehah' (dim wick), and 'torah' (instruction). Prose &amp; Canonical Context — Inaugurates the four Servant Songs in Deutero-Isaiah."
+  "studyNote": "Overview &amp; Literary Form — Anchors the Servant Song sequence by pairing cosmic justice for the nations with delicate care for what is bruised or nearly extinguished. Key Terms &amp; Motifs — Centers on 'mishpat' (justice), 'qaneh ratzutz' (bruised reed), 'pishtah khehah' (dim wick), and 'torah' (instruction). Prose &amp; Canonical Context — Inaugurates the four Servant Songs in Deutero-Isaiah."
  },
  {
   "key": "Isaiah 50:4-9",
@@ -941,7 +941,7 @@ window.registerPoeticPassages("cat-prophets", [
     "note": "Spitting and blows in passion narratives echoing servant humiliation."
    }
   ],
-  "studyNote": "Overview &amp; Literary Form — Bridges the Servant Songs toward Isaiah 52:13–53:12 in data/04-prophets.js by voicing first-person morning attentiveness and steadfast trust. Key Terms &amp; Motifs — Highlights 'l'shon limmudim' (tongue of disciples), 'khallamish' (flint), and 'matzdiqi' (my vindicator). Prose &amp; Canonical Context — Introduces the theme of physical mistreatment and judicial vindication ahead of Isaiah 53."
+  "studyNote": "Overview &amp; Literary Form — Bridges the Servant Songs toward Isaiah 52:13–53:12 by voicing first-person morning attentiveness and steadfast trust. Key Terms &amp; Motifs — Highlights 'l'shon limmudim' (tongue of disciples), 'khallamish' (flint), and 'matzdiqi' (my vindicator). Prose &amp; Canonical Context — Introduces the theme of physical mistreatment and judicial vindication ahead of Isaiah 53."
  },
  {
   "key": "Isaiah 12:1-6",
@@ -984,7 +984,7 @@ window.registerPoeticPassages("cat-prophets", [
     "note": "Living-water motifs echoing thirst, joyful drawing, and festival celebration."
    }
   ],
-  "studyNote": "Overview &amp; Literary Form — Provides a compact, celebratory hymn of praise and water-drawing imagery within data/04-prophets.js that balances judgment oracles. Key Terms &amp; Motifs — Centers on 'ut'nakhameni' (comfort me), 'ma'aynei ha-y'shu'ah' (wells of salvation), and 'Qadosh Yisra'el' (Holy One of Israel). Prose &amp; Canonical Context — Seals the Book of Immanuel (Isaiah 1–12) with a liturgical doxology."
+  "studyNote": "Overview &amp; Literary Form — Provides a compact, celebratory hymn of praise and water-drawing imagery that balances judgment oracles. Key Terms &amp; Motifs — Centers on 'ut'nakhameni' (comfort me), 'ma'aynei ha-y'shu'ah' (wells of salvation), and 'Qadosh Yisra'el' (Holy One of Israel). Prose &amp; Canonical Context — Seals the Book of Immanuel (Isaiah 1–12) with a liturgical doxology."
  },
  {
   "key": "Jeremiah 20:7-18",
@@ -1027,7 +1027,7 @@ window.registerPoeticPassages("cat-prophets", [
     "note": "Prophetic call and commissioning that now feels like overpowering constraint."
    }
   ],
-  "studyNote": "Overview &amp; Literary Form — Captures the raw emotional whiplash of prophetic lament in data/04-prophets.js, linking wordplay on persuasion and burning inward fire with a birth-day curse. Key Terms &amp; Motifs — Highlights 'pittitani' (enticed/persuaded), 'k'esh bo'eret' (burning fire), 'magor missaviv' (terror on every side), and 'arur ha-yom' (cursed be the day). Prose &amp; Canonical Context — Climaxes Jeremiah's 'Confessions' (Jeremiah 11–20) immediately following his imprisonment in the stocks."
+  "studyNote": "Overview &amp; Literary Form — Captures the raw emotional whiplash of prophetic lament, linking wordplay on persuasion and burning inward fire with a birth-day curse. Key Terms &amp; Motifs — Highlights 'pittitani' (enticed/persuaded), 'k'esh bo'eret' (burning fire), 'magor missaviv' (terror on every side), and 'arur ha-yom' (cursed be the day). Prose &amp; Canonical Context — Climaxes Jeremiah's 'Confessions' (Jeremiah 11–20) immediately following his imprisonment in the stocks."
  },
  {
   "key": "Ezekiel 19:1-14",
@@ -1069,6 +1069,6 @@ window.registerPoeticPassages("cat-prophets", [
     "note": "Historical background of Jehoahaz taken to Egypt and Jehoiachin to Babylon."
    }
   ],
-  "studyNote": "Overview &amp; Literary Form — Adds an explicit prophetic 'qinah' to data/04-prophets.js that pairs animal-predator imagery with vine-and-fire royal tragedy. Key Terms &amp; Motifs — Centers on 'qinah' (funeral dirge), 'k'firim' (young lions), and 'gefen 'al-mayim sh'tulah' (vine planted by water). Prose &amp; Canonical Context — Illustrates how Hebrew prophets adapted funeral lament meter to mourn the collapse of the Davidic monarchy."
+  "studyNote": "Overview &amp; Literary Form — An explicit prophetic 'qinah' that pairs animal-predator imagery with vine-and-fire royal tragedy. Key Terms &amp; Motifs — Centers on 'qinah' (funeral dirge), 'k'firim' (young lions), and 'gefen 'al-mayim sh'tulah' (vine planted by water). Prose &amp; Canonical Context — Illustrates how Hebrew prophets adapted funeral lament meter to mourn the collapse of the Davidic monarchy."
  }
 ]);
