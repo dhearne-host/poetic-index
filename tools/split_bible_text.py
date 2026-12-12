@@ -4,7 +4,7 @@ split_bible_text.py — split the big Bible text files into one small file per b
 
     python3 tools/split_bible_text.py            # run from the app folder
 
-Reads  bible-kjv.js, bible-bsb.js, bible-jps.js, bible-lxx.js  (made by the other tools/build_*.py scripts)
+Reads  bible-kjv.js, bible-bsb.js, bible-jps.js, bible-lxx.js, bible-int.js  (made by the other tools/build_*.py scripts)
 Writes bible/<source>/<Book>.js   one file per book; each adds that book's verses to window.BIBLE_VERSIONS.<source>
        bible/lxx/common.js        the Hebrew->LXX verse map (window.LXX_MAP); loaded together with any LXX book
        bible/manifest.js           window.BIBLE_BOOK_FILES / BIBLE_BOOK_BYTES: which file holds which book
@@ -15,7 +15,7 @@ rebuilding any of the source files.
 """
 import json, os, re, sys
 
-SOURCES = ['kjv', 'bsb', 'jps', 'lxx']
+SOURCES = ['kjv', 'bsb', 'jps', 'lxx', 'int']
 here = os.path.dirname(os.path.abspath(__file__)); root = os.path.dirname(here)
 
 def slug(name):

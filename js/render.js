@@ -495,6 +495,17 @@ function renderTables() {
 
       const resolved = resolveLinks(row);
       resolved.forEach(l => {
+        if (l.action === "interlinear") {                       // opens the verse reader on the interlinear
+          const ib = document.createElement("button");
+          ib.type = "button";
+          ib.className = "verse-pop-btn";
+          ib.textContent = l.label;
+          ib.title = `Read ${l.ref} as an interlinear (original text, transliteration, English)`;
+          ib.dataset.openVerse = l.ref;
+          ib.dataset.openInterlinear = "1";
+          linkBox.appendChild(ib);
+          return;
+        }
         const a = document.createElement("a");
         a.href = l.url;
         a.target = "_blank";

@@ -61,6 +61,8 @@ tools/build_acts_text.py           regenerates bible-acts.js from tools/source/a
 Optional link overrides (otherwise generated from the key): `primaryLabel`,
 `primaryUrl`, `interlinearUrl`, or a full `links: [{label, url}]`. A passage whose
 key the verse reader can parse shows only the Interlinear link (first chapter of the range).
+The interlinear text itself is built from the verses of every entry's own `key` (plus one verse either side): after adding or
+changing entries run `python3 tools/build_interlinear_tables.py` and `python3 tools/split_bible_text.py`.
 
 To add a passage, paste a record into the file for its category. To add a
 category, add it to `data/categories.js`, create a data file that starts with

@@ -189,7 +189,9 @@
     const tags = po && Array.isArray(po.tags) ? po.tags : [];
     if (tags.length) h += `<div class="lbl">Poetic devices</div><div class="tag-strip">${tags.map(t => `<button type="button" class="tag-item" data-tag="${escapeAttr(t)}">#${escapeHtml(tagInfo(t).label)}</button>`).join("")}</div>`;
     const links = resolveLinks(row);
-    if (links.length) h += `<div class="lbl">Original language</div><div class="links">${links.map(l => `<a href="${escapeAttr(l.url)}" target="_blank" rel="noopener noreferrer">${escapeHtml(l.label)} ↗</a>`).join("")}</div>`;
+    if (links.length) h += `<div class="lbl">Original language</div><div class="links">${links.map(l => l.action === "interlinear"
+      ? `<button type="button" data-open-verse="${escapeAttr(l.ref)}" data-open-interlinear="1">${escapeHtml(l.label)}</button>`
+      : `<a href="${escapeAttr(l.url)}" target="_blank" rel="noopener noreferrer">${escapeHtml(l.label)} ↗</a>`).join("")}</div>`;
     return h || `<p class="note">No further notes recorded for this passage. Use <b>Read verse</b> below.</p>`;
   }
 
@@ -285,7 +287,7 @@
     const jump = e.target.closest("[data-jump-ref]");
     if (jump) { window.jumpToPassageKey(jump.getAttribute("data-jump-ref")); return; }
     const verse = e.target.closest("[data-open-verse]");
-    if (verse) { e.preventDefault(); openVersePopout(verse.getAttribute("data-open-verse")); }
+    if (verse) { e.preventDefault(); openVersePopout(verse.getAttribute("data-open-verse"), verse.dataset.openInterlinear ? "int" : undefined); }
   });
   /* swipe left/right on the passage text = next/previous passage */
   (function swipe() {
@@ -362,7 +364,7 @@
     const B = window.BIBLE_BOOK_BYTES && window.BIBLE_BOOK_BYTES[ver];
     return B ? Object.values(B).reduce((a, b) => a + b, 0) : 0;
   }
-  const BIG = ["kjv", "bsb", "jps", "lxx"];
+  const BIG = ["kjv", "bsb", "jps", "lxx", "int"];
   function offlineGroups() {
     const small = Object.keys(BIBLE_SOURCES).filter(v => !BIG.includes(v));
     return BIG.filter(v => BIBLE_SOURCES[v] && perBookCapable(v)).map(v => ({ id: v, label: `${BIBLE_SOURCES[v].label} — ${BIBLE_SOURCES[v].name.split(" — ")[0]}`, urls: sourceUrls(v), bytes: sourceBytes(v) }))
@@ -370,7 +372,7 @@
   }
   async function refreshOffline(msg) {
     const st = $("offlineStatus"), box = $("offlineBox");
-    $("aboutLine").textContent = `Poetic Index v${APP_VERSION} · ${R.passages.length} passages · Bible text: KJV, BSB, JPS 1917, LXX (Brenton, eBible.org) and others, all public domain or as credited in the desktop edition.`;
+    $("aboutLine").textContent = `Poetic Index v${APP_VERSION} · ${R.passages.length} passages · Bible text: KJV, BSB, BSB interlinear, JPS 1917, LXX (Brenton, eBible.org) and others, all public domain or as credited in the desktop edition.`;
     if (!swOk) { st.textContent = "Offline use needs the app to be hosted on https:// (it is opened from a file or an unsecured address right now). Reading still works online."; box.innerHTML = ""; return; }
     let have = new Set();
     try { const c = await caches.open(TEXT_CACHE); (await c.keys()).forEach(r => have.add(new URL(r.url).pathname)); } catch (_) {}

@@ -13,6 +13,11 @@ const BIBLE_SOURCES = {
     file: "bible-lxx.js", preference: true, testament: "ot", mapped: true,
     note: "Each LXX verse is shown under the Hebrew (KJV/JPS) verse number it translates; where the LXX numbers it differently its own number (as numbered in this edition) is shown in grey. In Psalms 113\u2013115 this edition divides the psalms as the Hebrew does, so its numbers there differ from the traditional Septuagint numbering. A greyed line means the LXX has no counterpart. \u2303 marks a plural \u201cyou\u201d."
   },
+  int: {
+    label: "Interlinear", name: "Hebrew/Aramaic/Greek with English \u2014 Berean Standard Bible interlinear",
+    file: "bible-int.js", preference: true, canon: true,
+    note: "Every original word is shown with its transliteration and the English the BSB gives for it, in the original word order (switch to English order above). Hover or tap-and-hold a word for its Strong\u2019s number and parsing. Italic English was supplied by the translators; muted English is implied by the form of the original word; \u201c\u2013\u201d is a word the BSB leaves untranslated (such as the Hebrew object marker). In original order the BSB\u2019s punctuation is left out, and poetic lines stay together. Aramaic words are dotted-underlined. The interlinear covers the verses of the index entries plus one verse on each side; other verses are shown as BSB text. Source: Berean Bible tables (public domain; Westminster Leningrad Codex and Nestle 1904 base texts). Footnotes are not included."
+  },
   ocp: { label: "OCP", name: "Online Critical Pseudepigrapha — English translation", file: "bible-ocp.js", preference: false },
   enoch: { label: "Charles", name: "1 Enoch \u2014 translation by R. H. Charles", file: "bible-enoch.js", preference: false },
   jub: { label: "Charles", name: "Jubilees \u2014 translation by R. H. Charles", file: "bible-jub.js", preference: false },
@@ -51,6 +56,7 @@ function verseLabel(v, multiChapter) {
 /* Why a source cannot be used for a book (null when it can). JPS and the LXX cover the Hebrew Bible only. */
 function sourceUnavailableReason(src, bookObj) {
   if (src.testament && !(bookObj && bookObj.t === src.testament)) return `${src.label} covers the Hebrew Bible only`;
+  if (src.canon && !(bookObj && (bookObj.t === "ot" || bookObj.t === "nt"))) return `${src.label} covers the Old and New Testaments only`;
   if (src.except && bookObj && src.except.includes(bookObj.n)) return `${src.label} text for ${bookObj.n} is not in the source file`;
   return null;
 }
@@ -59,6 +65,7 @@ function sourceUnavailableReason(src, bookObj) {
 function renderVerseLine(multiChapter) {
   return v => {
     const gap = v.gap ? '<div class="verse-gap" aria-hidden="true">⋯</div>' : "";
+    if (v.src === "int" && v.text) return gap + renderInterlinearVerse(v, multiChapter);
     if (v.missing || v.included) {
       const msg = v.missing
         ? "This verse does not appear in the LXX." + (v.note ? ` <span class="lxx-note">${escapeHtml(v.note)}</span>` : "")
@@ -157,6 +164,8 @@ function mergeLoadStates(states) {
 function ensureBibleLoaded(ver, book) {
   const v = BIBLE_SOURCES[ver] ? ver : "kjv";
   const units = perBookUnits(v, book);
+  /* The interlinear only has files for books with entry verses; any other book is read as BSB, so nothing to load. */
+  if (v === "int" && !units && book && perBookCapable("int")) return "loaded";
   if (units) return mergeLoadStates(units.map(u => loadScriptUnit(u.key, u.url, v, () => true)));
   if (bibleLoadState[v] === "loaded" || (!perBookCapable(v) && bibleHasData(v))) {
     bibleLoadState[v] = "loaded";
@@ -270,8 +279,11 @@ function renderVersePopoutCard() {
   titleEl.textContent = `${displayRef} (${sourceLabel})`;
 
   let html = `<div class="meta-kicker" style="margin-bottom:0.45rem;">${escapeHtml(sourceName)}</div>`;
-  if (shownSources.length === 1 && BIBLE_SOURCES[shownSources[0]].note) {
-    html += `<details class="src-note"><summary>About this text</summary><div class="subtitle" style="margin:0.25rem 0 0.5rem;font-size:0.75rem;">${escapeHtml(BIBLE_SOURCES[shownSources[0]].note)}</div></details>`;
+  const showingInterlinear = verses.some(v => v.src === "int");
+  if (showingInterlinear) html += interlinearControlsHtml();
+  const noteSrc = showingInterlinear ? "int" : (shownSources.length === 1 ? shownSources[0] : null);
+  if (noteSrc && BIBLE_SOURCES[noteSrc].note) {
+    html += `<details class="src-note"><summary>About this text</summary><div class="subtitle" style="margin:0.25rem 0 0.5rem;font-size:0.75rem;">${escapeHtml(BIBLE_SOURCES[noteSrc].note)}</div></details>`;
   }
 
   if (loadState === "loading") {
@@ -299,6 +311,7 @@ function renderVersePopoutCard() {
   }
 
   bodyEl.innerHTML = html;
+  bindInterlinearControls(bodyEl);
 
   const indexedMatch = window.INDEX_REGISTRY.passages.find(p => p.key === activePopoutRef || (parsed && p.key === parsed.normalizedLabel));
   const footerActions = [];
@@ -333,8 +346,10 @@ function describeChapterList(chapters) {
   return (sorted.length > 1 ? "chapters " : "chapter ") + parts.join(", ");
 }
 
-function openVersePopout(refText) {
+/* view "int" opens the reader on the interlinear for this visit only (the saved KJV/BSB/... choice is not changed). */
+function openVersePopout(refText, view) {
   if (!refText) return;
+  if (view === "int") activeBibleVersion = "int";
   Object.keys(bibleLoadState).forEach(k => { if (bibleLoadState[k] === "error") bibleLoadState[k] = "idle"; }); // allow retry
   activePopoutRef = String(refText).trim();
   renderVersePopoutCard();

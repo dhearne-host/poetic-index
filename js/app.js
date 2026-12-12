@@ -27,7 +27,7 @@ document.getElementById("sectionsContainer").addEventListener("click", e => {
   if (pill) { openModal(parseInt(pill.dataset.modalIdx, 10), pill); return; }
 
   const readBtn = e.target.closest("[data-open-verse]");
-  if (readBtn) { openVersePopout(readBtn.dataset.openVerse); return; }
+  if (readBtn) { openVersePopout(readBtn.dataset.openVerse, readBtn.dataset.openInterlinear ? "int" : undefined); return; }
 
   const toggleBtn = e.target.closest(".note-toggle-btn");
   if (toggleBtn) {

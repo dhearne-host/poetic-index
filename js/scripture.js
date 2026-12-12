@@ -21,7 +21,13 @@ function bibleHubInterlinearUrl(key) {
 function resolveLinks(item) {
   /* A passage with a Read Verse button is read in the app: its only outside link is the interlinear. */
   if (parseScriptureReference(item.key)) {
-    const url = item.interlinearUrl || bibleHubInterlinearUrl(item.key);
+    if (item.interlinearUrl) return [{ label: "Interlinear", url: item.interlinearUrl }];
+    const bc = parseBookAndChapter(item.key);
+    /* The Old and New Testaments have a native interlinear in the verse reader: an in-app action, not a link. */
+    if (bc && (bc.book.t === "ot" || bc.book.t === "nt")) {
+      return (bc.book.n === "Psalms" && bc.chapter === 151) ? [] : [{ label: "Interlinear", action: "interlinear", ref: item.key }];
+    }
+    const url = bibleHubInterlinearUrl(item.key);
     return url ? [{ label: "Interlinear", url }] : [];
   }
 
@@ -220,7 +226,16 @@ function resolveTextSource(ver, book, chapter) {
   let v = BIBLE_SOURCES[ver] ? ver : "kjv";
   // a source limited to one testament (e.g. JPS = Hebrew Bible) gives way to the KJV elsewhere
   if (sourceUnavailableReason(BIBLE_SOURCES[v], b)) v = "kjv";
+  // the interlinear only covers the verses of the index entries: a book without any is read as BSB
+  if (v === "int" && !interlinearHasBook(book)) v = "bsb";
   return { ver: v, book, chapter };
+}
+
+/* Does the interlinear have a file for this book? (Without the per-book manifest the whole file is loaded and
+   verses it lacks fall back to the BSB one by one.) */
+function interlinearHasBook(book) {
+  const F = window.BIBLE_BOOK_FILES && window.BIBLE_BOOK_FILES.int;
+  return F ? storeBookCandidates(book).some(n => F[n]) : true;
 }
 
 /* Every text source a parsed reference will read from (so they can be loaded). */
@@ -230,6 +245,7 @@ function textSourcesFor(parsed, ver) {
     const end = Math.min(Math.max(r.endChapter || r.chapter, r.chapter), r.chapter + 200);
     for (let ch = r.chapter; ch <= end; ch++) found.add(resolveTextSource(ver, parsed.book, ch).ver);
   });
+  if (found.has("int")) found.add("bsb");              // verses without an interlinear are shown as BSB text
   return [...found];
 }
 
@@ -254,17 +270,25 @@ function collectRangeVerses(ver, book, r) {
       continue;
     }
     const lo = (ch === startCh && r.verseStart) ? r.verseStart : 0;
-    let got = [];
-    if (r.verseStart && ch === endCh) {
-      const hi = Math.max(lo, r.verseEnd || r.verseStart);
-      for (let v = lo; v <= hi; v++) {
-        const txt = lookupSingleVerse(store, src.book, src.chapter, v);
-        if (txt) got.push({ verse: v, text: txt });
+    const gather = st => {
+      const found = [];
+      if (r.verseStart && ch === endCh) {
+        const hi = Math.max(lo, r.verseEnd || r.verseStart);
+        for (let v = lo; v <= hi; v++) {
+          const txt = lookupSingleVerse(st, src.book, src.chapter, v);
+          if (txt) found.push({ verse: v, text: txt });
+        }
+      } else {
+        lookupChapterVerses(st, src.book, src.chapter).filter(v => v.verse >= lo).forEach(v => found.push(v));
       }
-    } else {
-      got = lookupChapterVerses(store, src.book, src.chapter).filter(v => v.verse >= lo);
+      return found;
+    };
+    let got = gather(store).map(v => ({ ...v, src: src.ver }));
+    if (src.ver === "int") {                                   // verses the interlinear lacks are read from the BSB
+      const have = new Map(got.map(v => [v.verse, v]));
+      got = gather(getBibleStore("bsb")).map(v => have.get(v.verse) || { ...v, src: "bsb", fromInt: true });
     }
-    got.forEach(v => out.push({ chapter: ch, verse: v.verse, text: v.text, src: src.ver, srcBook: src.book, srcChapter: src.chapter }));
+    got.forEach(v => out.push({ chapter: ch, verse: v.verse, text: v.text, src: v.src, srcBook: src.book, srcChapter: src.chapter, fromInt: v.fromInt }));
   }
   return out;
 }
@@ -307,6 +331,11 @@ function resolveVersePassages(refStr, ver) {
     });
   }
   const notes = [];
+  if (verses.some(v => v.fromInt)) {
+    notes.push(verses.some(v => v.src === "int")
+      ? "Verses outside the index entries (and the verse either side of them) have no interlinear and are shown as BSB text."
+      : "These verses have no interlinear (it covers the verses of the index entries and one verse either side), so the BSB text is shown.");
+  }
   const seen = new Set();
   verses.forEach(v => {
     const k = v.src + "|" + v.srcBook + "|" + v.srcChapter;
