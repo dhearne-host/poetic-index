@@ -58,3 +58,13 @@
 * "Listen (online)" under Script & Meter (desktop) and in the phone passage overview, Hebrew Bible only: chapter MP3 on Mechon Mamre (`listenHtml` in `js/scripture.js`). Greyed out offline.
 * English-numbered start verses that fall in another Hebrew chapter are shifted (`AUDIO_CHAPTER_SHIFTS`).
 * Psalm 3 has a trial `#t=14,20` link. Only the Psalm 3 file name is confirmed; other names follow the site's page-naming pattern and need spot-checks on a real browser.
+
+## v1.22.1
+* Psalm 3 trial range is now 14-21 s (the last word was cut off at 20 s). Chapter and range playback confirmed by the user on v1.22.0.
+
+## v1.23.0 (verse-range audio)
+* `js/audio-times.js`: owner-supplied start/end seconds for non-Psalm Hebrew passages, English numbering. "Listen: ch:verses" links use `#t=start,end`; "Whole chapter" stays. Psalms have no timings yet (Psalm 3 trial link kept).
+* Timings not checked against the audio.
+
+## v1.24.0 (in-app player)
+* `js/player.js`: Listen links play in a bottom bar (streams from Mechon Mamre; stops at the range end; falls back to opening the file). Not yet tested on a real phone.

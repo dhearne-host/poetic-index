@@ -446,13 +446,31 @@ function listenInfo(key) {
   const url = audioUrl(p.book, chapter);
   return url ? { url, book: p.book, chapter } : null;
 }
+/* Timed verse ranges (js/audio-times.js) that overlap any range of the reference. */
+function timedSegments(key) {
+  const p = parseScriptureReference(key);
+  if (!p) return [];
+  const ranges = [p].concat(p.extraRanges || []);
+  return AUDIO_TIMES.filter(([book, ch, from, to]) => book === p.book && ranges.some(r => {
+    const last = r.endChapter || r.chapter;
+    if (ch < r.chapter || ch > last) return false;
+    const lo = ch === r.chapter && r.verseStart ? r.verseStart : 1;
+    const hi = ch === last && r.verseStart ? r.verseEnd : Infinity;
+    return from <= hi && to >= lo;
+  })).sort((x, y) => x[1] - y[1] || x[2] - y[2]);
+}
 function listenHtml(key) {
   const a = listenInfo(key);
   if (!a) return "";
   const link = (url, text, title) => `<a class="listen-link" href="${url}" target="_blank" rel="noopener noreferrer" title="${title}">${text}</a>`;
-  let h = link(a.url, "Listen (online) ↗", `Hebrew, whole chapter: ${a.book} ${a.chapter} (read by Abraham Shmuelof, Mechon Mamre)`);
+  let h = timedSegments(key).map(([book, ch, from, to, start, end]) => {
+    const shift = AUDIO_CHAPTER_SHIFTS.find(s => s[0] === book && s[1] === ch && from >= s[2] && from <= s[3]);
+    const ref = `${ch}:${from}${to !== from ? "–" + to : ""}`;
+    return link(`${audioUrl(book, shift ? shift[4] : ch)}#t=${start},${end}`, `Listen: ${ref}`, `Hebrew, ${book} ${ref} only (English numbering)`);
+  }).join("");
+  h += link(a.url, "Whole chapter", `Hebrew, whole chapter: ${a.book} ${a.chapter} (read by Abraham Shmuelof, Mechon Mamre)`);
   /* Trial of a time range: only Psalm 3, using one published timing. */
-  if (a.book === "Psalms" && a.chapter === 3) h += link(a.url + "#t=14,20", "Test: verse 2 only ↗", "Psalm 3:2 (Hebrew 3:3), seconds 14-20");
+  if (a.book === "Psalms" && a.chapter === 3) h += link(a.url + "#t=14,21", "Test: verse 2 only", "Psalm 3:2 (Hebrew 3:3), seconds 14-21");
   return `<div class="listen-box">${h}</div>`;
 }
 function markOnlineState() {
