@@ -60,7 +60,7 @@ tools/build_acts_text.py           regenerates bible-acts.js from tools/source/a
 
 Optional link overrides (otherwise generated from the key): `primaryLabel`,
 `primaryUrl`, `interlinearUrl`, or a full `links: [{label, url}]`. A passage whose
-key the verse reader can parse shows only the Interlinear link (first chapter of the range).
+key the verse reader can parse shows no Interlinear link for OT/NT (the interlinear is inside Read Verse); only a data-supplied `interlinearUrl` appears.
 The interlinear text itself is built from the verses of every entry's own `key` (plus one verse either side): after adding or
 changing entries run `python3 tools/build_interlinear_tables.py` and `python3 tools/split_bible_text.py`.
 

@@ -19,14 +19,12 @@ function bibleHubInterlinearUrl(key) {
 }
 
 function resolveLinks(item) {
-  /* A passage with a Read Verse button is read in the app: its only outside link is the interlinear. */
+  /* A passage with a Read Verse button is read in the app: its only outside link is a data-supplied interlinear URL. */
   if (parseScriptureReference(item.key)) {
     if (item.interlinearUrl) return [{ label: "Interlinear", url: item.interlinearUrl }];
+    /* The Old and New Testaments have the interlinear inside the verse reader (Interlinear button there): no link here. */
     const bc = parseBookAndChapter(item.key);
-    /* The Old and New Testaments have a native interlinear in the verse reader: an in-app action, not a link. */
-    if (bc && (bc.book.t === "ot" || bc.book.t === "nt")) {
-      return (bc.book.n === "Psalms" && bc.chapter === 151) ? [] : [{ label: "Interlinear", action: "interlinear", ref: item.key }];
-    }
+    if (bc && (bc.book.t === "ot" || bc.book.t === "nt")) return [];
     const url = bibleHubInterlinearUrl(item.key);
     return url ? [{ label: "Interlinear", url }] : [];
   }
@@ -409,3 +407,58 @@ function collectMappedVerses(src, book, ch, startCh, endCh, r, shown) {
   }
   return rows;
 }
+
+/* ---- Listen (online): Abraham Shmuelof's Hebrew recordings, one MP3 per chapter, on Mechon Mamre.
+   Nothing is hosted or cached by the app. File name = t + book code + chapter code. ---- */
+const AUDIO_BASE = "https://www.mechon-mamre.org/mp3/";
+const AUDIO_BOOKS = {
+  "Genesis":"01","Exodus":"02","Leviticus":"03","Numbers":"04","Deuteronomy":"05","Joshua":"06","Judges":"07",
+  "1 Samuel":"08a","2 Samuel":"08b","1 Kings":"09a","2 Kings":"09b","Isaiah":"10","Jeremiah":"11","Ezekiel":"12",
+  "Hosea":"13","Joel":"14","Amos":"15","Obadiah":"16","Jonah":"17","Micah":"18","Nahum":"19","Habakkuk":"20",
+  "Zephaniah":"21","Haggai":"22","Zechariah":"23","Malachi":"24","1 Chronicles":"25a","2 Chronicles":"25b",
+  "Psalms":"26","Job":"27","Proverbs":"28","Ruth":"29","Song of Solomon":"30","Ecclesiastes":"31",
+  "Lamentations":"32","Esther":"33","Daniel":"34","Ezra":"35a","Nehemiah":"35b"
+};
+/* Where an English-numbered verse sits in a different Hebrew chapter: [book, chapter, from, to, Hebrew chapter]. */
+const AUDIO_CHAPTER_SHIFTS = [
+  ["Genesis",31,55,55,32],["Exodus",8,1,4,7],["Exodus",22,1,1,21],["Leviticus",6,1,7,5],["Numbers",16,36,50,17],
+  ["Numbers",29,40,40,30],["Deuteronomy",12,32,32,13],["Deuteronomy",22,30,30,23],["Deuteronomy",29,1,1,28],
+  ["1 Samuel",23,29,29,24],["2 Samuel",18,33,33,19],["1 Kings",4,21,34,5],["2 Kings",11,21,21,12],
+  ["1 Chronicles",6,1,15,5],["2 Chronicles",2,1,1,1],["2 Chronicles",14,1,1,13],["Nehemiah",4,1,6,3],
+  ["Nehemiah",9,38,38,10],["Job",41,1,8,40],["Ecclesiastes",5,1,1,4],["Song of Solomon",6,13,13,7],
+  ["Isaiah",9,1,1,8],["Isaiah",64,1,1,63],["Jeremiah",9,1,1,8],["Ezekiel",20,45,49,21],["Daniel",4,1,3,3],
+  ["Daniel",5,31,31,6],["Hosea",1,10,11,2],["Hosea",11,12,12,12],["Hosea",13,16,16,14],["Joel",2,28,32,3],
+  ["Joel",3,1,21,4],["Jonah",1,17,17,2],["Micah",5,1,1,4],["Nahum",1,15,15,2],["Zechariah",1,18,21,2],
+  ["Malachi",4,1,6,3]
+];
+function audioUrl(book, chapter) {
+  const code = AUDIO_BOOKS[book];
+  if (!code || chapter < 1 || (book === "Psalms" && chapter > 150)) return null;
+  // Psalms 100-150 are written a0 … f0
+  const ch = chapter < 100 ? String(chapter).padStart(2, "0") : "abcdef"[Math.floor(chapter / 10) - 10] + (chapter % 10);
+  return `${AUDIO_BASE}t${code}${ch}.mp3`;
+}
+function listenInfo(key) {
+  const p = parseScriptureReference(key);
+  if (!p) return null;
+  const shift = AUDIO_CHAPTER_SHIFTS.find(s => s[0] === p.book && s[1] === p.chapter && p.verseStart >= s[2] && p.verseStart <= s[3]);
+  const chapter = shift ? shift[4] : p.chapter;
+  const url = audioUrl(p.book, chapter);
+  return url ? { url, book: p.book, chapter } : null;
+}
+function listenHtml(key) {
+  const a = listenInfo(key);
+  if (!a) return "";
+  const link = (url, text, title) => `<a class="listen-link" href="${url}" target="_blank" rel="noopener noreferrer" title="${title}">${text}</a>`;
+  let h = link(a.url, "Listen (online) ↗", `Hebrew, whole chapter: ${a.book} ${a.chapter} (read by Abraham Shmuelof, Mechon Mamre)`);
+  /* Trial of a time range: only Psalm 3, using one published timing. */
+  if (a.book === "Psalms" && a.chapter === 3) h += link(a.url + "#t=14,20", "Test: verse 2 only ↗", "Psalm 3:2 (Hebrew 3:3), seconds 14-20");
+  return `<div class="listen-box">${h}</div>`;
+}
+function markOnlineState() {
+  const off = navigator.onLine === false;
+  document.documentElement.classList.toggle("is-offline", off);
+}
+window.addEventListener("online", markOnlineState);
+window.addEventListener("offline", markOnlineState);
+markOnlineState();

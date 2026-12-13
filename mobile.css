@@ -149,3 +149,7 @@ details.src-note summary{cursor:pointer;font-size:.85rem;color:var(--mut);min-he
 .il-sup{font-style:italic}
 .il-imp{font-style:italic;color:var(--mut)}
 .il-untr .il-en{color:var(--mut)}
+
+.listen-box{display:flex;flex-wrap:wrap;gap:8px}
+.listen-link{display:inline-flex;align-items:center;min-height:44px;padding:0 14px;border:1px solid var(--line);border-radius:12px;background:var(--chip);text-decoration:none;color:var(--ink)}
+.is-offline .listen-link{opacity:.4;pointer-events:none}

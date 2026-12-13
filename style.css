@@ -346,10 +346,11 @@ table.ref-table {
   table-layout: fixed;          /* same column widths in every category; long titles wrap */
   min-width: 760px;
 }
-col.col-passage { width: 28%; }
-col.col-notes { width: 40%; }
-col.col-script { width: 15%; }
-col.col-links { width: 17%; }
+col.col-passage { width: 37%; }
+col.col-notes { width: 46%; }
+col.col-script { width: 17%; }
+/* Reference and Read Verse share a line; the button wraps underneath a long reference. */
+.passage-head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 0.2rem 0.5rem; }
 .passage-key-text, .passage-title-text { overflow-wrap: break-word; }
 
 table.ref-table thead {
@@ -447,13 +448,7 @@ body.dark-mode .passage-title-text {
 }
 .note-toggle-btn:hover { border-color: var(--accent); }
 
-.links-cell {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 0.35rem;
-}
-
-.links-cell a {
+.passage-link {
   font-size: 0.76rem;
   font-weight: 600;
   text-decoration: none;
@@ -465,7 +460,7 @@ body.dark-mode .passage-title-text {
   white-space: nowrap;
 }
 
-.links-cell a:hover {
+.passage-link:hover {
   border-color: var(--accent);
   background: var(--accent-soft);
   color: var(--link-hover);
@@ -601,6 +596,7 @@ tr.detail-row.open { display: table-row; }
   margin-right: 0.25rem;
   display: inline;
 }
+.passage-head .verse-pop-btn { margin-right: 0; white-space: nowrap; }
 .ref-link-btn:hover, .verse-pop-btn:hover {
   background: var(--accent);
   color: var(--on-accent);
@@ -899,7 +895,7 @@ body.dark-mode .verse-popout-card {
 }
 
 @media print {
-  header.site-header, .diagnostic-banner, .links-cell, .note-toggle-btn, .trigger-pill, .modal-backdrop, .floating-nav-pill, .verse-popout-card {
+  header.site-header, .diagnostic-banner, .passage-head .verse-pop-btn, .passage-link, .note-toggle-btn, .trigger-pill, .modal-backdrop, .floating-nav-pill, .verse-popout-card {
     display: none !important;
   }
   body { background: #ffffff; color: #000000; }
@@ -946,3 +942,9 @@ details.src-note summary { cursor: pointer; font-size: 0.78rem; color: var(--mut
 .il-sup { font-style: italic; }
 .il-imp { font-style: italic; color: var(--muted); }
 .il-untr .il-en { color: var(--muted); }
+
+/* Listen (online) links */
+.listen-box { display: flex; flex-direction: column; align-items: flex-start; gap: .25rem; margin-top: .35rem; }
+.listen-link { font-size: .76rem; font-weight: 600; white-space: nowrap; color: inherit; }
+.is-offline .listen-link { opacity: .4; pointer-events: none; }
+@media print { .listen-box { display: none; } }

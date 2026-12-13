@@ -47,3 +47,14 @@
 * Checked: English in reading order equals `bible-bsb.js` for all 3,433 verses (apart from the acrostic letter names that the BSB store appends to the verse before). 17 verses in the tables have no original words (absent from the base texts); none are in the entry set. No entry verse is Aramaic yet, so the Aramaic styling was tested with a constructed verse only.
 * Source license: BSB is public domain (April 2023); base texts WLC and Nestle 1904. Credit line is in the interlinear "About this text" note.
 * Not yet tested on a real phone. APP_VERSION and sw.js VERSION are 1.21.0.
+
+## v1.21.1
+* Removed the per-passage **Interlinear** button (desktop Study column, phone "Original language" section): the interlinear is chosen with the Interlinear button inside Read Verse. Desktop column header is now "Study". `resolveLinks` returns no link for OT/NT passages; a passage whose data sets `interlinearUrl` still shows that outside link. `openVersePopout(ref)` no longer takes a view argument.
+
+## v1.21.2
+* Removed the desktop "Study" column. Read Verse now sits beside the reference in Passage & Title (any data-supplied outside link goes there too). Columns are 37 / 46 / 17%. Phone layout unchanged.
+
+## v1.22.0 (Listen links, trial)
+* "Listen (online)" under Script & Meter (desktop) and in the phone passage overview, Hebrew Bible only: chapter MP3 on Mechon Mamre (`listenHtml` in `js/scripture.js`). Greyed out offline.
+* English-numbered start verses that fall in another Hebrew chapter are shifted (`AUDIO_CHAPTER_SHIFTS`).
+* Psalm 3 has a trial `#t=14,20` link. Only the Psalm 3 file name is confirmed; other names follow the site's page-naming pattern and need spot-checks on a real browser.

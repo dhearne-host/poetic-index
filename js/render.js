@@ -412,13 +412,12 @@ function renderTables() {
     const table = document.createElement("table");
     table.className = "ref-table";
     table.innerHTML = `
-      <colgroup><col class="col-passage"><col class="col-notes"><col class="col-script"><col class="col-links"></colgroup>
+      <colgroup><col class="col-passage"><col class="col-notes"><col class="col-script"></colgroup>
       <thead>
         <tr>
           <th>Passage &amp; Title</th>
           <th>Corpus &amp; Notes</th>
           <th>Script &amp; Meter</th>
-          <th>Study &amp; Interlinear</th>
         </tr>
       </thead>
     `;
@@ -431,7 +430,31 @@ function renderTables() {
       tr.dataset.passageKey = row.key;
 
       const td1 = document.createElement("td");
-      td1.innerHTML = `<span class="passage-key-text">${richText(row.key)}</span><span class="passage-title-text">${richText(row.title || "")}</span>`;
+      td1.innerHTML = `<div class="passage-head"><span class="passage-key-text">${richText(row.key)}</span></div><span class="passage-title-text">${richText(row.title || "")}</span>`;
+      /* Read Verse (and any outside link an entry supplies) sits beside the reference. */
+      const linkBox = td1.querySelector(".passage-head");
+
+      if (parseScriptureReference(row.key)) {
+        const readBtn = document.createElement("button");
+        readBtn.type = "button";
+        readBtn.className = "verse-pop-btn";
+        readBtn.textContent = "Read Verse";
+        readBtn.title = `Read ${row.key} in Verse Pop-Out (KJV / BSB / Interlinear and more)`;
+        readBtn.dataset.openVerse = row.key;   // click handled by delegation (see app.js)
+        linkBox.appendChild(readBtn);
+      }
+
+      const resolved = resolveLinks(row);
+      resolved.forEach(l => {
+        const a = document.createElement("a");
+        a.href = l.url;
+        a.target = "_blank";
+        a.rel = "noopener noreferrer";
+        a.className = "passage-link";
+        a.textContent = l.label;
+        linkBox.appendChild(a);
+      });
+
       tr.appendChild(td1);
 
       const td2 = document.createElement("td");
@@ -465,7 +488,7 @@ function renderTables() {
         detailTr = document.createElement("tr");
         detailTr.className = "detail-row" + (isRowOpen ? " open" : "");
         const detailTd = document.createElement("td");
-        detailTd.colSpan = 4;
+        detailTd.colSpan = 3;
         const scriptHtml = vn.script ? `<div class="script-line" dir="${vn.dir || "ltr"}">${richText(vn.script)}</div>` : "";
         const translitHtml = vn.translit ? `<div><strong>Transliteration:</strong> <em>${richText(vn.translit)}</em></div>` : "";
         const meterHtml = vn.meter ? `<div><strong>Form &amp; Prosody:</strong> ${richText(vn.meter)}</div>` : "";
@@ -477,48 +500,8 @@ function renderTables() {
       } else {
         td3.innerHTML = `<span class="subtitle">—</span>`;
       }
+      td3.insertAdjacentHTML("beforeend", listenHtml(row.key));
       tr.appendChild(td3);
-
-      const td4 = document.createElement("td");
-      const linkBox = document.createElement("div");
-      linkBox.className = "links-cell";
-
-      if (parseScriptureReference(row.key)) {
-        const readBtn = document.createElement("button");
-        readBtn.type = "button";
-        readBtn.className = "verse-pop-btn";
-        readBtn.textContent = "Read Verse";
-        readBtn.title = `Read ${row.key} in Verse Pop-Out (KJV / BSB)`;
-        readBtn.dataset.openVerse = row.key;   // click handled by delegation (see app.js)
-        linkBox.appendChild(readBtn);
-      }
-
-      const resolved = resolveLinks(row);
-      resolved.forEach(l => {
-        if (l.action === "interlinear") {                       // opens the verse reader on the interlinear
-          const ib = document.createElement("button");
-          ib.type = "button";
-          ib.className = "verse-pop-btn";
-          ib.textContent = l.label;
-          ib.title = `Read ${l.ref} as an interlinear (original text, transliteration, English)`;
-          ib.dataset.openVerse = l.ref;
-          ib.dataset.openInterlinear = "1";
-          linkBox.appendChild(ib);
-          return;
-        }
-        const a = document.createElement("a");
-        a.href = l.url;
-        a.target = "_blank";
-        a.rel = "noopener noreferrer";
-        a.textContent = l.label;
-        linkBox.appendChild(a);
-      });
-
-      if (!linkBox.children.length) {
-        linkBox.innerHTML = `<span class="subtitle">—</span>`;
-      }
-      td4.appendChild(linkBox);
-      tr.appendChild(td4);
 
       tbody.appendChild(tr);
       if (detailTr) tbody.appendChild(detailTr);

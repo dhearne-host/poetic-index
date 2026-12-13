@@ -346,10 +346,8 @@ function describeChapterList(chapters) {
   return (sorted.length > 1 ? "chapters " : "chapter ") + parts.join(", ");
 }
 
-/* view "int" opens the reader on the interlinear for this visit only (the saved KJV/BSB/... choice is not changed). */
-function openVersePopout(refText, view) {
+function openVersePopout(refText) {
   if (!refText) return;
-  if (view === "int") activeBibleVersion = "int";
   Object.keys(bibleLoadState).forEach(k => { if (bibleLoadState[k] === "error") bibleLoadState[k] = "idle"; }); // allow retry
   activePopoutRef = String(refText).trim();
   renderVersePopoutCard();
