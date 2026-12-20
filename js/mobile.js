@@ -189,7 +189,7 @@
     const tags = po && Array.isArray(po.tags) ? po.tags : [];
     if (tags.length) h += `<div class="lbl">Poetic devices</div><div class="tag-strip">${tags.map(t => `<button type="button" class="tag-item" data-tag="${escapeAttr(t)}">#${escapeHtml(tagInfo(t).label)}</button>`).join("")}</div>`;
     const listen = listenHtml(row.key);
-    if (listen) h += `<div class="lbl">Recitation (Hebrew)</div>${listen}`;
+    if (listen) h += `<div class="lbl">Recitation (${listenLang(row.key)})</div>${listen}`;
     const links = resolveLinks(row);
     if (links.length) h += `<div class="lbl">Original language</div><div class="links">${links.map(l => `<a href="${escapeAttr(l.url)}" target="_blank" rel="noopener noreferrer">${escapeHtml(l.label)} ↗</a>`).join("")}</div>`;
     return h || `<p class="note">No further notes recorded for this passage. Use <b>Read verse</b> below.</p>`;

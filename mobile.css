@@ -152,4 +152,5 @@ details.src-note summary{cursor:pointer;font-size:.85rem;color:var(--mut);min-he
 
 .listen-box{display:flex;flex-wrap:wrap;gap:8px}
 .listen-link{display:inline-flex;align-items:center;min-height:44px;padding:0 14px;border:1px solid var(--line);border-radius:12px;background:var(--chip);text-decoration:none;color:var(--ink)}
+.listen-note{flex-basis:100%;font-size:.8rem;line-height:1.4;color:var(--mut)}
 .is-offline .listen-link{opacity:.4;pointer-events:none}

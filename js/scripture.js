@@ -438,6 +438,40 @@ function audioUrl(book, chapter) {
   const ch = chapter < 100 ? String(chapter).padStart(2, "0") : "abcdef"[Math.floor(chapter / 10) - 10] + (chapter % 10);
   return `${AUDIO_BASE}t${code}${ch}.mp3`;
 }
+/* ---- Listen (online), Greek New Testament: Theo Karvounakis's reading of the Textus Receptus (Scrivener 1894) in
+   modern Greek pronunciation, one MP3 per chapter. The files are preserved in a public GitHub repository; nothing is
+   hosted or cached by the app. File name = 3-letter book code + "-" + chapter + ".mp3" (see mp3chapters.csv there).
+   To change the host (for example to a CDN mirror of the same repository) edit GREEK_AUDIO_BASE only. ---- */
+const GREEK_AUDIO_BASE = "https://raw.githubusercontent.com/ManolisMariakakis/Narration-of-the-Greek-New-Testament-TR-Scrivener-1894/main/mp3/";
+const GREEK_AUDIO_BOOKS = {   // book: [file code, number of chapters]
+  "Matthew":["mat",28],"Mark":["mrk",16],"Luke":["luk",24],"John":["jhn",21],"Acts":["act",28],"Romans":["rom",16],
+  "1 Corinthians":["1co",16],"2 Corinthians":["2co",13],"Galatians":["gal",6],"Ephesians":["eph",6],"Philippians":["php",4],
+  "Colossians":["col",4],"1 Thessalonians":["1th",5],"2 Thessalonians":["2th",3],"1 Timothy":["1ti",6],"2 Timothy":["2ti",4],
+  "Titus":["tit",3],"Philemon":["phm",1],"Hebrews":["heb",13],"James":["jas",5],"1 Peter":["1pe",5],"2 Peter":["2pe",3],
+  "1 John":["1jn",5],"2 John":["2jn",1],"3 John":["3jn",1],"Jude":["jud",1],"Revelation":["rev",22]
+};
+const GREEK_AUDIO_NOTE = "Greek: Textus Receptus (Scrivener 1894), modern Greek pronunciation, read by Theo Karvounakis. The Greek shown in Read Verse comes from the Berean tables, so a few words may differ.";
+function greekAudioUrl(book, chapter) {
+  const b = GREEK_AUDIO_BOOKS[book];
+  if (!b || !(chapter >= 1 && chapter <= b[1])) return null;
+  return `${GREEK_AUDIO_BASE}${b[0]}-${chapter}.mp3`;
+}
+/* The chapters a reference touches (all its ranges), for chapter-only Greek links. */
+function referenceChapters(p) {
+  const set = new Set();
+  [p].concat(p.extraRanges || []).forEach(r => {
+    const last = r.endChapter || r.chapter;
+    for (let c = r.chapter; c <= last && c - r.chapter < 50; c++) set.add(c);
+  });
+  return [...set].sort((a, b) => a - b);
+}
+/* "Hebrew", "Greek" or null: which recording a passage can be heard in. */
+function listenLang(key) {
+  const p = parseScriptureReference(key);
+  if (!p) return null;
+  if (GREEK_AUDIO_BOOKS[p.book]) return "Greek";
+  return audioUrl(p.book, p.chapter) ? "Hebrew" : null;
+}
 function listenInfo(key) {
   const p = parseScriptureReference(key);
   if (!p) return null;
@@ -447,11 +481,11 @@ function listenInfo(key) {
   return url ? { url, book: p.book, chapter } : null;
 }
 /* Timed verse ranges (js/audio-times.js) that overlap any range of the reference. */
-function timedSegments(key) {
+function timedSegments(key, table = AUDIO_TIMES) {
   const p = parseScriptureReference(key);
   if (!p) return [];
   const ranges = [p].concat(p.extraRanges || []);
-  return AUDIO_TIMES.filter(([book, ch, from, to]) => book === p.book && ranges.some(r => {
+  return table.filter(([book, ch, from, to]) => book === p.book && ranges.some(r => {
     const last = r.endChapter || r.chapter;
     if (ch < r.chapter || ch > last) return false;
     const lo = ch === r.chapter && r.verseStart ? r.verseStart : 1;
@@ -460,6 +494,22 @@ function timedSegments(key) {
   })).sort((x, y) => x[1] - y[1] || x[2] - y[2]);
 }
 function listenHtml(key) {
+  const gp = parseScriptureReference(key);
+  if (gp && GREEK_AUDIO_BOOKS[gp.book]) {
+    const glink = (url, text, title) => `<a class="listen-link" href="${url}" target="_blank" rel="noopener noreferrer" title="${title}">${text}</a>`;
+    const segs = timedSegments(key, typeof GREEK_AUDIO_TIMES !== "undefined" ? GREEK_AUDIO_TIMES : []).map(([book, ch, from, to, start, end]) => {
+      const url = greekAudioUrl(book, ch);
+      if (!url) return "";
+      const ref = `${ch}:${from}${to !== from ? "–" + to : ""}`;
+      return glink(`${url}#t=${start},${end}`, `Listen: ${ref}`, `Greek, ${book} ${ref} only (estimated timing, not yet checked by ear)`);
+    }).join("");
+    const whole = referenceChapters(gp).map(ch => {
+      const url = greekAudioUrl(gp.book, ch);
+      return url ? glink(url, segs ? `Whole chapter ${ch}` : `Listen: chapter ${ch}`, `Greek, ${gp.book} ${ch} (whole chapter; Textus Receptus, modern Greek pronunciation, read by Theo Karvounakis)`) : "";
+    }).join("");
+    const note = GREEK_AUDIO_NOTE + (segs ? " Verse-range start and end points are estimated from pauses and have not been checked by ear; use the whole-chapter link if one is off." : "");
+    return segs || whole ? `<div class="listen-box">${segs}${whole}<div class="listen-note">${note}</div></div>` : "";
+  }
   const a = listenInfo(key);
   if (!a) return "";
   const link = (url, text, title) => `<a class="listen-link" href="${url}" target="_blank" rel="noopener noreferrer" title="${title}">${text}</a>`;

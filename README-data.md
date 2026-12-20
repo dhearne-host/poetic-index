@@ -219,3 +219,8 @@ sends each device to the right one. Both read the same `data/`, `js/` engine and
   the old cached copy. The `bible/` files are cached per version too.
 - **Phone-only behaviour:** Back closes the top layer (verse reader, filter, menu, passage); links look like `mobile.html#p=Psalm%20114:1-8`;
   bookmarks, text size and theme are stored on the device; swipe left/right on a passage moves to the next/previous one.
+
+## Audio recitations (Listen links)
+- **Hebrew Bible:** Abraham Shmuelof's readings on Mechon Mamre, one MP3 per chapter; verse ranges come from `js/audio-times.js` (`#t=start,end`).
+- **Greek New Testament (v1.25.0):** Theo Karvounakis's reading of the Textus Receptus (Scrivener 1894) in modern Greek pronunciation, chapter MP3s kept in the GitHub repository ManolisMariakakis/Narration-of-the-Greek-New-Testament-TR-Scrivener-1894. Chapter links plus (v1.26.0) estimated verse-range timings in `js/audio-times-greek.js`, produced by `tools/greek_audio_align.py` from pauses and syllable counts (not speech recognition; unchecked by ear). The host is the single constant `GREEK_AUDIO_BASE` in `js/scripture.js`.
+- Audio is streamed from those hosts and never stored or cached by the app. Credits appear in the Listen box and in the phone Settings sheet.
