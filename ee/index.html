@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<!--
+PROJECT DIRECTIVE: keep this comment in every future version of this tool.
+1. Purpose: the owner's personal study, gathering scattered resources into one apparatus.
+2. Record every resource used or linked in the "Sources and rights" section of its entry: title, link, what it was used for, rights status, date checked. Update it whenever content changes.
+3. Public domain: may be stored in full. Openly licensed: store under the license terms with credit. Copyrighted but legitimately free online: link only. Books: cite the page; no substantial copying.
+4. Unknown rights status: treat as copyrighted (link only). Never mark something public domain or checked without verifying it.
+5. Recheck everything that is not public domain or openly licensed before the tool is shared.
+7. Remove links reported broken (the Project Gutenberg audio files for ebook 19677 returned 404) and source replacements. Do not call a recording working until it has been played.
+6. Keep entries bite-size: entire works are not required. For lengthy works, include notable passages only, say which lines they are, and give a sentence of context.
+-->
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Early English poetry: anthology mockup</title>
+<meta name="claude:search" content="A reader for Cædmon’s Hymn and the opening of Beowulf in Old English, with a respelled pronunciation guide, modern translation, alliteration highlighting and a meaning for each word on hover or tap.">
+<style>
+:root{box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);color-scheme:light;--bg:#faf8f4;--surface:#fff;--alt:#f2eee4;--text:#1c1b18;--muted:#524d44;--border:#dcd4c3;--accent:#23496d;--on:#fff;--mark:#ffe3a3}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){color-scheme:dark;--bg:#12110f;--surface:#1b1916;--alt:#26231e;--text:#f5f2eb;--muted:#c9c1b2;--border:#3d372e;--accent:#84b4e3;--on:#0e1720;--mark:#6b4a0c}}
+:root[data-theme=dark]{color-scheme:dark;--bg:#12110f;--surface:#1b1916;--alt:#26231e;--text:#f5f2eb;--muted:#c9c1b2;--border:#3d372e;--accent:#84b4e3;--on:#0e1720;--mark:#6b4a0c}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font:16px/1.6 Georgia,"Times New Roman",serif}
+main{max-width:720px;margin:auto;padding:24px 16px 140px}
+h1{font-size:2rem;font-weight:400;margin:0}
+a{color:var(--accent)}
+.meta{color:var(--muted);margin:4px 0 14px}
+[hidden]{display:none!important}
+.pick{display:flex;gap:20px;margin-bottom:16px}
+#q{width:100%;font:inherit;padding:8px 12px;margin-bottom:10px;border:1px solid var(--border);border-radius:8px;background:var(--surface);color:var(--text)}
+summary{font-size:1.25rem;cursor:pointer;margin:18px 0 6px}
+.rh{display:none;margin-left:4px;font-size:.7rem;color:var(--muted)}
+.hi .rh{display:inline}
+.row{display:block;padding:10px 0;border-bottom:1px solid var(--border);text-decoration:none}
+.row span{display:block;color:var(--muted);font-size:.9rem}
+.yt iframe{display:block;width:100%;aspect-ratio:16/9;border:0}
+.bar[role=group]{position:sticky;top:env(safe-area-inset-top,0px);background:var(--bg);padding:10px 0;border-bottom:1px solid var(--border);display:flex;flex-wrap:wrap;gap:8px}
+.bar{display:flex;flex-wrap:wrap;gap:8px}
+.bar button{font:inherit;font-size:.92rem;padding:6px 14px;border-radius:18px;border:1px solid var(--border);background:var(--surface);color:var(--text);cursor:pointer}
+.bar button[aria-pressed=true]{background:var(--accent);border-color:var(--accent);color:var(--on)}
+ol{list-style:none;padding:0;margin:0}
+li{display:grid;grid-template-columns:1.8em 1fr;padding:14px 0;border-bottom:1px solid var(--alt)}
+.n{color:var(--muted);font-size:.85rem;padding-top:6px}
+.o{font-size:1.35rem;display:flex;flex-wrap:wrap;column-gap:.35em}
+.half{margin-right:1em}
+.w{font:inherit;color:inherit;background:none;border:0;border-bottom:1px dotted var(--muted);padding:0;cursor:pointer}
+.w:hover,.w.on{color:var(--accent);border-bottom:2px solid var(--accent)}
+:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.p{color:var(--muted);font-style:italic}
+mark{background:none;color:inherit}
+.hi mark{background:var(--mark);border-radius:2px}
+.nop .p,.not .t{display:none}
+.src li{display:list-item;padding:6px 0;border:0;overflow-wrap:anywhere}
+.src ul{padding-left:1.2em}
+dialog.src{width:min(640px,calc(100% - 24px));max-height:85vh;padding:0;border:1px solid var(--border);border-radius:10px;background:var(--surface);color:var(--text)}
+.src>div{padding:16px}
+.src::backdrop{background:#0008}
+.close{float:right;font:inherit;padding:4px 12px;border:1px solid var(--border);border-radius:16px;background:var(--surface);color:var(--text);cursor:pointer}
+#tip{position:fixed;left:0;right:0;bottom:0;background:var(--surface);border-top:2px solid var(--accent);padding:12px 16px calc(12px + env(safe-area-inset-bottom,0px));text-align:center}
+</style></head><body>
+<main>
+<section id="home">
+<h1>Early English poetry</h1>
+<p class="meta">Poems in order of age, from the oldest English onward.</p>
+<input id="q" type="search" placeholder="Search title, poet or first line" aria-label="Search title, poet or first line">
+<div class="bar themes" role="group" aria-label="Filter by theme"><button type="button" data-t="love" aria-pressed="false">Love</button><button type="button" data-t="mortality" aria-pressed="false">Mortality</button><button type="button" data-t="nature" aria-pressed="false">Nature</button></div>
+<details open><summary>Old English</summary>
+<a class="row" href="#caedmon" data-themes="nature" data-find="cædmon caedmon hymn nū nu sculon herigean"><b>Cædmon’s Hymn</b><span>Attributed to Cædmon, c. 658–680</span></a>
+<a class="row" href="#beowulf" data-themes="" data-find="beowulf unknown hwæt hwaet wē we gār-dena gar-dena"><b>Beowulf</b><span>Unknown poet. Excerpt: the opening, lines 1–11</span></a>
+</details>
+<details open><summary>Middle English</summary>
+<a class="row" href="#sumer" data-themes="nature" data-find="sumer is icumen in cuckoo song summer"><b>Sumer is icumen in</b><span>Unknown composer, mid-13th century. A song</span></a>
+</details>
+<details open><summary>Early Modern English</summary>
+<a class="row" href="#sonnet73" data-themes="love mortality nature" data-find="sonnet 73 william shakespeare that time of year thou mayst in me behold"><b>Sonnet 73</b><span>William Shakespeare, published 1609</span></a>
+</details>
+<p id="none" hidden>No poems match yet. Clear the search or theme to see all.</p>
+</section>
+<nav class="pick" aria-label="Poems" hidden><a href="#">Contents</a><a id="prev">Previous</a><a id="next">Next</a></nav>
+<section class="entry" hidden>
+<h1>Cædmon’s Hymn</h1>
+<p class="meta">Attributed to Cædmon. Old English, composed c. 658–680. West Saxon version.</p>
+<p>A short song of praise to God as maker of the world: first heaven as a roof, then the earth for people to live on. Bede tells how Cædmon, a cowherd, received it in a dream. It uses alliterative verse, where the two halves of each line are joined by matching opening sounds.</p>
+<p>Listen: <a href="https://archive.org/details/caedmon_librivox" target="_blank" rel="noopener">LibriVox reading at the Internet Archive</a>, or <a href="http://mdrout.webspace.wheatoncollege.edu/2007/09/03/caedmons-hymn-west-saxon/" target="_blank" rel="noopener">Michael Drout’s West Saxon reading</a>. Either reader’s pronunciation may differ from the guide.</p>
+<div class="yt"><button type="button" class="play" data-v="WthunTYew-U">Play a YouTube reading here</button> <a href="https://www.youtube.com/watch?v=WthunTYew-U" target="_blank" rel="noopener">Open on YouTube</a></div>
+</section>
+<section class="entry" hidden>
+<h1>Beowulf</h1>
+<p class="meta">Unknown poet. Old English; date of composition debated. Manuscript of c. 1000. Lines 1–11 of about 3,180.</p>
+<p>The poem opens by calling for attention and recalling Scyld Scefing, a foundling who grew up to rule the Danes and make neighbouring peoples pay tribute. The long story that follows tells of the hero Beowulf, who has not yet appeared, and his fights with Grendel, Grendel’s mother and a dragon.</p>
+<p>Listen: <a href="https://www.openculture.com/2014/10/hear-beowulf-read-in-the-original-old-english.html" target="_blank" rel="noopener">Benjamin Bagby performs the opening with a harp</a> (Open Culture page), or <a href="https://www.thehistoryofenglish.com/?p=1061" target="_blank" rel="noopener">a reading of the prologue</a> (The History of English). Neither has been played to check it yet.</p>
+</section>
+<section class="entry" hidden>
+<h1>Sonnet 73</h1>
+<p class="meta">William Shakespeare. Early Modern English, published 1609. Complete poem.</p>
+<p>The speaker asks someone to see his age in three pictures: late autumn, twilight and a dying fire. Seeing this, he says, makes the listener love more strongly what must soon be lost. A sonnet has 14 lines; this one has three groups of four and a closing pair, rhymed ABAB CDCD EFEF GG.</p>
+<p>Listen: <a href="https://poetryarchive.org/poem/sonnet-73/" target="_blank" rel="noopener">Poetry Archive</a> or <a href="https://audioboom.com/posts/1092142-sonnet-73-spoken-by-stanley-wells" target="_blank" rel="noopener">Stanley Wells reading</a>. Neither has been played to check it yet, and their pronunciation may differ from the guide.</p>
+</section>
+<section class="entry" hidden>
+<h1>Sumer is icumen in</h1>
+<p class="meta">Unknown composer. Middle English song, mid-13th century. British Library, Harley MS 978. Complete English words.</p>
+<p>A song welcoming the season: seeds grow, the meadow blooms, farm animals call and the cuckoo sings. It is a <b>round</b>: singers start the same tune one after another, as in “Row, Row, Row Your Boat”, while others repeat “Sing cuccu” underneath. The manuscript also gives Latin religious words for the same music.</p>
+<p>Listen: the words make most sense sung.</p>
+<div class="yt"><button type="button" class="play" data-v="BVdA9t-AOfU">Play a YouTube recording here</button> <a href="https://www.youtube.com/watch?v=BVdA9t-AOfU" target="_blank" rel="noopener">Open on YouTube</a></div>
+<p class="meta">Not yet played to check it.</p>
+</section>
+<div class="bar" hidden role="group" aria-label="Reading options">
+<button type="button" data-c="nop" aria-pressed="true">Pronunciation</button>
+<button type="button" data-c="not" aria-pressed="true">Translation</button>
+<button type="button" data-c="hi" aria-pressed="false">Highlight alliteration</button>
+<button type="button" aria-haspopup="dialog" onclick="document.getElementById(['src','src2','src3','src4'][cur]).showModal()">Sources and rights</button>
+</div>
+<div id="poem"><ol></ol><ol hidden></ol><ol hidden></ol><ol hidden></ol></div>
+<p class="meta note">Pronunciation is a modern reconstruction of late West Saxon and still needs a specialist’s check. Capitals show stress. <i>kh</i> is as in “loch” (softer after <i>i</i>, as in German “ich”), <i>dh</i> as in “this”, <i>ü</i> as in French “tu”. Roll the <i>r</i>. Translation is new, made for this project.</p>
+<p class="meta note" hidden>Pronunciation is an approximate guide to how this may have sounded around 1600, and needs a specialist’s check. Capitals show stress. <i>uhy</i> is the vowel of “time”, <i>uh-oo</i> of “thou”, <i>dh</i> as in “this”. Sound every <i>r</i>. The modern English is a new paraphrase.</p>
+<p class="meta note" hidden>Pronunciation is an approximate Middle English guide and needs a specialist’s check. Capitals show stress. <i>uu</i> is as in “put”, <i>ü</i> as in French “tu”, <i>lh</i> a breathy <i>l</i>. Sound every <i>r</i>. The modern English is a new translation.</p>
+<dialog class="src" id="src" aria-labelledby="srch" onclick="if(event.target===this)this.close()"><div>
+<form method="dialog"><button class="close">Close</button></form>
+<h2 id="srch">Sources and rights</h2>
+<p class="meta">Links found by web search, 22 December 2026.</p>
+<ul>
+<li><a href="https://archive.org/details/caedmon_librivox" target="_blank" rel="noopener">Internet Archive, LibriVox reading by Kara Shallenberg</a>. Recitation. Listed there as CC0 (public domain dedication). Playback confirmed by the owner, 22 December 2026.</li>
+<li><a href="http://mdrout.webspace.wheatoncollege.edu/2007/09/03/caedmons-hymn-west-saxon/" target="_blank" rel="noopener">Anglo-Saxon Aloud, Michael Drout, West Saxon version</a>. Recitation. Rights not verified: link only. Playback confirmed by the owner, 22 December 2026.</li>
+<li><a href="https://folkways.si.edu/burton-raffel-and-robert-payson-creed/lyrics-from-the-old-english-a-reading-by/poetry/album/smithsonian" target="_blank" rel="noopener">Smithsonian Folkways, Raffel and Creed, <i>Lyrics from the Old English</i></a>. Recitation with translation. Treat as copyrighted: link only.</li>
+<li><a href="https://heorot.dk/bede-caedmon.html" target="_blank" rel="noopener">heorot.dk, Bede’s story of Cædmon</a>. Background, West Saxon text and audio links. Source of the text shown here (West Saxon <i>eorðan</i> version, mainly manuscript T1). CC BY 4.0, Benjamin Slade; long-vowel marks added for this project. Meanings compared with its facing translation.</li>
+<li><a href="https://lrc.la.utexas.edu/eieol/engol/20" target="_blank" rel="noopener">University of Texas, Old English Online, lesson 2</a>. Word-by-word study aid for checking meanings. Rights not verified: link only.</li>
+<li><a href="https://rpo.library.utoronto.ca/content/caedmons-hymn" target="_blank" rel="noopener">University of Toronto, Representative Poetry Online</a>. Early manuscript text and commentary. Link only.</li>
+<li><a href="https://en.wikipedia.org/wiki/C%C3%A6dmon%27s_Hymn" target="_blank" rel="noopener">Wikipedia, Cædmon’s Hymn</a>. Manuscript versions and disputed readings. CC BY-SA.</li>
+<li><a href="https://www.wikipedia.org/wiki/Help:IPA/Old_English" target="_blank" rel="noopener">Wikipedia, Old English pronunciation key</a> and <a href="https://cb45.hsites.harvard.edu/resource/old-english-vowels-and-consonants" target="_blank" rel="noopener">Harvard course page on consonants</a>. Used to check consonant sounds. Referenced only.</li>
+<li><a href="https://www.youtube.com/watch?v=WthunTYew-U" target="_blank" rel="noopener">YouTube, Cædmon’s Hymn (Old English Poem), West Saxon reading</a>. Recitation, embedded with YouTube’s player or linked. The description, as shown in search results, says the author permits anyone to use it; the exact terms are not verified. Playback not confirmed. Found 22 December 2026.</li>
+<li>Debatable: <i>sceōp</i> (given as SHOHP; some readers sound the <i>e</i>). Line 1 can also be read with a different subject for “praise”.</li>
+<li>Summary, translation, pronunciation guide and word meanings: drafted by Claude for this project. Text and main consonant rules checked 22 December 2026; vowels, stress and dictionary senses not independently checked. No specialist review.</li>
+</ul></div></dialog>
+<dialog class="src" id="src2" aria-labelledby="srch2" onclick="if(event.target===this)this.close()"><div>
+<form method="dialog"><button class="close">Close</button></form>
+<h2 id="srch2">Sources and rights: Beowulf</h2>
+<p class="meta">Checked by web search, 22 December 2026.</p>
+<ul>
+<li><a href="https://www.gutenberg.org/ebooks/9700" target="_blank" rel="noopener">Project Gutenberg 9700, Harrison and Sharp edition</a>. Public domain source edition for the Old English. Listed as public domain in the USA. The lines shown were typed from Claude’s knowledge of the poem, not copied from this file, so compare them against it. Spelling marks and hyphens are simplified.</li>
+<li><a href="https://heorot.dk/beo-rede-fp.html" target="_blank" rel="noopener">heorot.dk, Beowulf with facing translation (Benjamin Slade)</a>. Used to compare wording and meanings. The page reserves all rights: link only.</li>
+<li><a href="https://www.openculture.com/2014/10/hear-beowulf-read-in-the-original-old-english.html" target="_blank" rel="noopener">Open Culture, Benjamin Bagby performance</a>. Recitation. Treat as copyrighted: link only. Playback not confirmed.</li>
+<li><a href="https://www.thehistoryofenglish.com/?p=1061" target="_blank" rel="noopener">The History of English, opening of the prologue</a>. Recitation. Rights not verified: link only. Playback not confirmed.</li>
+<li>Debatable: line 6 <i>eorl</i> is often emended to <i>eorlas</i>.</li>
+<li>Summary, translation, pronunciation guide and word meanings: drafted by Claude for this project. No specialist review.</li>
+</ul></div></dialog>
+<dialog class="src" id="src3" aria-labelledby="srch3" onclick="if(event.target===this)this.close()"><div>
+<form method="dialog"><button class="close">Close</button></form>
+<h2 id="srch3">Sources and rights: Sonnet 73</h2>
+<p class="meta">Links found by web search, 22 December 2026.</p>
+<ul>
+<li>Text: the 1609 poem is in the public domain. Typed from Claude’s knowledge with modern spelling; not checked against a facsimile.</li>
+<li><a href="https://nosweatshakespeare.com/sonnets/73/" target="_blank" rel="noopener">No Sweat Shakespeare, Sonnet 73</a>. Shows some 1609 spellings, useful for proofreading. Rights not verified: link only.</li>
+<li><a href="https://poetryarchive.org/poem/sonnet-73/" target="_blank" rel="noopener">Poetry Archive, Sonnet 73</a>. Recitation. Treat as copyrighted: link only. Playback not confirmed.</li>
+<li><a href="https://audioboom.com/posts/1092142-sonnet-73-spoken-by-stanley-wells" target="_blank" rel="noopener">Audioboom, Stanley Wells</a>. Recitation. Rights not verified: link only. Playback not confirmed.</li>
+<li><a href="https://folger.edu/podcasts/shakespeare-unlimited/original-pronunciation" target="_blank" rel="noopener">Folger podcast, original pronunciation</a>. Background on David and Ben Crystal’s reconstruction. Link only.</li>
+<li>Summary, paraphrase, pronunciation guide and word meanings: drafted by Claude for this project. No specialist review.</li>
+</ul></div></dialog>
+<dialog class="src" id="src4" aria-labelledby="srch4" onclick="if(event.target===this)this.close()"><div>
+<form method="dialog"><button class="close">Close</button></form>
+<h2 id="srch4">Sources and rights: Sumer is icumen in</h2>
+<p class="meta">Links found by web search, 22 December 2026.</p>
+<ul>
+<li>Text: the 13th-century words are in the public domain.</li>
+<li><a href="https://www.classicfm.com/discover-music/periods-genres/early-music/oldest-english-song-sumer-is-icumen-in/" target="_blank" rel="noopener">Classic FM article</a>. Quotes the British Library’s text; used to compare the opening lines. Link only.</li>
+<li><a href="https://www.southampton.ac.uk/~wpwt/harl978/sumertrs.htm" target="_blank" rel="noopener">Wessex Parallel WebTexts, University of Southampton</a>. Text, translation and glossary for further checking. Rights not verified: link only.</li>
+<li><a href="https://en.wikipedia.org/wiki/Sumer_is_icumen_in" target="_blank" rel="noopener">Wikipedia, Sumer is icumen in</a>. Background. CC BY-SA.</li>
+<li><a href="https://www.youtube.com/watch?v=BVdA9t-AOfU" target="_blank" rel="noopener">YouTube recording</a>, as listed by <a href="https://wosu.org/classical-101/2015-07-07/sumer-is-icumin-in-the-summer-canon-and-its-history" target="_blank" rel="noopener">WOSU Classical 101</a>. Performer and rights not verified: embedded with YouTube’s player or linked. Playback not confirmed.</li>
+<li>Debatable: <i>uerteþ</i> is usually read as “farts”; some prefer “cavorts”.</li>
+<li>Summary, translation, pronunciation guide and word meanings: drafted by Claude for this project. Later lines typed from Claude’s knowledge; proofread them. No specialist review.</li>
+</ul></div></dialog>
+</main>
+<div id="tip" aria-live="polite">Hover over or tap an underlined word to see its meaning.</div>
+<script>
+// Each word: original|guide|meaning. {braces} mark alliterating sounds; "/" is the mid-line pause.
+const L=[
+["Nū|noo|now;wē|way|we;sculon|SHOO-lon|must;{he}rigean|{HEH}-ri-yan|praise;/;{heo}fonrīces|{HEH}-o-von-REE-ches|of the heavenly kingdom;Weard|WEH-ard|Guardian","Now we must praise the Guardian of the heavenly kingdom,"],
+["{M}eotodes|{M}EH-o-to-des|of the Measurer (God);{m}eahte|{M}EH-akh-teh|might, power;/;ond|ond|and;his|his|his;{m}ōdgeþanc|{M}OHD-yeh-thahnk|mind’s purpose","the might of the Measurer and the purpose of his mind,"],
+["{w}eorc|{W}EH-ork|work;{W}uldorfæder|{W}OOL-dor-fa-der|of the Father of glory;/;swā|swah|as;hē|hay|he;{w}undra|{W}OON-drah|of wonders;gehwæs|yeh-HWASS|each one","the work of the Father of glory, as he, of every wonder,"],
+["{ē}ce|{AY}-cheh|eternal;Drihten|DRIKH-ten|Lord;/;{ō}r|{OHR}|beginning;onstealde|on-STEH-al-deh|established","the eternal Lord, established the beginning."],
+["Hē|hay|he;{ǣ}rest|{AIR}-est|first;sceōp|SHOHP|shaped, created;/;{eo}rðan|{EH-o}r-dhan|of earth;bearnum|BEH-ar-num|for the children","He first shaped, for the children of earth,"],
+["{heo}fon|{HEH}-o-von|heaven;tō|toh|as, for;{h}rōfe|{HROH}-veh|a roof;/;{h}ālig|{HAH}-li|holy;Scyppend|SHÜP-pend|Creator","heaven as a roof, the holy Creator;"],
+["þā|thah|then;{m}iddangeard|{M}ID-dan-yeh-ard|middle-earth, the world;/;{m}onncynnes|{M}ON-kün-nes|of mankind;Weard|WEH-ard|Guardian","then middle-earth the Guardian of mankind,"],
+["{ē}ce|{AY}-cheh|eternal;Drihten|DRIKH-ten|Lord;/;{æ}fter|{AF}-ter|afterwards;tēode|TAY-o-deh|made, adorned","the eternal Lord, afterwards adorned,"],
+["{f}īrum|{F}EE-rum|for living people;{f}oldan|{F}OL-dan|the land;/;{F}rēa|{F}RAY-ah|Master, Lord;ælmihtig|al-MIKH-ti|almighty","the land for living people, the almighty Master."]];
+const B=[
+["{Hw}æt|HWAT|listen!;Wē|way|we;{G}ār-Dena|GAHR-DEH-na|of the Spear-Danes;/;in|in|in;{g}ēar-dagum|YAY-ar-DAH-gum|days of old","Listen! We, of the Spear-Danes in days of old,"],
+["{þ}ēod-cyninga|THAY-od-KÜ-ning-ga|of the people’s kings;/;{þ}rym|thrüm|glory;gefrūnon|yeh-FROO-non|have heard","of the people’s kings, have heard the glory,"],
+["hū|hoo|how;ðā|thah|those;{æ}þelingas|A-dheh-ling-gas|princes;/;{e}llen|EL-len|courage, deeds of courage;fremedon|FREH-meh-don|performed","how those princes did deeds of courage."],
+["Oft|oft|often;{Sc}yld|shüld|Scyld, a name;{Sc}ēfing|SHAY-ving|son of Scef, or with the sheaf;/;{sc}eaþena|SHEH-a-dheh-na|of enemies;þrēatum|THRAY-a-tum|from troops","Often Scyld Scefing, from troops of enemies,"],
+["{m}onegum|MON-eh-gum|from many;{m}ǣgþum|MAIG-dhum|peoples;/;{m}eodo-setla|MEH-o-do-SET-la|mead-benches;oftēah|of-TAY-akh|took away","from many peoples, seized the mead-benches."],
+["{e}gsode|EG-zo-deh|terrified;{eo}rl|EH-orl|warrior;/;syððan|SÜTH-than|after;{ǣ}rest|AIR-est|first;wearð|WEH-arth|was, became","He struck fear into warriors, after first he was"],
+["{f}ēa-sceaft|FAY-a-sheh-aft|destitute;{f}unden|FUN-den|found;/;hē|hay|he;þæs|thass|for that;{f}rōfre|FROH-vreh|comfort;gebād|yeh-BAHD|lived to see","found destitute. He found comfort for that,"],
+["{w}ēox|WAY-oks|grew;under|UN-der|under;{w}olcnum|WOLK-num|the skies;/;{w}eorð-myndum|WEH-orth-MÜN-dum|in honours;þāh|thahkh|throve","grew under the skies, throve in honours,"],
+["oð|oth|until;þæt|that|that;him|him|to him;{ǣ}ghwylc|AI-hwülch|each one;/;þāra|THAH-ra|of the;{y}mb-sittendra|ÜMB-sit-ten-dra|neighbouring peoples","until each of the neighbouring peoples"],
+["ofer|O-ver|over;{h}ron-rāde|HRON-RAH-deh|whale-road (the sea);/;{h}ȳran|HÜ-ran|obey;scolde|SHOL-deh|had to","across the whale-road had to obey him"],
+["{g}omban|GOM-ban|tribute;{g}yldan|YÜL-dan|pay;/;þæt|that|that;wæs|wass|was;{g}ōd|gohd|good;cyning|KÜ-ning|king","and pay him tribute. That was a good king!"]];
+const M=[
+["Sumer|SUU-mer|summer;is|is|is;icumen|i-KUU-men|come;in|in|in","Summer has come in,"],
+["Lhude|LHOO-deh|loudly;sing|sing-g|sing;{cuccu}|KUUK-koo|cuckoo","sing loudly, cuckoo!"],
+["Groweþ|GRAW-eth|grows;sed|sayd|seed;and|and|and;bloweþ|BLAW-eth|blooms;med|mayd|meadow","The seed grows and the meadow blooms"],
+["And|and|and;springþ|springth|comes into leaf;þe|thuh|the;wde|WOO-deh|wood;nu|noo|now","and the wood comes into leaf now."],
+["Sing|sing-g|sing;{cuccu}|KUUK-koo|cuckoo","Sing, cuckoo!"],
+["Awe|OW-eh|ewe;bleteþ|BLAY-teth|bleats;after|AF-ter|after;lomb|lomb|lamb","The ewe bleats after her lamb,"],
+["Lhouþ|lhohth|lows, moos;after|AF-ter|after;calue|KAL-veh|calf;cu|koo|cow","the cow lows after her calf,"],
+["Bulluc|BUUL-luuk|bullock;sterteþ|STER-teth|leaps;bucke|BUUK-keh|buck, male deer;uerteþ|VER-teth|farts (some read: cavorts)","the bullock leaps, the buck farts,"],
+["Murie|MÜ-ri-eh|merrily;sing|sing-g|sing;{cuccu}|KUUK-koo|cuckoo","sing merrily, cuckoo!"],
+["{Cuccu}|KUUK-koo|cuckoo;{cuccu}|KUUK-koo|cuckoo","Cuckoo, cuckoo,"],
+["Wel|wel|well;singes|SING-ges|you sing;þu|thoo|you;{cuccu}|KUUK-koo|cuckoo","well you sing, cuckoo;"],
+["Ne|neh|not;swik|sweek|stop;þu|thoo|you;nauer|NAH-ver|never;nu|noo|now","never stop now."],
+["Sing|sing-g|sing;{cuccu}|KUUK-koo|cuckoo;nu|noo|now;Sing|sing-g|sing;{cuccu}|KUUK-koo|cuckoo","Repeated underneath: Sing cuckoo now. Sing cuckoo."]];
+const mk=s=>s.replace(/\{([^}]*)\}/g,"<mark>$1</mark>"),bare=s=>s.replace(/[{}]/g,"");
+const poem=document.getElementById("poem"),tip=document.getElementById("tip");
+let cur=0;
+[L,B,[],M].forEach((E,n)=>E.forEach(([ws,tr],i)=>{
+  let o="",p=[];
+  ws.split(";").forEach(x=>{
+    if(x==="/"){o+='<span class="half"></span>';p.push("/");return}
+    const [w,g,m]=x.split("|");
+    o+=`<button type="button" class="w" data-w="${bare(w)}" data-g="${bare(g)}" data-m="${m}">${mk(w)}</button>`;p.push(mk(g));
+  });
+  poem.children[n].insertAdjacentHTML("beforeend",`<li><span class="n">${i+1}</span><div><div class="o" lang="ang">${o}</div><div class="p">${p.join(" ")}</div><div class="t">${tr}</div></div></li>`);
+}));
+const S=[
+["That time of year thou mayst in me behold","dhat TUHYM ov YEER dhuh-oo MAYST in mee be-HOHLD","You can see in me the time of year","A"],
+["When yellow leaves, or none, or few, do hang","when YEL-oh LEEVZ, or NOHN, or FEW, doo HANG","when yellow leaves, or none, or only a few, hang","B"],
+["Upon those boughs which shake against the cold,","uh-PON dhohz BUH-OOZ which SHAYK uh-GAINST dhe COHLD","on the branches that shiver in the cold,","A"],
+["Bare ruined choirs, where late the sweet birds sang.","BAIR ROO-ind KWUHYRZ, wheer LAYT dhe SWEET BURDZ SANG","like ruined church choirs where birds lately sang.","B"],
+["In me thou seest the twilight of such day","in MEE dhuh-oo SEEST dhe TWUHY-luhyt ov sutch DAY","In me you see the dusk of a day","C"],
+["As after sunset fadeth in the west,","az AF-ter SUN-set FAY-deth in dhe WEST","as it fades in the west after sunset,","D"],
+["Which by and by black night doth take away,","which BUHY and BUHY blak NUHYT duth TAYK uh-WAY","soon taken away by black night,","C"],
+["Death’s second self, that seals up all in rest.","DETHS SEK-und SELF, dhat SEELZ up AWL in REST","death’s twin, which closes everything in sleep.","D"],
+["In me thou seest the glowing of such fire","in MEE dhuh-oo SEEST dhe GLOH-in ov sutch FUHYR","In me you see the glow of a fire","E"],
+["That on the ashes of his youth doth lie,","dhat on dhe ASH-ez ov iz YOOTH duth LUHY","lying on the ashes of its own youth,","F"],
+["As the death-bed whereon it must expire,","az dhe DETH-bed wheer-ON it must ek-SPUHYR","as on a deathbed where it must go out,","E"],
+["Consumed with that which it was nourished by.","kon-SYOOMD with DHAT which it wuz NUR-isht BUHY","used up by the very thing that fed it.","F"],
+["This thou perceiv’st, which makes thy love more strong,","DHIS dhuh-oo per-SAYVST, which MAYKS dhuhy LUV mohr STRONG","You see this, and it makes your love stronger,","G"],
+["To love that well which thou must leave ere long.","too LUV dhat WEL which dhuh-oo must LEEV air LONG","so that you love well what you must soon lose.","G"]];
+const G={"thou":"you","mayst":"may","behold":"see","boughs":"branches","choirs":"the part of a church where singers sit","late":"lately","seest":"see","fadeth":"fades","by and by":"soon","doth":"does","seals":"closes","his":"its","whereon":"on which","expire":"die, go out","perceiv’st":"see, understand","thy":"your","ere":"before"};
+const re=new RegExp("(?<![\\p{L}’])("+Object.keys(G).join("|")+")(?![\\p{L}’])","gu");
+S.forEach(([l,g,t,r],i)=>{
+  let o=l.replace(re,w=>`<button type="button" class="w" data-w="${w}" data-m="${G[w]}">${w}</button>`);
+  o=o.replace(/([\p{L}’]+)(<\/button>)?([.,]?)$/u,(x,w,b,c)=>`<mark>${w}</mark>${b||""}${c}<sup class="rh">${r}</sup>`);
+  poem.children[2].insertAdjacentHTML("beforeend",`<li><span class="n">${i+1}</span><div><div class="o"><span>${o}</span></div><div class="p">${g}</div><div class="t">${t}</div></div></li>`);
+});
+const tip0=tip.innerHTML;
+const ids=["caedmon","beowulf","sonnet73","sumer"],order=[0,1,3,2],$=q=>document.querySelector(q),all=q=>[...document.querySelectorAll(q)];
+const yts=all(".yt").map(x=>[x,x.innerHTML]);
+const pron={old:true,modern:false},era=()=>cur===2?"modern":"old";
+$("[data-c=nop]").addEventListener("click",e=>{pron[era()]=e.target.getAttribute("aria-pressed")!=="true";});
+function route(){
+  cur=ids.indexOf(location.hash.slice(1));const on=cur>=0;
+  $("#home").hidden=on;$(".pick").hidden=!on;$('.bar[aria-label="Reading options"]').hidden=!on;tip.hidden=!on;poem.hidden=!on;
+  all(".entry").forEach((x,i)=>x.hidden=i!==cur);
+  [...poem.children].forEach((x,i)=>x.hidden=i!==cur);
+  const k=order.indexOf(cur);
+  [["#prev",order[k-1]],["#next",order[k+1]]].forEach(([q,i])=>{const a=$(q);a.hidden=!ids[i];if(ids[i])a.href="#"+ids[i];});
+  $("[data-c=hi]").textContent=cur===3?"Highlight cuckoo calls":cur===2?"Highlight rhyme":"Highlight alliteration";
+  all(".note").forEach((x,i)=>x.hidden=!on||i!==[0,0,1,2][cur]);
+  $("[data-c=nop]").setAttribute("aria-pressed",pron[era()]);poem.classList.toggle("nop",!pron[era()]);
+  yts.forEach(([x,h])=>x.innerHTML=h);tip.innerHTML=tip0;scrollTo(0,0);
+}
+$("main").addEventListener("click",e=>{
+  const b=e.target.closest(".play");if(!b)return;
+  b.outerHTML=`<iframe src="https://www.youtube-nocookie.com/embed/${b.dataset.v}" title="YouTube recording" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture" allowfullscreen></iframe>`;
+});
+let theme="";
+function filter(){
+  const q=$("#q").value.trim().toLowerCase();let n=0;
+  all(".row").forEach(r=>{const ok=r.dataset.find.includes(q)&&(!theme||r.dataset.themes.split(" ").includes(theme));r.hidden=!ok;if(ok)n++;});
+  $("#none").hidden=n>0;
+}
+$("#q").addEventListener("input",filter);
+$(".themes").addEventListener("click",e=>{
+  const b=e.target.closest("button");if(!b)return;
+  theme=theme===b.dataset.t?"":b.dataset.t;
+  all(".themes button").forEach(x=>x.setAttribute("aria-pressed",x.dataset.t===theme));filter();
+});
+addEventListener("hashchange",route);route();
+function show(e){
+  const w=e.target.closest(".w");if(!w)return;
+  document.querySelectorAll(".w.on").forEach(x=>x.classList.remove("on"));w.classList.add("on");
+  tip.innerHTML=`<b>${w.dataset.w}</b>: ${w.dataset.m} ${w.dataset.g?`<span class="p">(${w.dataset.g})</span>`:""}`;
+}
+["mouseover","focusin","click"].forEach(t=>poem.addEventListener(t,show));
+document.querySelector('.bar[aria-label="Reading options"]').addEventListener("click",e=>{
+  const b=e.target.closest("button[data-c]");if(!b)return;
+  const on=b.getAttribute("aria-pressed")!=="true";b.setAttribute("aria-pressed",on);
+  poem.classList.toggle(b.dataset.c,b.dataset.c==="hi"?on:!on);
+});
+</script>
+</body></html>
